@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/editions/**'
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Check formatting
+        run: |
+          unformatted=$(gofmt -l .)
+          if [ -n "$unformatted" ]; then
+            echo "Unformatted Go files:"
+            echo "$unformatted"
+            exit 1
+          fi
+
+      - name: Run go vet
+        run: go vet ./...
+
+      - name: Run unit & integration tests (race + coverage)
+        run: |
+          go test -race -count=1 ./...
+          go test -race -coverprofile=coverage.out -count=1 ./internal/...
+          go tool cover -func=coverage.out | tail -n 1
+
+      - name: Offline fixture E2E smoke test
+        run: |
+          go run ./cmd/fomoradar run \
+            --fixture ./testdata/fixtures_signals.json \
+            --db ./tmp-ci.db \
+            --snapshots ./tmp-snaps \
+            --out ./tmp-dist \
+            --goatcounter off
+          test -f ./tmp-dist/index.html
+          test -f ./tmp-dist/og.png
+          test -f ./tmp-dist/favicon.svg
+          test -f ./tmp-dist/rss.xml
+          test -f ./tmp-dist/api/today.json
+
+      - name: Build binary
+        run: go build -o ./bin/fomoradar ./cmd/fomoradar

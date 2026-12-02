@@ -1,0 +1,25 @@
+{{define "content"}}
+<main>
+  <div class="edition-meta">
+    <span>Archive &middot; {{len .Editions}} Edition(s)</span>
+    <a href="{{.BasePath}}/">&larr; Latest Edition</a>
+  </div>
+
+  <div class="archive-list">
+    {{range .Editions}}
+    <a href="{{$.BasePath}}/day/{{.EditionDate}}/" class="archive-row">
+      <div>
+        <span class="mono" style="font-size: 13px; font-weight: 700;">{{.EditionDate}}</span>
+        <span class="mono" style="font-size: 12px; color: var(--muted); margin-left: 8px;">#{{.EditionNumber}}</span>
+        {{if .Topics}}
+        <span style="margin-left: 12px; font-size: 14px;">#01: {{(index .Topics 0).Title}}</span>
+        {{end}}
+      </div>
+      <span class="mono" style="font-size: 12px; color: var(--muted);">{{len .Topics}} topics &rarr;</span>
+    </a>
+    {{else}}
+    <div style="padding: 20px;" class="mono">No editions generated yet.</div>
+    {{end}}
+  </div>
+</main>
+{{end}}

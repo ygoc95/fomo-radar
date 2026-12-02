@@ -1,0 +1,80 @@
+{{define "layout"}}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{.PageTitle}}</title>
+  <meta name="description" content="{{.MetaDescription}}" />
+  {{if .CanonicalURL}}<link rel="canonical" href="{{.CanonicalURL}}" />{{end}}
+  <meta property="og:site_name" content="FOMO Radar" />
+  <meta property="og:title" content="{{.PageTitle}}" />
+  <meta property="og:description" content="{{.MetaDescription}}" />
+  <meta property="og:type" content="website" />
+  {{if .CanonicalURL}}<meta property="og:url" content="{{.CanonicalURL}}" />{{end}}
+  {{if .OGImageURL}}<meta property="og:image" content="{{.OGImageURL}}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{.PageTitle}}" />
+  <meta name="twitter:description" content="{{.MetaDescription}}" />
+  <meta name="twitter:image" content="{{.OGImageURL}}" />{{end}}
+  <link rel="icon" type="image/svg+xml" href="{{.BasePath}}/favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="FOMO Radar Daily Top 20" href="{{.BasePath}}/rss.xml" />
+  <link rel="stylesheet" href="{{.BasePath}}/styles.css" />
+  {{.JSONLD}}
+</head>
+<body>
+  <div id="page-root">
+    <input type="checkbox" id="theme-light" class="sr-only" />
+    <div class="container">
+      <header class="site-header">
+        <a href="{{.BasePath}}/" class="brand-link">
+          <svg class="brand-logo" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M6 27V7l7 7h10l7-7v20l-5 5H11l-5-5z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="miter"/>
+            <rect x="12" y="18" width="3" height="3.5" fill="var(--accent)"/>
+            <rect x="21" y="18" width="3" height="3.5" fill="var(--accent)"/>
+            <path d="M16.5 24.5h3l-1.5 2-1.5-2z" fill="currentColor"/>
+          </svg>
+          <div>
+            <h1 class="brand-title">FOMO Radar</h1>
+            <div class="brand-sub">never miss a byte.</div>
+          </div>
+        </a>
+
+        <nav class="header-nav" aria-label="Primary navigation">
+          {{if .PrevDate}}
+          <a href="{{.BasePath}}/day/{{.PrevDate}}/">&larr; {{.PrevDate}}</a>
+          {{end}}
+          {{if .EditionDate}}
+          <span class="nav-current">{{.EditionDate}}</span>
+          {{end}}
+          {{if .NextDate}}
+          <a href="{{.BasePath}}/day/{{.NextDate}}/">{{.NextDate}} &rarr;</a>
+          {{end}}
+          <a href="{{.BasePath}}/archive/">Archive</a>
+          <a href="{{.BasePath}}/rss.xml">RSS</a>
+          <a href="{{.BasePath}}/api/today.json">JSON</a>
+          <label for="theme-light" class="theme-toggle-label" title="Toggle Dark/Light theme"></label>
+        </nav>
+      </header>
+
+      {{template "content" .}}
+
+      <footer class="site-footer">
+        <span>FOMO Radar &middot; Daily Top 20 in Software &amp; Tech{{if .GoatCounterSite}} &middot; Cookieless analytics{{end}}</span>
+        <span>
+          <a href="{{.BasePath}}/">Today</a> &middot;
+          <a href="{{.BasePath}}/archive/">Archive</a> &middot;
+          <a href="{{.BasePath}}/rss.xml">RSS</a> &middot;
+          <a href="{{.BasePath}}/api/today.json">JSON</a>
+        </span>
+      </footer>
+    </div>
+  </div>
+  {{if .GoatCounterSite}}
+  <script data-goatcounter="https://{{.GoatCounterSite}}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <noscript><img src="https://{{.GoatCounterSite}}.goatcounter.com/count?p={{.PagePath}}" alt="" width="1" height="1" style="position:absolute;opacity:0;pointer-events:none" /></noscript>
+  {{end}}
+</body>
+</html>
+{{end}}

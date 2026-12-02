@@ -1,0 +1,363 @@
+[
+  {
+    "source": "github",
+    "external_id": "tursodatabase/limbo",
+    "title": "tursodatabase/limbo: SQLite-compatible in-process OLTP + native HNSW vector search in Rust",
+    "url": "https://github.com/tursodatabase/limbo?utm_source=trending",
+    "discussion_url": "https://github.com/tursodatabase/limbo",
+    "summary": "Embedded SQLite-compatible engine adding native in-process HNSW vector and BM25 full-text indexes.",
+    "score": 9800,
+    "daily_delta": 2410,
+    "comments": 140,
+    "tags": ["Rust", "sqlite", "database"]
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-limbo-1",
+    "title": "Turso releases native in-process Vector & Full-Text Search in Limbo",
+    "url": "https://github.com/tursodatabase/limbo",
+    "discussion_url": "https://news.ycombinator.com/item?id=900001",
+    "score": 684,
+    "comments": 241,
+    "tags": ["story", "database"]
+  },
+  {
+    "source": "reddit",
+    "external_id": "rd-limbo-1",
+    "title": "Limbo now embeds HNSW vector search directly into SQLite files",
+    "url": "https://github.com/tursodatabase/limbo",
+    "discussion_url": "https://reddit.com/r/programming/comments/limbo1",
+    "score": 412,
+    "comments": 88,
+    "tags": ["r/programming"]
+  },
+  {
+    "source": "bluesky",
+    "external_id": "bs-limbo-1",
+    "title": "In-process vector + BM25 search inside Limbo removes sidecar vector DBs for small apps",
+    "url": "https://github.com/tursodatabase/limbo",
+    "discussion_url": "https://bsky.app/profile/dev.bsky.social/post/1",
+    "score": 195,
+    "comments": 24
+  },
+  {
+    "source": "github",
+    "external_id": "all-hands-ai/openhands",
+    "title": "All-Hands-AI/OpenHands: Deterministic sandboxed coding agent harness with tool replay",
+    "url": "https://github.com/All-Hands-AI/OpenHands",
+    "discussion_url": "https://github.com/All-Hands-AI/OpenHands",
+    "summary": "Sandboxed agent runtime supporting deterministic tool-call replay and regression evals.",
+    "score": 41200,
+    "daily_delta": 1890,
+    "comments": 210,
+    "tags": ["Python", "ai", "agent"]
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-oh-2",
+    "title": "OpenHands 2.0: Deterministic Sandboxed Agent Harness with Replay",
+    "url": "https://github.com/All-Hands-AI/OpenHands?ref=hn",
+    "discussion_url": "https://news.ycombinator.com/item?id=900002",
+    "score": 492,
+    "comments": 189,
+    "tags": ["story", "agent"]
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-k8s-3",
+    "title": "Why We Left Kubernetes for 4 Bare-Metal Go Binaries and Cut p99 Latency 70%",
+    "url": "https://example.dev/blog/leaving-kubernetes-for-go",
+    "discussion_url": "https://news.ycombinator.com/item?id=900003",
+    "summary": "Production flamegraphs comparing Envoy mesh overhead against systemd + WireGuard.",
+    "score": 812,
+    "comments": 465,
+    "tags": ["story", "kubernetes", "golang"]
+  },
+  {
+    "source": "lobsters",
+    "external_id": "lb-k8s-3",
+    "title": "Why We Left Kubernetes for 4 Bare-Metal Go Binaries and Cut p99 Latency 70%",
+    "url": "https://example.dev/blog/leaving-kubernetes-for-go?utm_medium=lobsters",
+    "discussion_url": "https://lobste.rs/s/k8sgo3",
+    "score": 148,
+    "comments": 92,
+    "tags": ["go", "ops"]
+  },
+  {
+    "source": "reddit",
+    "external_id": "rd-k8s-3",
+    "title": "Leaving Kubernetes for 4 bare-metal Go binaries cut our p99 latency 70%",
+    "url": "https://example.dev/blog/leaving-kubernetes-for-go",
+    "discussion_url": "https://reddit.com/r/ExperiencedDevs/comments/k8sgo3",
+    "score": 310,
+    "comments": 140,
+    "tags": ["r/ExperiencedDevs"]
+  },
+  {
+    "source": "huggingface",
+    "external_id": "model:Qwen/Qwen3-Coder-14B",
+    "title": "Qwen/Qwen3-Coder-14B (text-generation)",
+    "url": "https://huggingface.co/Qwen/Qwen3-Coder-14B",
+    "discussion_url": "https://huggingface.co/Qwen/Qwen3-Coder-14B",
+    "score": 920,
+    "daily_delta": 350,
+    "tags": ["model", "ai"]
+  },
+  {
+    "source": "reddit",
+    "external_id": "rd-qwen-4",
+    "title": "Qwen3-Coder-14B Q4 runs at 95 tok/s on 16GB laptops with llama.cpp",
+    "url": "https://huggingface.co/Qwen/Qwen3-Coder-14B",
+    "discussion_url": "https://reddit.com/r/LocalLLaMA/comments/qwen3coder",
+    "score": 890,
+    "comments": 215,
+    "tags": ["r/LocalLLaMA"]
+  },
+  {
+    "source": "github",
+    "external_id": "ghostty-org/ghostty",
+    "title": "ghostty-org/ghostty: Fast GPU-accelerated terminal with native session multiplexing",
+    "url": "https://github.com/ghostty-org/ghostty",
+    "discussion_url": "https://github.com/ghostty-org/ghostty",
+    "score": 28400,
+    "daily_delta": 940,
+    "tags": ["Zig", "terminal"]
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-ghostty-5",
+    "title": "Ghostty 1.3 adds built-in terminal session multiplexing and SSH palettes",
+    "url": "https://github.com/ghostty-org/ghostty",
+    "discussion_url": "https://news.ycombinator.com/item?id=900005",
+    "score": 420,
+    "comments": 175
+  },
+  {
+    "source": "lobsters",
+    "external_id": "lb-sqlite-6",
+    "title": "SQLite 3.52 introduces experimental io_uring asynchronous write ring on Linux",
+    "url": "https://sqlite.org/draft/uring.html",
+    "discussion_url": "https://lobste.rs/s/sqluring",
+    "score": 112,
+    "comments": 47,
+    "tags": ["databases", "linux"]
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-sqlite-6",
+    "title": "SQLite 3.52 experimental asynchronous io_uring mode on Linux",
+    "url": "https://sqlite.org/draft/uring.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=900006",
+    "score": 295,
+    "comments": 118
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-zig-7",
+    "title": "Zig 0.15 ships incremental compilation cutting rebuilds under 80ms",
+    "url": "https://ziglang.org/download/0.15.0/release-notes.html",
+    "discussion_url": "https://news.ycombinator.com/item?id=900007",
+    "score": 350,
+    "comments": 134,
+    "tags": ["compiler", "zig"]
+  },
+  {
+    "source": "github",
+    "external_id": "tinydiff/tinydiff",
+    "title": "tinydiff/tinydiff: Single-binary local GitHub PR diff reviewer in Go + HTML",
+    "url": "https://github.com/tinydiff/tinydiff",
+    "discussion_url": "https://github.com/tinydiff/tinydiff",
+    "score": 2100,
+    "daily_delta": 1120,
+    "tags": ["Go", "devtools"]
+  },
+  {
+    "source": "huggingface",
+    "external_id": "paper:2511.19842",
+    "title": "Speculative Tool Decoding: 3.4x Faster Multi-Step Agent Loops",
+    "url": "https://arxiv.org/abs/2511.19842",
+    "discussion_url": "https://huggingface.co/papers/2511.19842",
+    "summary": "Speculative execution for structured JSON tool calls reduces end-to-end agent latency by 3.4x.",
+    "score": 145,
+    "daily_delta": 145,
+    "comments": 31,
+    "tags": ["paper", "ai"]
+  },
+  {
+    "source": "reddit",
+    "external_id": "rd-paper-9",
+    "title": "Speculative Tool Decoding achieves 3.4x speedup on multi-step tool-calling agents",
+    "url": "https://arxiv.org/abs/2511.19842v1",
+    "discussion_url": "https://reddit.com/r/MachineLearning/comments/spectool",
+    "score": 380,
+    "comments": 54,
+    "tags": ["r/MachineLearning"]
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-sec-10",
+    "title": "Postmortem: Supply-chain hijack via compromised GitHub Action tag mutation",
+    "url": "https://security.example.org/action-tag-postmortem",
+    "discussion_url": "https://news.ycombinator.com/item?id=900010",
+    "score": 520,
+    "comments": 210,
+    "tags": ["security"]
+  },
+  {
+    "source": "lobsters",
+    "external_id": "lb-sec-10",
+    "title": "Supply-chain hijack via compromised GitHub Action tag mutation",
+    "url": "https://security.example.org/action-tag-postmortem",
+    "discussion_url": "https://lobste.rs/s/actsec",
+    "score": 89,
+    "comments": 35,
+    "tags": ["security"]
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-css-11",
+    "title": "Zero-JS interactive filtering using only CSS :has() and radio inputs",
+    "url": "https://css-craft.example.dev/has-filtering",
+    "discussion_url": "https://news.ycombinator.com/item?id=900011",
+    "score": 310,
+    "comments": 95,
+    "tags": ["css", "frontend"]
+  },
+  {
+    "source": "reddit",
+    "external_id": "rd-css-11",
+    "title": "Replacing 40KB of client state with 12 lines of CSS :has() selectors",
+    "url": "https://css-craft.example.dev/has-filtering",
+    "discussion_url": "https://reddit.com/r/webdev/comments/csshas",
+    "score": 440,
+    "comments": 76,
+    "tags": ["r/webdev"]
+  },
+  {
+    "source": "github",
+    "external_id": "pgvector/pgvector-hybrid",
+    "title": "pgvector/pgvector: v0.9 adds native sparse + dense RRF fusion inside Postgres",
+    "url": "https://github.com/pgvector/pgvector",
+    "discussion_url": "https://github.com/pgvector/pgvector",
+    "score": 16500,
+    "daily_delta": 640,
+    "tags": ["postgres", "database"]
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-go-13",
+    "title": "Go 1.26 green tea garbage collector cuts tail pause latency by 38%",
+    "url": "https://go.dev/blog/greenteagc",
+    "discussion_url": "https://news.ycombinator.com/item?id=900013",
+    "score": 415,
+    "comments": 122,
+    "tags": ["golang"]
+  },
+  {
+    "source": "reddit",
+    "external_id": "rd-go-13",
+    "title": "Deep dive into Go's new GC locality improvements in production services",
+    "url": "https://go.dev/blog/greenteagc",
+    "discussion_url": "https://reddit.com/r/golang/comments/greenteagc",
+    "score": 295,
+    "comments": 48,
+    "tags": ["r/golang"]
+  },
+  {
+    "source": "github",
+    "external_id": "astral-sh/ty",
+    "title": "astral-sh/ty: Extremely fast Python type checker written in Rust",
+    "url": "https://github.com/astral-sh/ty",
+    "discussion_url": "https://github.com/astral-sh/ty",
+    "score": 11200,
+    "daily_delta": 780,
+    "tags": ["Rust", "devtools"]
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-wasm-15",
+    "title": "Browser WebGPU + Wasm SIMD runs 3B vision-language models client-side",
+    "url": "https://webgpu-vlm.example.dev/",
+    "discussion_url": "https://news.ycombinator.com/item?id=900015",
+    "score": 260,
+    "comments": 77,
+    "tags": ["frontend", "wasm"]
+  },
+  {
+    "source": "lobsters",
+    "external_id": "lb-tls-16",
+    "title": "Migrating a high-throughput proxy from OpenSSL to pure Rustls",
+    "url": "https://proxy.example.net/rustls-bench",
+    "discussion_url": "https://lobste.rs/s/rustls16",
+    "score": 74,
+    "comments": 29,
+    "tags": ["security", "rust"]
+  },
+  {
+    "source": "github",
+    "external_id": "duckdb/ducklake",
+    "title": "duckdb/ducklake: Open lakehouse table format backed by any SQL catalog",
+    "url": "https://github.com/duckdb/ducklake",
+    "discussion_url": "https://github.com/duckdb/ducklake",
+    "score": 6900,
+    "daily_delta": 520,
+    "tags": ["database", "opensource"]
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-evals-18",
+    "title": "Why 90% of LLM eval suites silently break when tool schemas evolve",
+    "url": "https://evals.example.io/schema-drift",
+    "discussion_url": "https://news.ycombinator.com/item?id=900018",
+    "score": 245,
+    "comments": 84,
+    "tags": ["ai", "eval"]
+  },
+  {
+    "source": "github",
+    "external_id": "electric-sql/pglite",
+    "title": "electric-sql/pglite: Embed full Postgres in Wasm with reactive sync",
+    "url": "https://github.com/electric-sql/pglite",
+    "discussion_url": "https://github.com/electric-sql/pglite",
+    "score": 13400,
+    "daily_delta": 430,
+    "tags": ["postgres", "wasm"]
+  },
+  {
+    "source": "reddit",
+    "external_id": "rd-kafka-20",
+    "title": "Diskless Kafka with S3-backed WAL cuts cross-AZ transfer bills by 82%",
+    "url": "https://streaming.example.com/diskless-wal",
+    "discussion_url": "https://reddit.com/r/ExperiencedDevs/comments/disklesskafka",
+    "score": 270,
+    "comments": 91,
+    "tags": ["r/ExperiencedDevs", "kafka"]
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-bpf-21",
+    "title": "Zero-instrumentation HTTP/2 & gRPC tracing using eBPF uprobes",
+    "url": "https://ebpf.example.dev/grpc-uprobes",
+    "discussion_url": "https://news.ycombinator.com/item?id=900021",
+    "score": 210,
+    "comments": 55,
+    "tags": ["linux", "devtools"]
+  },
+  {
+    "source": "bluesky",
+    "external_id": "bs-ot-22",
+    "title": "OpenTelemetry Arrow binary protocol cuts collector CPU by 60% at scale",
+    "url": "https://otel.example.org/arrow-bench",
+    "discussion_url": "https://bsky.app/profile/infra.bsky.social/post/22",
+    "score": 115,
+    "comments": 19
+  },
+  {
+    "source": "hackernews",
+    "external_id": "hn-low-noise",
+    "title": "Ignored tiny post below threshold",
+    "url": "https://noise.example.com/1",
+    "score": 4,
+    "comments": 0
+  }
+]
