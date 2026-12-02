@@ -1,9 +1,9 @@
 {
   "edition_date": "2026-12-02",
   "edition_number": 1,
-  "signals_scanned": 138,
+  "signals_scanned": 142,
   "sources_count": 5,
-  "generated_at": "2026-12-02T12:06:34.14284Z",
+  "generated_at": "2026-12-02T13:53:19.129988779Z",
   "topics": [
     {
       "rank": 1,
@@ -21,10 +21,10 @@
           "display_name": "HN",
           "url": "https://www.aboutamazon.com/amazon-ergo",
           "discussion_url": "https://news.ycombinator.com/item?id=50718402",
-          "metric_label": "1540p · 608c",
-          "score": 1540,
+          "metric_label": "1599p · 631c",
+          "score": 1599,
           "daily_delta": 0,
-          "comments": 608
+          "comments": 631
         },
         {
           "source": "huggingface",
@@ -32,8 +32,8 @@
           "url": "https://huggingface.co/Amazon-FMR/Ergo",
           "discussion_url": "https://huggingface.co/Amazon-FMR/Ergo",
           "metric_label": "1.2k likes",
-          "score": 1155,
-          "daily_delta": 1056,
+          "score": 1181,
+          "daily_delta": 1125,
           "comments": 0
         }
       ]
@@ -53,10 +53,10 @@
           "display_name": "HN",
           "url": "https://adventofcode.com/",
           "discussion_url": "https://news.ycombinator.com/item?id=50698717",
-          "metric_label": "565p · 602c",
-          "score": 565,
+          "metric_label": "593p · 617c",
+          "score": 593,
           "daily_delta": 0,
-          "comments": 602
+          "comments": 617
         },
         {
           "source": "lobsters",
@@ -87,7 +87,7 @@
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "discussion_url": "https://github.com/elementalsouls/Claude-BugHunter",
           "metric_label": "+1.6k ★",
-          "score": 32461,
+          "score": 32596,
           "daily_delta": 1593,
           "comments": 0
         }
@@ -110,7 +110,7 @@
           "url": "https://github.com/obra/superpowers",
           "discussion_url": "https://github.com/obra/superpowers",
           "metric_label": "+975 ★",
-          "score": 331019,
+          "score": 331083,
           "daily_delta": 975,
           "comments": 0
         }
@@ -131,18 +131,18 @@
           "display_name": "HN",
           "url": "https://astral.sh/blog/ty-1.0",
           "discussion_url": "https://news.ycombinator.com/item?id=50717444",
-          "metric_label": "617p · 140c",
-          "score": 617,
+          "metric_label": "639p · 145c",
+          "score": 639,
           "daily_delta": 0,
-          "comments": 140
+          "comments": 145
         },
         {
           "source": "lobsters",
           "display_name": "Lobste.rs",
           "url": "https://astral.sh/blog/ty-1.0",
           "discussion_url": "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker",
-          "metric_label": "62p · 6c",
-          "score": 62,
+          "metric_label": "63p · 6c",
+          "score": 63,
           "daily_delta": 0,
           "comments": 6
         }
@@ -165,7 +165,7 @@
           "url": "https://github.com/firecrawl/firecrawl",
           "discussion_url": "https://github.com/firecrawl/firecrawl",
           "metric_label": "+842 ★",
-          "score": 214929,
+          "score": 214984,
           "daily_delta": 842,
           "comments": 0
         }
@@ -188,7 +188,7 @@
           "url": "https://github.com/cathrynlavery/diagram-design",
           "discussion_url": "https://github.com/cathrynlavery/diagram-design",
           "metric_label": "+807 ★",
-          "score": 77522,
+          "score": 77594,
           "daily_delta": 807,
           "comments": 0
         }
@@ -211,7 +211,7 @@
           "url": "https://github.com/zhouxiaoka/autoclip",
           "discussion_url": "https://github.com/zhouxiaoka/autoclip",
           "metric_label": "+793 ★",
-          "score": 20673,
+          "score": 20727,
           "daily_delta": 793,
           "comments": 0
         }
@@ -232,10 +232,10 @@
           "display_name": "Lobste.rs",
           "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
           "discussion_url": "https://lobste.rs/s/5kmyma/big_list_slop",
-          "metric_label": "134p · 28c",
-          "score": 134,
+          "metric_label": "140p · 30c",
+          "score": 140,
           "daily_delta": 0,
-          "comments": 28
+          "comments": 30
         }
       ]
     },
@@ -256,7 +256,7 @@
           "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
           "discussion_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
           "metric_label": "+771 ★",
-          "score": 23180,
+          "score": 23228,
           "daily_delta": 771,
           "comments": 0
         }
@@ -264,28 +264,6 @@
     },
     {
       "rank": 11,
-      "canonical_key": "url:rtfeldman.com/roc-0.1.0",
-      "slug": "roc-version-0-1-0-eight-years-in-the-making",
-      "status_badge": "NEW",
-      "title": "Roc version 0.1.0, eight years in the making",
-      "primary_url": "https://rtfeldman.com/roc-0.1.0",
-      "domain": "rtfeldman.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://rtfeldman.com/roc-0.1.0",
-          "discussion_url": "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making",
-          "metric_label": "187p · 51c",
-          "score": 187,
-          "daily_delta": 0,
-          "comments": 51
-        }
-      ]
-    },
-    {
-      "rank": 12,
       "canonical_key": "url:weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
       "slug": "anthropic-suspended-us-in-the-busiest-week-of-the-year",
       "status_badge": "NEW",
@@ -299,92 +277,15 @@
           "display_name": "HN",
           "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
           "discussion_url": "https://news.ycombinator.com/item?id=50716345",
-          "metric_label": "476p · 352c",
-          "score": 476,
+          "metric_label": "482p · 352c",
+          "score": 482,
           "daily_delta": 0,
           "comments": 352
         }
       ]
     },
     {
-      "rank": 13,
-      "canonical_key": "url:atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "slug": "atproto-s-private-data-protocol-is-now-in-beta",
-      "status_badge": "NEW",
-      "title": "ATProto's private data protocol is now in beta",
-      "primary_url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "domain": "atproto.com",
-      "source_count": 2,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-          "discussion_url": "https://news.ycombinator.com/item?id=50719485",
-          "metric_label": "345p · 147c",
-          "score": 345,
-          "daily_delta": 0,
-          "comments": 147
-        },
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-          "discussion_url": "https://lobste.rs/s/jzpnds/atproto_s_private_data_protocol_is_now",
-          "metric_label": "26p · 4c",
-          "score": 26,
-          "daily_delta": 0,
-          "comments": 4
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "canonical_key": "hf:qwen/qwen3.8-27b",
-      "slug": "qwen-qwen3-8-27b",
-      "status_badge": "NEW",
-      "title": "Qwen/Qwen3.8-27B",
-      "primary_url": "https://huggingface.co/qwen/qwen3.8-27b",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (22.3k likes, 4.8M downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "discussion_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "metric_label": "22.3k likes",
-          "score": 22255,
-          "daily_delta": 114,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "canonical_key": "url:hetzner.com/ai/inference-api",
-      "slug": "hetzner-inference-api",
-      "status_badge": "NEW",
-      "title": "Hetzner Inference API",
-      "primary_url": "https://hetzner.com/ai/inference-api",
-      "domain": "hetzner.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://www.hetzner.com/ai/inference-api/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50712416",
-          "metric_label": "546p · 187c",
-          "score": 546,
-          "daily_delta": 0,
-          "comments": 187
-        }
-      ]
-    },
-    {
-      "rank": 16,
+      "rank": 12,
       "canonical_key": "url:shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please",
       "slug": "can-we-stop-with-the-vulnerability-fear-uncertainty-an",
       "status_badge": "NEW",
@@ -398,10 +299,109 @@
           "display_name": "HN",
           "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
           "discussion_url": "https://news.ycombinator.com/item?id=50723511",
-          "metric_label": "289p · 217c",
-          "score": 289,
+          "metric_label": "302p · 231c",
+          "score": 302,
           "daily_delta": 0,
-          "comments": 217
+          "comments": 231
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "canonical_key": "hf:qwen/qwen3.8-27b",
+      "slug": "qwen-qwen3-8-27b",
+      "status_badge": "NEW",
+      "title": "Qwen/Qwen3.8-27B",
+      "primary_url": "https://huggingface.co/qwen/qwen3.8-27b",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (20.7k likes, 4.8M downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "discussion_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "metric_label": "20.7k likes",
+          "score": 20721,
+          "daily_delta": 225,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "canonical_key": "url:hetzner.com/ai/inference-api",
+      "slug": "hetzner-inference-api",
+      "status_badge": "NEW",
+      "title": "Hetzner Inference API",
+      "primary_url": "https://hetzner.com/ai/inference-api",
+      "domain": "hetzner.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50712416",
+          "metric_label": "549p · 187c",
+          "score": 549,
+          "daily_delta": 0,
+          "comments": 187
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "canonical_key": "url:rtfeldman.com/roc-0.1.0",
+      "slug": "roc-version-0-1-0-eight-years-in-the-making",
+      "status_badge": "NEW",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "primary_url": "https://rtfeldman.com/roc-0.1.0",
+      "domain": "rtfeldman.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://rtfeldman.com/roc-0.1.0",
+          "discussion_url": "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making",
+          "metric_label": "188p · 51c",
+          "score": 188,
+          "daily_delta": 0,
+          "comments": 51
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "canonical_key": "url:atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "slug": "atproto-s-private-data-protocol-is-now-in-beta",
+      "status_badge": "NEW",
+      "title": "ATProto's private data protocol is now in beta",
+      "primary_url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "domain": "atproto.com",
+      "source_count": 2,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "discussion_url": "https://news.ycombinator.com/item?id=50719485",
+          "metric_label": "355p · 150c",
+          "score": 355,
+          "daily_delta": 0,
+          "comments": 150
+        },
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "discussion_url": "https://lobste.rs/s/jzpnds/atproto_s_private_data_protocol_is_now",
+          "metric_label": "29p · 4c",
+          "score": 29,
+          "daily_delta": 0,
+          "comments": 4
         }
       ]
     },
@@ -413,7 +413,7 @@
       "title": "Lightricks/LTX-2.5",
       "primary_url": "https://huggingface.co/lightricks/ltx-2.5",
       "domain": "huggingface.co",
-      "summary": "Open-weights image to video model on HuggingFace (14.3k likes, 3.1M downloads).",
+      "summary": "Open-weights image to video model on HuggingFace (13.7k likes, 3.1M downloads).",
       "source_count": 1,
       "evidence": [
         {
@@ -421,45 +421,22 @@
           "display_name": "HF",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
           "discussion_url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "metric_label": "14.3k likes",
-          "score": 14324,
-          "daily_delta": 177,
+          "metric_label": "13.7k likes",
+          "score": 13690,
+          "daily_delta": 356,
           "comments": 0
         }
       ]
     },
     {
       "rank": 18,
-      "canonical_key": "hf:thinkingmachines/inkling-2-mini",
-      "slug": "thinkingmachines-inkling-2-mini",
-      "status_badge": "NEW",
-      "title": "thinkingmachines/Inkling-2-Mini",
-      "primary_url": "https://huggingface.co/thinkingmachines/inkling-2-mini",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (7.2k likes, 286.8k downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "discussion_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "metric_label": "7.2k likes",
-          "score": 7218,
-          "daily_delta": 967,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 19,
       "canonical_key": "hf:facebook/sam3",
       "slug": "facebook-sam3",
       "status_badge": "NEW",
       "title": "facebook/sam3",
       "primary_url": "https://huggingface.co/facebook/sam3",
       "domain": "huggingface.co",
-      "summary": "Open-weights mask generation model on HuggingFace (8.7k likes, 1.6M downloads).",
+      "summary": "Open-weights mask generation model on HuggingFace (7.5k likes, 1.6M downloads).",
       "source_count": 1,
       "evidence": [
         {
@@ -467,33 +444,55 @@
           "display_name": "HF",
           "url": "https://huggingface.co/facebook/sam3",
           "discussion_url": "https://huggingface.co/facebook/sam3",
-          "metric_label": "8.7k likes",
-          "score": 8741,
-          "daily_delta": 74,
+          "metric_label": "7.5k likes",
+          "score": 7539,
+          "daily_delta": 150,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "canonical_key": "hf:thinkingmachines/inkling-2-mini",
+      "slug": "thinkingmachines-inkling-2-mini",
+      "status_badge": "NEW",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "primary_url": "https://huggingface.co/thinkingmachines/inkling-2-mini",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (3.8k likes, 286.8k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "discussion_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "metric_label": "3.8k likes",
+          "score": 3816,
+          "daily_delta": 959,
           "comments": 0
         }
       ]
     },
     {
       "rank": 20,
-      "canonical_key": "hf:black-forest-labs/flux-3-image-klein-comfy",
-      "slug": "black-forest-labs-flux-3-image-klein-comfy",
+      "canonical_key": "url:requesty.ai/blog/claude-5-minute-prompt-cache",
+      "slug": "claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-th",
       "status_badge": "NEW",
-      "title": "black-forest-labs/flux-3-image-klein-comfy",
-      "primary_url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image to image model on HuggingFace (5.1k likes, 812.6k downloads).",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "primary_url": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
+      "domain": "requesty.ai",
       "source_count": 1,
       "evidence": [
         {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
-          "discussion_url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
-          "metric_label": "5.1k likes",
-          "score": 5092,
-          "daily_delta": 81,
-          "comments": 0
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "discussion_url": "https://news.ycombinator.com/item?id=50717029",
+          "metric_label": "423p · 187c",
+          "score": 423,
+          "daily_delta": 0,
+          "comments": 187
         }
       ]
     }
