@@ -39,12 +39,13 @@ jobs:
           REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
           GOATCOUNTER_SITE: ${{ vars.GOATCOUNTER_SITE || 'ygoc95' }}
         run: |
-          BASE_PATH="/${{ github.event.repository.name }}"
-          SITE_URL="https://${{ github.repository_owner }}.github.io${BASE_PATH}"
+          BASE_PATH=""
+          SITE_URL="https://fomo-radar.dev"
           go run ./cmd/fomoradar run \
             --base-path "${BASE_PATH}" \
             --site-url "${SITE_URL}" \
             --out "./dist"
+          echo "fomo-radar.dev" > ./dist/CNAME
 
       - name: Commit daily snapshot
         run: |
