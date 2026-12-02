@@ -1,9 +1,9 @@
 {
   "edition_date": "2026-12-02",
   "edition_number": 1,
-  "signals_scanned": 142,
+  "signals_scanned": 140,
   "sources_count": 5,
-  "generated_at": "2026-12-02T14:03:37.695994061Z",
+  "generated_at": "2026-12-02T19:23:25.77168113Z",
   "topics": [
     {
       "rank": 1,
@@ -13,7 +13,7 @@
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "primary_url": "https://aboutamazon.com/amazon-ergo",
       "domain": "aboutamazon.com",
-      "summary": "Open-weights text generation model on HuggingFace (1.2k likes, 3.0k downloads).",
+      "summary": "Open-weights text generation model on HuggingFace (1.4k likes, 3.0k downloads).",
       "source_count": 2,
       "evidence": [
         {
@@ -21,52 +21,52 @@
           "display_name": "HN",
           "url": "https://www.aboutamazon.com/amazon-ergo",
           "discussion_url": "https://news.ycombinator.com/item?id=50718402",
-          "metric_label": "1606p · 632c",
-          "score": 1606,
+          "metric_label": "1754p · 673c",
+          "score": 1754,
           "daily_delta": 0,
-          "comments": 632
+          "comments": 673
         },
         {
           "source": "huggingface",
           "display_name": "HF",
           "url": "https://huggingface.co/Amazon-FMR/Ergo",
           "discussion_url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "metric_label": "1.2k likes",
-          "score": 1188,
-          "daily_delta": 1131,
+          "metric_label": "1.4k likes",
+          "score": 1434,
+          "daily_delta": 1287,
           "comments": 0
         }
       ]
     },
     {
       "rank": 2,
-      "canonical_key": "url:adventofcode.com",
-      "slug": "advent-of-code-2026",
+      "canonical_key": "url:nsa.gov/press-room/press-releases-statements/press-release-view/article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+      "slug": "nsa-advises-immediate-transition-to-post-quantum-crypt",
       "status_badge": "NEW",
-      "title": "Advent of Code 2026",
-      "primary_url": "https://adventofcode.com/2026",
-      "domain": "adventofcode.com",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "primary_url": "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+      "domain": "nsa.gov",
       "source_count": 2,
       "evidence": [
         {
           "source": "hackernews",
           "display_name": "HN",
-          "url": "https://adventofcode.com/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50698717",
-          "metric_label": "600p · 617c",
-          "score": 600,
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50730738",
+          "metric_label": "887p · 561c",
+          "score": 887,
           "daily_delta": 0,
-          "comments": 617
+          "comments": 561
         },
         {
           "source": "lobsters",
           "display_name": "Lobste.rs",
-          "url": "https://adventofcode.com/2026/",
-          "discussion_url": "https://lobste.rs/s/ckfcg1/advent_code_2026",
-          "metric_label": "112p · 37c",
-          "score": 112,
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "discussion_url": "https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post",
+          "metric_label": "19p · 9c",
+          "score": 19,
           "daily_delta": 0,
-          "comments": 37
+          "comments": 9
         }
       ]
     },
@@ -87,7 +87,7 @@
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "discussion_url": "https://github.com/elementalsouls/Claude-BugHunter",
           "metric_label": "+1.6k ★",
-          "score": 32603,
+          "score": 32915,
           "daily_delta": 1593,
           "comments": 0
         }
@@ -110,7 +110,7 @@
           "url": "https://github.com/obra/superpowers",
           "discussion_url": "https://github.com/obra/superpowers",
           "metric_label": "+975 ★",
-          "score": 331086,
+          "score": 331288,
           "daily_delta": 975,
           "comments": 0
         }
@@ -118,33 +118,23 @@
     },
     {
       "rank": 5,
-      "canonical_key": "url:astral.sh/blog/ty-1.0",
-      "slug": "ty-1-0-fast-python-type-checker-and-language-server",
+      "canonical_key": "url:eugenrochko.com/robots",
+      "slug": "objections-to-ai",
       "status_badge": "NEW",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "primary_url": "https://astral.sh/blog/ty-1.0",
-      "domain": "astral.sh",
-      "source_count": 2,
+      "title": "Objections to \"AI\"",
+      "primary_url": "https://eugenrochko.com/robots",
+      "domain": "eugenrochko.com",
+      "source_count": 1,
       "evidence": [
         {
           "source": "hackernews",
           "display_name": "HN",
-          "url": "https://astral.sh/blog/ty-1.0",
-          "discussion_url": "https://news.ycombinator.com/item?id=50717444",
-          "metric_label": "641p · 145c",
-          "score": 641,
+          "url": "https://eugenrochko.com/robots",
+          "discussion_url": "https://news.ycombinator.com/item?id=50729515",
+          "metric_label": "433p · 606c",
+          "score": 433,
           "daily_delta": 0,
-          "comments": 145
-        },
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://astral.sh/blog/ty-1.0",
-          "discussion_url": "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker",
-          "metric_label": "63p · 6c",
-          "score": 63,
-          "daily_delta": 0,
-          "comments": 6
+          "comments": 606
         }
       ]
     },
@@ -165,7 +155,7 @@
           "url": "https://github.com/firecrawl/firecrawl",
           "discussion_url": "https://github.com/firecrawl/firecrawl",
           "metric_label": "+842 ★",
-          "score": 214990,
+          "score": 215212,
           "daily_delta": 842,
           "comments": 0
         }
@@ -188,7 +178,7 @@
           "url": "https://github.com/cathrynlavery/diagram-design",
           "discussion_url": "https://github.com/cathrynlavery/diagram-design",
           "metric_label": "+807 ★",
-          "score": 77601,
+          "score": 77765,
           "daily_delta": 807,
           "comments": 0
         }
@@ -196,6 +186,28 @@
     },
     {
       "rank": 8,
+      "canonical_key": "url:zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+      "slug": "the-bitter-lesson-ate-your-ai-factory",
+      "status_badge": "NEW",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "primary_url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+      "domain": "zmievsa.org",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50727922",
+          "metric_label": "310p · 247c",
+          "score": 310,
+          "daily_delta": 0,
+          "comments": 247
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "canonical_key": "repo:zhouxiaoka/autoclip",
       "slug": "zhouxiaoka-autoclip",
       "status_badge": "NEW",
@@ -211,14 +223,36 @@
           "url": "https://github.com/zhouxiaoka/autoclip",
           "discussion_url": "https://github.com/zhouxiaoka/autoclip",
           "metric_label": "+793 ★",
-          "score": 20730,
+          "score": 20890,
           "daily_delta": 793,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "canonical_key": "url:octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "slug": "take-care-redacting-webp-images",
+      "status_badge": "NEW",
+      "title": "Take care redacting WebP images",
+      "primary_url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "domain": "octet-stream.net",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+          "discussion_url": "https://lobste.rs/s/pyhph5/take_care_redacting_webp_images",
+          "metric_label": "81p · 11c",
+          "score": 81,
+          "daily_delta": 0,
+          "comments": 11
+        }
+      ]
+    },
+    {
+      "rank": 11,
       "canonical_key": "url:ohadravid.github.io/posts/2026-11-list-of-slop",
       "slug": "the-big-list-of-slop",
       "status_badge": "NEW",
@@ -232,15 +266,15 @@
           "display_name": "Lobste.rs",
           "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
           "discussion_url": "https://lobste.rs/s/5kmyma/big_list_slop",
-          "metric_label": "140p · 30c",
-          "score": 140,
+          "metric_label": "152p · 36c",
+          "score": 152,
           "daily_delta": 0,
-          "comments": 30
+          "comments": 36
         }
       ]
     },
     {
-      "rank": 10,
+      "rank": 12,
       "canonical_key": "repo:xiaoyouchr/ghost-downloader-3",
       "slug": "xiaoyouchr-ghost-downloader-3",
       "status_badge": "NEW",
@@ -256,125 +290,36 @@
           "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
           "discussion_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
           "metric_label": "+771 ★",
-          "score": 23236,
+          "score": 23411,
           "daily_delta": 771,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 11,
-      "canonical_key": "url:weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
-      "slug": "anthropic-suspended-us-in-the-busiest-week-of-the-year",
-      "status_badge": "NEW",
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "primary_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
-      "domain": "weli.dev",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50716345",
-          "metric_label": "482p · 352c",
-          "score": 482,
-          "daily_delta": 0,
-          "comments": 352
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "canonical_key": "url:shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please",
-      "slug": "can-we-stop-with-the-vulnerability-fear-uncertainty-an",
-      "status_badge": "NEW",
-      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "primary_url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please",
-      "domain": "shubs.io",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50723511",
-          "metric_label": "303p · 231c",
-          "score": 303,
-          "daily_delta": 0,
-          "comments": 231
-        }
-      ]
-    },
-    {
       "rank": 13,
-      "canonical_key": "hf:qwen/qwen3.8-27b",
-      "slug": "qwen-qwen3-8-27b",
+      "canonical_key": "url:deepmind.google/models/gemma/cellgemma",
+      "slug": "cellgemma-model-built-to-help-accelerate-discovery-of",
       "status_badge": "NEW",
-      "title": "Qwen/Qwen3.8-27B",
-      "primary_url": "https://huggingface.co/qwen/qwen3.8-27b",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (20.7k likes, 4.8M downloads).",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "primary_url": "https://deepmind.google/models/gemma/cellgemma",
+      "domain": "deepmind.google",
       "source_count": 1,
       "evidence": [
         {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "discussion_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "metric_label": "20.7k likes",
-          "score": 20721,
-          "daily_delta": 225,
-          "comments": 0
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://deepmind.google/models/gemma/cellgemma/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50726701",
+          "metric_label": "517p · 108c",
+          "score": 517,
+          "daily_delta": 0,
+          "comments": 108
         }
       ]
     },
     {
       "rank": 14,
-      "canonical_key": "url:hetzner.com/ai/inference-api",
-      "slug": "hetzner-inference-api",
-      "status_badge": "NEW",
-      "title": "Hetzner Inference API",
-      "primary_url": "https://hetzner.com/ai/inference-api",
-      "domain": "hetzner.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://www.hetzner.com/ai/inference-api/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50712416",
-          "metric_label": "549p · 187c",
-          "score": 549,
-          "daily_delta": 0,
-          "comments": 187
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "canonical_key": "url:rtfeldman.com/roc-0.1.0",
-      "slug": "roc-version-0-1-0-eight-years-in-the-making",
-      "status_badge": "NEW",
-      "title": "Roc version 0.1.0, eight years in the making",
-      "primary_url": "https://rtfeldman.com/roc-0.1.0",
-      "domain": "rtfeldman.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://rtfeldman.com/roc-0.1.0",
-          "discussion_url": "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making",
-          "metric_label": "188p · 51c",
-          "score": 188,
-          "daily_delta": 0,
-          "comments": 51
-        }
-      ]
-    },
-    {
-      "rank": 16,
       "canonical_key": "url:atproto.com/blog/the-spaces-public-beta-is-now-live",
       "slug": "atproto-s-private-data-protocol-is-now-in-beta",
       "status_badge": "NEW",
@@ -388,25 +333,92 @@
           "display_name": "HN",
           "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
           "discussion_url": "https://news.ycombinator.com/item?id=50719485",
-          "metric_label": "355p · 150c",
-          "score": 355,
+          "metric_label": "398p · 158c",
+          "score": 398,
           "daily_delta": 0,
-          "comments": 150
+          "comments": 158
         },
         {
           "source": "lobsters",
           "display_name": "Lobste.rs",
           "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
           "discussion_url": "https://lobste.rs/s/jzpnds/atproto_s_private_data_protocol_is_now",
-          "metric_label": "29p · 4c",
-          "score": 29,
+          "metric_label": "30p · 4c",
+          "score": 30,
           "daily_delta": 0,
           "comments": 4
         }
       ]
     },
     {
+      "rank": 15,
+      "canonical_key": "hf:qwen/qwen3.8-27b",
+      "slug": "qwen-qwen3-8-27b",
+      "status_badge": "NEW",
+      "title": "Qwen/Qwen3.8-27B",
+      "primary_url": "https://huggingface.co/qwen/qwen3.8-27b",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (20.8k likes, 4.8M downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "discussion_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "metric_label": "20.8k likes",
+          "score": 20767,
+          "daily_delta": 227,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "canonical_key": "url:rtfeldman.com/roc-0.1.0",
+      "slug": "roc-version-0-1-0-eight-years-in-the-making",
+      "status_badge": "NEW",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "primary_url": "https://rtfeldman.com/roc-0.1.0",
+      "domain": "rtfeldman.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://rtfeldman.com/roc-0.1.0",
+          "discussion_url": "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making",
+          "metric_label": "191p · 52c",
+          "score": 191,
+          "daily_delta": 0,
+          "comments": 52
+        }
+      ]
+    },
+    {
       "rank": 17,
+      "canonical_key": "url:simonwillison.net/2026/nov/28/code-driven-ai-illustrations",
+      "slug": "code-driven-ai-illustrations-are-more-useful-than-imag",
+      "status_badge": "NEW",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "primary_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "domain": "simonwillison.net",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50724017",
+          "metric_label": "432p · 194c",
+          "score": 432,
+          "daily_delta": 0,
+          "comments": 194
+        }
+      ]
+    },
+    {
+      "rank": 18,
       "canonical_key": "hf:lightricks/ltx-2.5",
       "slug": "lightricks-ltx-2-5",
       "status_badge": "NEW",
@@ -422,21 +434,21 @@
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
           "discussion_url": "https://huggingface.co/Lightricks/LTX-2.5",
           "metric_label": "13.7k likes",
-          "score": 13691,
-          "daily_delta": 356,
+          "score": 13746,
+          "daily_delta": 359,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 18,
+      "rank": 19,
       "canonical_key": "hf:facebook/sam3",
       "slug": "facebook-sam3",
       "status_badge": "NEW",
       "title": "facebook/sam3",
       "primary_url": "https://huggingface.co/facebook/sam3",
       "domain": "huggingface.co",
-      "summary": "Open-weights mask generation model on HuggingFace (7.5k likes, 1.6M downloads).",
+      "summary": "Open-weights mask generation model on HuggingFace (7.6k likes, 1.6M downloads).",
       "source_count": 1,
       "evidence": [
         {
@@ -444,55 +456,32 @@
           "display_name": "HF",
           "url": "https://huggingface.co/facebook/sam3",
           "discussion_url": "https://huggingface.co/facebook/sam3",
-          "metric_label": "7.5k likes",
-          "score": 7540,
-          "daily_delta": 151,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 19,
-      "canonical_key": "hf:thinkingmachines/inkling-2-mini",
-      "slug": "thinkingmachines-inkling-2-mini",
-      "status_badge": "NEW",
-      "title": "thinkingmachines/Inkling-2-Mini",
-      "primary_url": "https://huggingface.co/thinkingmachines/inkling-2-mini",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (3.8k likes, 286.8k downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "discussion_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "metric_label": "3.8k likes",
-          "score": 3816,
-          "daily_delta": 958,
+          "metric_label": "7.6k likes",
+          "score": 7572,
+          "daily_delta": 156,
           "comments": 0
         }
       ]
     },
     {
       "rank": 20,
-      "canonical_key": "url:requesty.ai/blog/claude-5-minute-prompt-cache",
-      "slug": "claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-th",
+      "canonical_key": "url:nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "slug": "nvidia-partners-with-spacex-to-launch-datacenters-into",
       "status_badge": "NEW",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "primary_url": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
-      "domain": "requesty.ai",
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "primary_url": "https://nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "domain": "nextplatform.com",
       "source_count": 1,
       "evidence": [
         {
           "source": "hackernews",
           "display_name": "HN",
-          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-          "discussion_url": "https://news.ycombinator.com/item?id=50717029",
-          "metric_label": "423p · 188c",
-          "score": 423,
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+          "discussion_url": "https://news.ycombinator.com/item?id=50730556",
+          "metric_label": "91p · 239c",
+          "score": 91,
           "daily_delta": 0,
-          "comments": 188
+          "comments": 239
         }
       ]
     }
