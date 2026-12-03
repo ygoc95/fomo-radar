@@ -19,7 +19,7 @@
   <meta name="twitter:description" content="{{.MetaDescription}}" />
   <meta name="twitter:image" content="{{.OGImageURL}}" />{{end}}
   <link rel="icon" type="image/svg+xml" href="{{.BasePath}}/favicon.svg" />
-  <link rel="alternate" type="application/rss+xml" title="FOMO Radar Daily Top 20" href="{{.BasePath}}/rss.xml" />
+  <link rel="alternate" type="application/rss+xml" title="FOMO Radar — Software &amp; Tech" href="{{.BasePath}}/rss.xml" />
   <link rel="stylesheet" href="{{.BasePath}}/styles.css" />
   {{.JSONLD}}
 </head>
@@ -54,6 +54,14 @@
           <a href="{{.BasePath}}/archive/">Archive</a>
           <a href="{{.BasePath}}/rss.xml">RSS</a>
           <a href="{{.BasePath}}/api/today.json">JSON</a>
+          <span class="nav-social">
+            <a href="https://github.com/ygoc95" target="_blank" rel="noopener noreferrer" class="nav-icon-link" aria-label="GitHub (@ygoc95)" title="GitHub (@ygoc95)">
+              <svg class="nav-icon-svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            </a>
+            <a href="https://x.com/not_yigit" target="_blank" rel="noopener noreferrer" class="nav-icon-link" aria-label="X (@not_yigit)" title="X (@not_yigit)">
+              <svg class="nav-icon-svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M9.52 6.77 15.48 0h-1.41L8.9 5.88 4.76 0H0l6.25 8.91L0 16h1.41l5.46-6.21L11.24 16H16L9.52 6.77zm-1.93 2.2-.63-.89L1.92 1.04h2.17l4.07 5.7.63.89 5.29 7.4h-2.17l-4.32-6.06z"/></svg>
+            </a>
+          </span>
           <label for="theme-light" class="theme-toggle-label" title="Toggle Dark/Light theme"></label>
         </nav>
       </header>
@@ -61,7 +69,7 @@
       {{template "content" .}}
 
       <footer class="site-footer">
-        <span>FOMO Radar &middot; Daily Top 20 in Software &amp; Tech{{if .GoatCounterSite}} &middot; Cookieless analytics{{end}}</span>
+        <span>FOMO Radar &middot; Software &amp; Tech{{if .GoatCounterSite}} &middot; Cookieless analytics{{end}}</span>
         <span>
           <a href="{{.BasePath}}/">Today</a> &middot;
           <a href="{{.BasePath}}/archive/">Archive</a> &middot;

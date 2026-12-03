@@ -145,6 +145,33 @@ a {
   font-weight: 700;
 }
 
+.nav-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 12px;
+  border-left: 1px solid var(--border);
+}
+
+.nav-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  transition: color 0.12s ease;
+}
+
+.header-nav a.nav-icon-link:hover {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.nav-icon-svg {
+  width: 14px;
+  height: 14px;
+  display: block;
+}
+
 .theme-toggle-label {
   cursor: pointer;
   user-select: none;
@@ -287,7 +314,7 @@ a {
   flex-shrink: 0;
 }
 
-/* Ranks 04 - 20 List */
+/* Ranks 04+ List */
 .radar-list {
   border-top: 1px solid var(--border-strong);
   border-bottom: 1px solid var(--border-strong);
