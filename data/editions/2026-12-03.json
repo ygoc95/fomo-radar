@@ -1,9 +1,9 @@
 {
   "edition_date": "2026-12-03",
   "edition_number": 2,
-  "signals_scanned": 150,
+  "signals_scanned": 164,
   "sources_count": 5,
-  "generated_at": "2026-12-03T05:28:30.960141094Z",
+  "generated_at": "2026-12-03T11:45:51.638311149Z",
   "topics": [
     {
       "rank": 1,
@@ -20,20 +20,20 @@
           "display_name": "HN",
           "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
           "discussion_url": "https://news.ycombinator.com/item?id=50736464",
-          "metric_label": "599p · 143c",
-          "score": 599,
+          "metric_label": "844p · 188c",
+          "score": 844,
           "daily_delta": 0,
-          "comments": 143
+          "comments": 188
         },
         {
           "source": "lobsters",
           "display_name": "Lobste.rs",
           "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
           "discussion_url": "https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2",
-          "metric_label": "35p · 2c",
-          "score": 35,
+          "metric_label": "54p · 5c",
+          "score": 54,
           "daily_delta": 0,
-          "comments": 2
+          "comments": 5
         }
       ]
     },
@@ -53,47 +53,15 @@
           "display_name": "GitHub",
           "url": "https://github.com/wrong-nebula/forma",
           "discussion_url": "https://github.com/wrong-nebula/forma",
-          "metric_label": "+1.6k ★",
-          "score": 1615,
-          "daily_delta": 1615,
-          "comments": 24
+          "metric_label": "+2.7k ★",
+          "score": 2737,
+          "daily_delta": 2737,
+          "comments": 19
         }
       ]
     },
     {
       "rank": 3,
-      "canonical_key": "url:nsa.gov/press-room/press-releases-statements/press-release-view/article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
-      "slug": "nsa-advises-immediate-transition-to-post-quantum-crypt",
-      "status_badge": "DAY 2",
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "primary_url": "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
-      "domain": "nsa.gov",
-      "source_count": 2,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50730738",
-          "metric_label": "1850p · 920c",
-          "score": 1850,
-          "daily_delta": 0,
-          "comments": 920
-        },
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "discussion_url": "https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post",
-          "metric_label": "107p · 59c",
-          "score": 107,
-          "daily_delta": 0,
-          "comments": 59
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "canonical_key": "url:dwarkesh.com/p/no-internal-external-gap",
       "slug": "anthropic-and-openai-should-release-their-secret-inter",
       "status_badge": "NEW",
@@ -107,10 +75,42 @@
           "display_name": "HN",
           "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
           "discussion_url": "https://news.ycombinator.com/item?id=50735572",
-          "metric_label": "639p · 411c",
-          "score": 639,
+          "metric_label": "767p · 495c",
+          "score": 767,
           "daily_delta": 0,
-          "comments": 411
+          "comments": 495
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "canonical_key": "url:nsa.gov/press-room/press-releases-statements/press-release-view/article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+      "slug": "nsa-advises-immediate-transition-to-post-quantum-crypt",
+      "status_badge": "DAY 2",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "primary_url": "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+      "domain": "nsa.gov",
+      "source_count": 2,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50730738",
+          "metric_label": "2354p · 1152c",
+          "score": 2354,
+          "daily_delta": 0,
+          "comments": 1152
+        },
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "discussion_url": "https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post",
+          "metric_label": "137p · 74c",
+          "score": 137,
+          "daily_delta": 0,
+          "comments": 74
         }
       ]
     },
@@ -129,219 +129,15 @@
           "display_name": "HN",
           "url": "https://words.filippo.io/nsa-advisory/",
           "discussion_url": "https://news.ycombinator.com/item?id=50734452",
-          "metric_label": "705p · 211c",
-          "score": 705,
+          "metric_label": "956p · 279c",
+          "score": 956,
           "daily_delta": 0,
-          "comments": 211
+          "comments": 279
         }
       ]
     },
     {
       "rank": 6,
-      "canonical_key": "repo:mxhm11cr/wsm",
-      "slug": "mxhm11cr-wsm",
-      "status_badge": "NEW",
-      "title": "mxhm11cr/WSM",
-      "primary_url": "https://github.com/mxhm11cr/wsm",
-      "domain": "github.com",
-      "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/mxhm11cr/WSM",
-          "discussion_url": "https://github.com/mxhm11cr/WSM",
-          "metric_label": "+1.0k ★",
-          "score": 1032,
-          "daily_delta": 1032,
-          "comments": 23
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "canonical_key": "repo:elementalsouls/claude-bughunter",
-      "slug": "elementalsouls-claude-bughunter",
-      "status_badge": "DAY 2",
-      "title": "elementalsouls/Claude-BugHunter",
-      "primary_url": "https://github.com/elementalsouls/claude-bughunter",
-      "domain": "github.com",
-      "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24...",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "discussion_url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "metric_label": "+1.6k ★",
-          "score": 33414,
-          "daily_delta": 1595,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "canonical_key": "repo:mvanhorn/last30days-skill",
-      "slug": "mvanhorn-last30days-skill",
-      "status_badge": "NEW",
-      "title": "mvanhorn/last30days-skill",
-      "primary_url": "https://github.com/mvanhorn/last30days-skill",
-      "domain": "github.com",
-      "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket \u0026 15+ sources.",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "discussion_url": "https://github.com/mvanhorn/last30days-skill",
-          "metric_label": "+693 ★",
-          "score": 79714,
-          "daily_delta": 693,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "canonical_key": "url:nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "slug": "nvidia-partners-with-spacex-to-launch-datacenters-into",
-      "status_badge": "↑ +11",
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "primary_url": "https://nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "domain": "nextplatform.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-          "discussion_url": "https://news.ycombinator.com/item?id=50730556",
-          "metric_label": "379p · 1106c",
-          "score": 379,
-          "daily_delta": 0,
-          "comments": 1106
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "canonical_key": "hf:thinkingmachines/inkling-2-mini",
-      "slug": "thinkingmachines-inkling-2-mini",
-      "status_badge": "NEW",
-      "title": "thinkingmachines/Inkling-2-Mini",
-      "primary_url": "https://huggingface.co/thinkingmachines/inkling-2-mini",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (3.9k likes, 286.8k downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "discussion_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "metric_label": "3.9k likes",
-          "score": 3918,
-          "daily_delta": 900,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "canonical_key": "repo:hkuds/cli-anything",
-      "slug": "hkuds-cli-anything",
-      "status_badge": "NEW",
-      "title": "HKUDS/CLI-Anything",
-      "primary_url": "https://github.com/hkuds/cli-anything",
-      "domain": "github.com",
-      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/HKUDS/CLI-Anything",
-          "discussion_url": "https://github.com/HKUDS/CLI-Anything",
-          "metric_label": "+577 ★",
-          "score": 70107,
-          "daily_delta": 577,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "canonical_key": "repo:obra/superpowers",
-      "slug": "obra-superpowers",
-      "status_badge": "DAY 2",
-      "title": "obra/superpowers",
-      "primary_url": "https://github.com/obra/superpowers",
-      "domain": "github.com",
-      "summary": "An agentic skills framework \u0026 software development methodology that works.",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/obra/superpowers",
-          "discussion_url": "https://github.com/obra/superpowers",
-          "metric_label": "+973 ★",
-          "score": 331615,
-          "daily_delta": 973,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "canonical_key": "url:eugenrochko.com/robots",
-      "slug": "objections-to-ai",
-      "status_badge": "DAY 2",
-      "title": "Objections to \"AI\"",
-      "primary_url": "https://eugenrochko.com/robots",
-      "domain": "eugenrochko.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://eugenrochko.com/robots",
-          "discussion_url": "https://news.ycombinator.com/item?id=50729515",
-          "metric_label": "474p · 690c",
-          "score": 474,
-          "daily_delta": 0,
-          "comments": 690
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "canonical_key": "url:gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "slug": "gamemaker-adopts-godot-s-ai-policy-hoping-to-establish",
-      "status_badge": "NEW",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "primary_url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "domain": "gamemaker.io",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-          "discussion_url": "https://news.ycombinator.com/item?id=50729675",
-          "metric_label": "220p · 227c",
-          "score": 220,
-          "daily_delta": 0,
-          "comments": 227
-        }
-      ]
-    },
-    {
-      "rank": 15,
       "canonical_key": "repo:finiteloop/truss",
       "slug": "truss-a-programming-language-optimized-for-agent-writt",
       "status_badge": "NEW",
@@ -356,9 +152,9 @@
           "display_name": "GitHub",
           "url": "https://github.com/finiteloop/truss",
           "discussion_url": "https://github.com/finiteloop/truss",
-          "metric_label": "+156 ★",
-          "score": 624,
-          "daily_delta": 156,
+          "metric_label": "+171 ★",
+          "score": 686,
+          "daily_delta": 171,
           "comments": 24
         },
         {
@@ -366,54 +162,340 @@
           "display_name": "HN",
           "url": "https://github.com/finiteloop/truss",
           "discussion_url": "https://news.ycombinator.com/item?id=50733838",
-          "metric_label": "113p · 80c",
-          "score": 113,
+          "metric_label": "123p · 88c",
+          "score": 123,
           "daily_delta": 0,
-          "comments": 80
+          "comments": 88
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "canonical_key": "repo:mvanhorn/last30days-skill",
+      "slug": "mvanhorn-last30days-skill",
+      "status_badge": "NEW",
+      "title": "mvanhorn/last30days-skill",
+      "primary_url": "https://github.com/mvanhorn/last30days-skill",
+      "domain": "github.com",
+      "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket \u0026 15+ sources.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "discussion_url": "https://github.com/mvanhorn/last30days-skill",
+          "metric_label": "+687 ★",
+          "score": 79932,
+          "daily_delta": 687,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "canonical_key": "repo:elementalsouls/claude-bughunter",
+      "slug": "elementalsouls-claude-bughunter",
+      "status_badge": "DAY 2",
+      "title": "elementalsouls/Claude-BugHunter",
+      "primary_url": "https://github.com/elementalsouls/claude-bughunter",
+      "domain": "github.com",
+      "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24...",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "discussion_url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "metric_label": "+1.4k ★",
+          "score": 33823,
+          "daily_delta": 1418,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "canonical_key": "repo:hkuds/cli-anything",
+      "slug": "hkuds-cli-anything",
+      "status_badge": "NEW",
+      "title": "HKUDS/CLI-Anything",
+      "primary_url": "https://github.com/hkuds/cli-anything",
+      "domain": "github.com",
+      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "discussion_url": "https://github.com/HKUDS/CLI-Anything",
+          "metric_label": "+588 ★",
+          "score": 70258,
+          "daily_delta": 588,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "canonical_key": "repo:mxhm11cr/wsm",
+      "slug": "mxhm11cr-wsm",
+      "status_badge": "NEW",
+      "title": "mxhm11cr/WSM",
+      "primary_url": "https://github.com/mxhm11cr/wsm",
+      "domain": "github.com",
+      "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/mxhm11cr/WSM",
+          "discussion_url": "https://github.com/mxhm11cr/WSM",
+          "metric_label": "+813 ★",
+          "score": 1626,
+          "daily_delta": 813,
+          "comments": 14
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "canonical_key": "url:ai-killchain.airwars.org",
+      "slug": "anatomy-of-an-ai-kill-chain",
+      "status_badge": "NEW",
+      "title": "Anatomy of an AI Kill Chain",
+      "primary_url": "https://ai-killchain.airwars.org",
+      "domain": "ai-killchain.airwars.org",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://ai-killchain.airwars.org",
+          "discussion_url": "https://news.ycombinator.com/item?id=50742477",
+          "metric_label": "207p · 126c",
+          "score": 207,
+          "daily_delta": 0,
+          "comments": 126
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "canonical_key": "repo:jingyaogong/minimind",
+      "slug": "jingyaogong-minimind",
+      "status_badge": "NEW",
+      "title": "jingyaogong/minimind",
+      "primary_url": "https://github.com/jingyaogong/minimind",
+      "domain": "github.com",
+      "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/jingyaogong/minimind",
+          "discussion_url": "https://github.com/jingyaogong/minimind",
+          "metric_label": "+512 ★",
+          "score": 75104,
+          "daily_delta": 512,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "canonical_key": "repo:firecrawl/firecrawl",
+      "slug": "firecrawl-firecrawl",
+      "status_badge": "DAY 2",
+      "title": "firecrawl/firecrawl",
+      "primary_url": "https://github.com/firecrawl/firecrawl",
+      "domain": "github.com",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of...",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "discussion_url": "https://github.com/firecrawl/firecrawl",
+          "metric_label": "+969 ★",
+          "score": 215838,
+          "daily_delta": 969,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "canonical_key": "repo:google-labs-code/stitch-skills",
+      "slug": "google-labs-code-stitch-skills",
+      "status_badge": "NEW",
+      "title": "google-labs-code/stitch-skills",
+      "primary_url": "https://github.com/google-labs-code/stitch-skills",
+      "domain": "github.com",
+      "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with...",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "discussion_url": "https://github.com/google-labs-code/stitch-skills",
+          "metric_label": "+493 ★",
+          "score": 15939,
+          "daily_delta": 493,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "canonical_key": "repo:quixiai/nvdriver",
+      "slug": "quixiai-nvdriver",
+      "status_badge": "NEW",
+      "title": "QuixiAI/nvdriver",
+      "primary_url": "https://github.com/quixiai/nvdriver",
+      "domain": "github.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "discussion_url": "https://github.com/QuixiAI/nvdriver",
+          "metric_label": "+998 ★",
+          "score": 5990,
+          "daily_delta": 998,
+          "comments": 72
         }
       ]
     },
     {
       "rank": 16,
-      "canonical_key": "url:8e9f.github.io/amber_eye",
-      "slug": "amber-eye-a-slay-the-spire-engine-approaching-top-leve",
+      "canonical_key": "url:anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "slug": "joint-statement-on-transition-to-post-quantum-cryptogr",
       "status_badge": "NEW",
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "primary_url": "https://8e9f.github.io/amber_eye",
-      "domain": "8e9f.github.io",
-      "source_count": 2,
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "primary_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "domain": "openai.com",
+      "source_count": 1,
       "evidence": [
         {
           "source": "hackernews",
           "display_name": "HN",
-          "url": "https://8e9f.github.io/amber_eye/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50733552",
-          "metric_label": "207p · 95c",
-          "score": 207,
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50740554",
+          "metric_label": "373p · 345c",
+          "score": 373,
           "daily_delta": 0,
-          "comments": 95
-        },
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://8e9f.github.io/amber_eye/",
-          "discussion_url": "https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching",
-          "metric_label": "11p · 2c",
-          "score": 11,
-          "daily_delta": 0,
-          "comments": 2
+          "comments": 345
         }
       ]
     },
     {
       "rank": 17,
+      "canonical_key": "hf:thinkingmachines/inkling-2-mini",
+      "slug": "thinkingmachines-inkling-2-mini",
+      "status_badge": "NEW",
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "primary_url": "https://huggingface.co/thinkingmachines/inkling-2-mini",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (4.0k likes, 300.5k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "discussion_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "metric_label": "4.0k likes",
+          "score": 3952,
+          "daily_delta": 884,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "canonical_key": "repo:laravel/go",
+      "slug": "laravel-go",
+      "status_badge": "NEW",
+      "title": "Laravel Go",
+      "primary_url": "https://github.com/laravel/go",
+      "domain": "github.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://github.com/laravel/go",
+          "discussion_url": "https://news.ycombinator.com/item?id=50733083",
+          "metric_label": "249p · 184c",
+          "score": 249,
+          "daily_delta": 0,
+          "comments": 184
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "canonical_key": "repo:obra/superpowers",
+      "slug": "obra-superpowers",
+      "status_badge": "DAY 2",
+      "title": "obra/superpowers",
+      "primary_url": "https://github.com/obra/superpowers",
+      "domain": "github.com",
+      "summary": "An agentic skills framework \u0026 software development methodology that works.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/obra/superpowers",
+          "discussion_url": "https://github.com/obra/superpowers",
+          "metric_label": "+906 ★",
+          "score": 331852,
+          "daily_delta": 906,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "canonical_key": "repo:toeverything/affine",
+      "slug": "toeverything-affine",
+      "status_badge": "NEW",
+      "title": "toeverything/AFFiNE",
+      "primary_url": "https://github.com/toeverything/affine",
+      "domain": "github.com",
+      "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all...",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "discussion_url": "https://github.com/toeverything/AFFiNE",
+          "metric_label": "+448 ★",
+          "score": 81941,
+          "daily_delta": 448,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 21,
       "canonical_key": "hf:deepseek-ai/deepseek-v4.1-flash-1017",
       "slug": "deepseek-ai-deepseek-v4-1-flash-1017",
       "status_badge": "NEW",
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "primary_url": "https://huggingface.co/deepseek-ai/deepseek-v4.1-flash-1017",
       "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (5.2k likes, 564.9k downloads).",
+      "summary": "Open-weights image text to text model on HuggingFace (5.2k likes, 549.4k downloads).",
       "source_count": 1,
       "evidence": [
         {
@@ -422,36 +504,82 @@
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
           "discussion_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
           "metric_label": "5.2k likes",
-          "score": 5227,
-          "daily_delta": 146,
+          "score": 5237,
+          "daily_delta": 143,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 18,
-      "canonical_key": "url:shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please",
-      "slug": "can-we-stop-with-the-vulnerability-fear-uncertainty-an",
+      "rank": 22,
+      "canonical_key": "repo:mjmirza/app-store-compliance",
+      "slug": "mjmirza-app-store-compliance",
       "status_badge": "NEW",
-      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "primary_url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please",
-      "domain": "shubs.io",
+      "title": "mjmirza/app-store-compliance",
+      "primary_url": "https://github.com/mjmirza/app-store-compliance",
+      "domain": "github.com",
+      "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy...",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "discussion_url": "https://github.com/mjmirza/app-store-compliance",
+          "metric_label": "+399 ★",
+          "score": 10787,
+          "daily_delta": 399,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "canonical_key": "repo:xiaoyouchr/ghost-downloader-3",
+      "slug": "xiaoyouchr-ghost-downloader-3",
+      "status_badge": "DAY 2",
+      "title": "XiaoYouChR/Ghost-Downloader-3",
+      "primary_url": "https://github.com/xiaoyouchr/ghost-downloader-3",
+      "domain": "github.com",
+      "summary": "The only downloader you need",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "discussion_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "metric_label": "+834 ★",
+          "score": 23978,
+          "daily_delta": 834,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "canonical_key": "url:gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "slug": "gamemaker-adopts-godot-s-ai-policy-hoping-to-establish",
+      "status_badge": "NEW",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "primary_url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "domain": "gamemaker.io",
       "source_count": 1,
       "evidence": [
         {
           "source": "hackernews",
           "display_name": "HN",
-          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50723511",
-          "metric_label": "332p · 252c",
-          "score": 332,
+          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+          "discussion_url": "https://news.ycombinator.com/item?id=50729675",
+          "metric_label": "230p · 248c",
+          "score": 230,
           "daily_delta": 0,
-          "comments": 252
+          "comments": 248
         }
       ]
     },
     {
-      "rank": 19,
+      "rank": 25,
       "canonical_key": "url:xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean",
       "slug": "and-the-proof-is-checked-in-lean",
       "status_badge": "NEW",
@@ -473,14 +601,46 @@
       ]
     },
     {
-      "rank": 20,
+      "rank": 26,
+      "canonical_key": "url:8e9f.github.io/amber_eye",
+      "slug": "amber-eye-a-slay-the-spire-engine-approaching-top-leve",
+      "status_badge": "NEW",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "primary_url": "https://8e9f.github.io/amber_eye",
+      "domain": "8e9f.github.io",
+      "source_count": 2,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://8e9f.github.io/amber_eye/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50733552",
+          "metric_label": "236p · 102c",
+          "score": 236,
+          "daily_delta": 0,
+          "comments": 102
+        },
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://8e9f.github.io/amber_eye/",
+          "discussion_url": "https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching",
+          "metric_label": "13p · 2c",
+          "score": 13,
+          "daily_delta": 0,
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "rank": 27,
       "canonical_key": "hf:black-forest-labs/flux-3-image-klein-comfy",
       "slug": "black-forest-labs-flux-3-image-klein-comfy",
       "status_badge": "NEW",
       "title": "black-forest-labs/flux-3-image-klein-comfy",
       "primary_url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
       "domain": "huggingface.co",
-      "summary": "Open-weights image to image model on HuggingFace (4.0k likes, 812.6k downloads).",
+      "summary": "Open-weights image to image model on HuggingFace (4.0k likes, 822.1k downloads).",
       "source_count": 1,
       "evidence": [
         {
@@ -489,9 +649,525 @@
           "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
           "discussion_url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
           "metric_label": "4.0k likes",
-          "score": 3951,
-          "daily_delta": 157,
+          "score": 3963,
+          "daily_delta": 159,
           "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "canonical_key": "url:nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "slug": "nvidia-partners-with-spacex-to-launch-datacenters-into",
+      "status_badge": "DAY 2",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "primary_url": "https://nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "domain": "nextplatform.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+          "discussion_url": "https://news.ycombinator.com/item?id=50730556",
+          "metric_label": "484p · 1329c",
+          "score": 484,
+          "daily_delta": 0,
+          "comments": 1329
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "canonical_key": "hf:baidu/unlimited-svg",
+      "slug": "baidu-unlimited-svg",
+      "status_badge": "NEW",
+      "title": "baidu/Unlimited-SVG",
+      "primary_url": "https://huggingface.co/baidu/unlimited-svg",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (1.5k likes, 20.1k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "discussion_url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "metric_label": "1.5k likes",
+          "score": 1457,
+          "daily_delta": 1231,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "canonical_key": "repo:cathrynlavery/diagram-design",
+      "slug": "cathrynlavery-diagram-design",
+      "status_badge": "DAY 2",
+      "title": "cathrynlavery/diagram-design",
+      "primary_url": "https://github.com/cathrynlavery/diagram-design",
+      "domain": "github.com",
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "discussion_url": "https://github.com/cathrynlavery/diagram-design",
+          "metric_label": "+761 ★",
+          "score": 78258,
+          "daily_delta": 761,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "canonical_key": "url:irl.meta.com",
+      "slug": "meta-announces-irl-app",
+      "status_badge": "NEW",
+      "title": "Meta Announces IRL App",
+      "primary_url": "https://irl.meta.com",
+      "domain": "irl.meta.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://irl.meta.com/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50732953",
+          "metric_label": "163p · 191c",
+          "score": 163,
+          "daily_delta": 0,
+          "comments": 191
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "canonical_key": "hf:facebook/sam-3d-body-dinov3",
+      "slug": "facebook-sam-3d-body-dinov3",
+      "status_badge": "NEW",
+      "title": "facebook/sam-3d-body-dinov3",
+      "primary_url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+      "domain": "huggingface.co",
+      "summary": "Open-weights open weights model on HuggingFace (2.2k likes, 25.8k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+          "discussion_url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+          "metric_label": "2.2k likes",
+          "score": 2220,
+          "daily_delta": 199,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "canonical_key": "repo:tracer-cloud/opensre",
+      "slug": "tracer-cloud-opensre",
+      "status_badge": "NEW",
+      "title": "Tracer-Cloud/opensre",
+      "primary_url": "https://github.com/tracer-cloud/opensre",
+      "domain": "github.com",
+      "summary": "The open-source agent for CI/CD reliability.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "discussion_url": "https://github.com/Tracer-Cloud/opensre",
+          "metric_label": "+366 ★",
+          "score": 17814,
+          "daily_delta": 366,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "canonical_key": "url:eugenrochko.com/robots",
+      "slug": "objections-to-ai",
+      "status_badge": "DAY 2",
+      "title": "Objections to \"AI\"",
+      "primary_url": "https://eugenrochko.com/robots",
+      "domain": "eugenrochko.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://eugenrochko.com/robots",
+          "discussion_url": "https://news.ycombinator.com/item?id=50729515",
+          "metric_label": "484p · 695c",
+          "score": 484,
+          "daily_delta": 0,
+          "comments": 695
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "canonical_key": "url:ohadravid.github.io/posts/2026-11-list-of-slop",
+      "slug": "the-big-list-of-slop",
+      "status_badge": "DAY 2",
+      "title": "The Big List of Slop",
+      "primary_url": "https://ohadravid.github.io/posts/2026-11-list-of-slop",
+      "domain": "ohadravid.github.io",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+          "discussion_url": "https://lobste.rs/s/5kmyma/big_list_slop",
+          "metric_label": "175p · 40c",
+          "score": 175,
+          "daily_delta": 0,
+          "comments": 40
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "canonical_key": "url:tecolot.com",
+      "slug": "tecolot-native-terminal-for-macos",
+      "status_badge": "NEW",
+      "title": "Tecolot - Native terminal for macOS",
+      "primary_url": "https://tecolot.com",
+      "domain": "tecolot.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://tecolot.com/",
+          "discussion_url": "https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos",
+          "metric_label": "54p · 32c",
+          "score": 54,
+          "daily_delta": 0,
+          "comments": 32
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "canonical_key": "hf:unsloth/inkling-2-mini-gguf",
+      "slug": "unsloth-inkling-2-mini-gguf",
+      "status_badge": "NEW",
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "primary_url": "https://huggingface.co/unsloth/inkling-2-mini-gguf",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (1.7k likes, 5.2M downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "discussion_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "metric_label": "1.7k likes",
+          "score": 1714,
+          "daily_delta": 320,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "canonical_key": "url:cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "slug": "ai-adoption-is-an-org-design-problem",
+      "status_badge": "NEW",
+      "title": "AI adoption is an org design problem",
+      "primary_url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "domain": "cottageindustry.ai",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "discussion_url": "https://news.ycombinator.com/item?id=50733215",
+          "metric_label": "173p · 153c",
+          "score": 173,
+          "daily_delta": 0,
+          "comments": 153
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "canonical_key": "url:octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "slug": "take-care-redacting-webp-images",
+      "status_badge": "DAY 2",
+      "title": "Take care redacting WebP images",
+      "primary_url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "domain": "octet-stream.net",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+          "discussion_url": "https://lobste.rs/s/pyhph5/take_care_redacting_webp_images",
+          "metric_label": "110p · 14c",
+          "score": 110,
+          "daily_delta": 0,
+          "comments": 14
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "canonical_key": "hf:prism-ml/ternary-bonsai-2.5-27b-gguf",
+      "slug": "prism-ml-ternary-bonsai-2-5-27b-gguf",
+      "status_badge": "NEW",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "primary_url": "https://huggingface.co/prism-ml/ternary-bonsai-2.5-27b-gguf",
+      "domain": "huggingface.co",
+      "summary": "Open-weights text generation model on HuggingFace (1.1k likes, 962.5k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "discussion_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "metric_label": "1.1k likes",
+          "score": 1098,
+          "daily_delta": 589,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "canonical_key": "hf:qwen/qwen3.8-27b",
+      "slug": "qwen-qwen3-8-27b",
+      "status_badge": "DAY 2",
+      "title": "Qwen/Qwen3.8-27B",
+      "primary_url": "https://huggingface.co/qwen/qwen3.8-27b",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (20.8k likes, 4.6M downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "discussion_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "metric_label": "20.8k likes",
+          "score": 20837,
+          "daily_delta": 241,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "canonical_key": "hf:sulphurai/sulphur-3",
+      "slug": "sulphurai-sulphur-3",
+      "status_badge": "NEW",
+      "title": "SulphurAI/Sulphur-3",
+      "primary_url": "https://huggingface.co/sulphurai/sulphur-3",
+      "domain": "huggingface.co",
+      "summary": "Open-weights open weights model on HuggingFace (1.3k likes, 1.2M downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "discussion_url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "metric_label": "1.3k likes",
+          "score": 1349,
+          "daily_delta": 339,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "canonical_key": "url:anil.recoil.org/notes/ai-prepping",
+      "slug": "ai-prepping-for-the-medium-term",
+      "status_badge": "NEW",
+      "title": "AI 'prepping' for the medium term",
+      "primary_url": "https://anil.recoil.org/notes/ai-prepping",
+      "domain": "anil.recoil.org",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://anil.recoil.org/notes/ai-prepping",
+          "discussion_url": "https://news.ycombinator.com/item?id=50730923",
+          "metric_label": "160p · 180c",
+          "score": 160,
+          "daily_delta": 0,
+          "comments": 180
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "canonical_key": "url:forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
+      "slug": "continuwuity-v26-11-0",
+      "status_badge": "NEW",
+      "title": "Continuwuity v26.11.0",
+      "primary_url": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
+      "domain": "forgejo.ellis.link",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
+          "discussion_url": "https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0",
+          "metric_label": "43p · 5c",
+          "score": 43,
+          "daily_delta": 0,
+          "comments": 5
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "canonical_key": "hf:kandinskylab/kandinsky-imagesr-2.0",
+      "slug": "kandinskylab-kandinsky-imagesr-2-0",
+      "status_badge": "NEW",
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "primary_url": "https://huggingface.co/kandinskylab/kandinsky-imagesr-2.0",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image to image model on HuggingFace (583 likes, 7.9k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "discussion_url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "metric_label": "583 likes",
+          "score": 583,
+          "daily_delta": 473,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "canonical_key": "hf:lightricks/ltx-2.5",
+      "slug": "lightricks-ltx-2-5",
+      "status_badge": "DAY 2",
+      "title": "Lightricks/LTX-2.5",
+      "primary_url": "https://huggingface.co/lightricks/ltx-2.5",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image to video model on HuggingFace (13.8k likes, 3.0M downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "discussion_url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "metric_label": "13.8k likes",
+          "score": 13826,
+          "daily_delta": 365,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "canonical_key": "url:codeberg.org/ziglang/zig/pulls/37793",
+      "slug": "zig-gets-improved-float-parser-formatter",
+      "status_badge": "NEW",
+      "title": "Zig gets improved float parser/formatter",
+      "primary_url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "domain": "codeberg.org",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+          "discussion_url": "https://news.ycombinator.com/item?id=50733624",
+          "metric_label": "250p · 57c",
+          "score": 250,
+          "daily_delta": 0,
+          "comments": 57
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "canonical_key": "url:harelang.org/blog/2026-12-01-hare-0.26.3-released",
+      "slug": "hare-0-26-3-released",
+      "status_badge": "NEW",
+      "title": "Hare 0.26.3 released",
+      "primary_url": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released",
+      "domain": "harelang.org",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released/",
+          "discussion_url": "https://lobste.rs/s/ilslmt/hare_0_26_3_released",
+          "metric_label": "48p · 1c",
+          "score": 48,
+          "daily_delta": 0,
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "canonical_key": "url:onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+      "slug": "fortnite-is-now-available-on-linux-through-proton",
+      "status_badge": "NEW",
+      "title": "Fortnite is now available on Linux through Proton",
+      "primary_url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+      "domain": "twitter.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+          "discussion_url": "https://news.ycombinator.com/item?id=50732593",
+          "metric_label": "216p · 164c",
+          "score": 216,
+          "daily_delta": 0,
+          "comments": 164
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "canonical_key": "url:ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
+      "slug": "agent-harnesses-need-their-ebpf",
+      "status_badge": "NEW",
+      "title": "Agent harnesses need their eBPF",
+      "primary_url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
+      "domain": "ut-infraai.github.io",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50740535",
+          "metric_label": "182p · 43c",
+          "score": 182,
+          "daily_delta": 0,
+          "comments": 43
         }
       ]
     }
