@@ -39,4 +39,4 @@ Reddit blocks unauthenticated automated `.json`/`.rss` requests (`403`/`429`). T
 1. Push this repo to GitHub (`main` branch).
 2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
 3. In **Settings → Actions → General**, ensure **Workflow permissions** allow **Read and write permissions**.
-4. Run **Daily FOMO Radar** from the **Actions** tab (and let the `0 */4 * * *` 4-hour UTC cron run automatically).
+4. Run **Daily FOMO Radar** from the **Actions** tab (and let the `23 */4 * * *` 4-hour UTC cron run automatically).

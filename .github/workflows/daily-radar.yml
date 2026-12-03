@@ -2,7 +2,8 @@ name: Daily FOMO Radar
 
 on:
   schedule:
-    - cron: '0 */4 * * *'
+    # Off-peak minute (23) avoids GitHub Actions :00/:30 global thundering herd drops.
+    - cron: '23 */4 * * *'
   workflow_dispatch:
 
 permissions:
