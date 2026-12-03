@@ -53,8 +53,8 @@ func printUsage() {
 	fmt.Println(`FOMO Radar — Zero-API-Key Software & Tech Discovery + Static Site Generator
 
 Usage:
-  fomoradar run [flags]       Hydrate snapshots -> discover signals -> curate Top 20 -> build static site
-  fomoradar discover [flags]  Hydrate snapshots -> discover signals -> curate Top 20 -> save snapshot
+  fomoradar run [flags]       Hydrate snapshots -> discover signals -> curate Top 50 -> build static site
+  fomoradar discover [flags]  Hydrate snapshots -> discover signals -> curate Top 50 -> save snapshot
   fomoradar build [flags]     Hydrate snapshots -> build static site into --out
   fomoradar serve [flags]     Serve static output locally for preview`)
 }

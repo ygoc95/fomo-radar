@@ -14,7 +14,7 @@ import (
 )
 
 // RunDiscovery collects signals (or loads fixture), normalizes, clusters, scores,
-// curates the Top 20 deterministically, and persists both SQLite + JSON snapshot.
+// curates the Top 50 deterministically, and persists both SQLite + JSON snapshot.
 func RunDiscovery(ctx context.Context, cfg config.Config, st store.Store) (*model.DailyEdition, error) {
 	now := time.Now().UTC()
 	since := now.Add(-36 * time.Hour)
@@ -81,11 +81,11 @@ func RunDiscovery(ctx context.Context, cfg config.Config, st store.Store) (*mode
 		return nil, fmt.Errorf("load cluster history: %w", err)
 	}
 
-	candidates := ScoreClusters(clusters, histMap, now, 40)
+	candidates := ScoreClusters(clusters, histMap, now, 100)
 	log.Printf("[pipeline] %d raw -> %d normalized -> %d clusters -> %d top candidates",
 		len(rawSignals), len(normalized), len(clusters), len(candidates))
 
-	edition := curator.CurateTop20(cfg.EditionDate, candidates, len(normalized), activeSources)
+	edition := curator.CurateTop50(cfg.EditionDate, candidates, len(normalized), activeSources)
 
 	edNum, err := st.NextEditionNumber(ctx, cfg.EditionDate)
 	if err != nil {

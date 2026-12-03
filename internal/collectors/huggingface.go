@@ -56,7 +56,7 @@ func (c *HuggingFaceCollector) Fetch(ctx context.Context, since time.Time) ([]mo
 	} else {
 		succeeded++
 		for i, p := range papers {
-			if i >= 20 {
+			if i >= 25 {
 				break
 			}
 			id := strings.TrimSpace(p.Paper.ID)
