@@ -12,9 +12,16 @@ import (
 
 var nonSlugRe = regexp.MustCompile(`[^a-z0-9]+`)
 
-// CurateTop20 deterministically selects a diverse, clean Top 20 DailyEdition with zero LLM/API calls.
-func CurateTop20(editionDate string, candidates []model.TopicCluster, scannedCount, sourcesCount int) *model.DailyEdition {
-	selected := selectDiverseCandidates(candidates, 20, 6)
+const (
+	// DefaultTopicLimit is the target number of topics per daily edition.
+	DefaultTopicLimit = 50
+	// DefaultMaxPerSingleSource prevents any single platform from dominating the curated list.
+	DefaultMaxPerSingleSource = 15
+)
+
+// CurateTop50 deterministically selects a diverse, clean Top 50 DailyEdition with zero LLM/API calls.
+func CurateTop50(editionDate string, candidates []model.TopicCluster, scannedCount, sourcesCount int) *model.DailyEdition {
+	selected := selectDiverseCandidates(candidates, DefaultTopicLimit, DefaultMaxPerSingleSource)
 	usedSlugs := make(map[string]bool)
 
 	topics := make([]model.EditionTopic, 0, len(selected))

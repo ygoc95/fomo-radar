@@ -107,6 +107,9 @@ func TestBuildSiteSEOOGAndGoatCounter(t *testing.T) {
 		`<svg class="src-svg"`,
 		`href="/fomo-radar/favicon.svg"`,
 		`class="brand-logo"`,
+		`href="https://github.com/ygoc95"`,
+		`href="https://x.com/not_yigit"`,
+		`Software &amp; Tech &middot; Edition #7`,
 		`data-goatcounter="https://ygoc95.goatcounter.com/count"`,
 		`Cookieless analytics`,
 	}
@@ -114,6 +117,9 @@ func TestBuildSiteSEOOGAndGoatCounter(t *testing.T) {
 		if !strings.Contains(html, want) {
 			t.Fatalf("index.html missing %q", want)
 		}
+	}
+	if strings.Contains(html, "Top 20") {
+		t.Fatalf("index.html should not contain legacy Top 20 copy")
 	}
 
 	dayBytes, err := os.ReadFile(filepath.Join(outDir, "day", "2026-12-02", "index.html"))

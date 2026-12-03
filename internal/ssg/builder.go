@@ -124,7 +124,7 @@ func BuildSite(cfg config.Config, editions []model.DailyEdition) error {
 		}
 
 		vm := editionView{
-			PageTitle:       fmt.Sprintf("FOMO Radar — %s Daily Top 20", ed.EditionDate),
+			PageTitle:       fmt.Sprintf("FOMO Radar — %s Software & Tech", ed.EditionDate),
 			MetaDescription: fmt.Sprintf("Top %d trending software and technology topics on %s.", len(ed.Topics), ed.EditionDate),
 			CanonicalURL:    dayCanon,
 			OGImageURL:      ogImageURL,
@@ -169,7 +169,7 @@ func BuildSite(cfg config.Config, editions []model.DailyEdition) error {
 
 	avm := archiveView{
 		PageTitle:       "Archive — FOMO Radar",
-		MetaDescription: "Daily Top 20 Software & Technology Radar Archive",
+		MetaDescription: "Daily Software & Technology Radar Archive",
 		CanonicalURL:    siteURL + "/archive/",
 		OGImageURL:      ogImageURL,
 		PagePath:        basePath + "/archive/",
@@ -217,7 +217,7 @@ func buildEditionJSONLD(pageURL string, ed model.DailyEdition) template.HTML {
 	doc := map[string]any{
 		"@context":        "https://schema.org",
 		"@type":           "ItemList",
-		"name":            fmt.Sprintf("FOMO Radar — %s Daily Top 20", ed.EditionDate),
+		"name":            fmt.Sprintf("FOMO Radar — %s Software & Tech", ed.EditionDate),
 		"url":             pageURL,
 		"numberOfItems":   len(items),
 		"itemListElement": items,
@@ -310,9 +310,9 @@ func writeRSS(targetPath, siteURL string, latest model.DailyEdition) error {
 	feed := rssFeed{
 		Version: "2.0",
 		Channel: rssChannel{
-			Title:       "FOMO Radar — Daily Top 20 in Software & Tech",
+			Title:       "FOMO Radar — Software & Tech",
 			Link:        siteURL + "/",
-			Description: fmt.Sprintf("Daily Top 20 trending software engineering and technology topics (%s).", latest.EditionDate),
+			Description: fmt.Sprintf("Daily top %d trending software engineering and technology topics (%s).", len(latest.Topics), latest.EditionDate),
 			Language:    "en-us",
 			PubDate:     pub.Format(time.RFC1123Z),
 			Items:       items,

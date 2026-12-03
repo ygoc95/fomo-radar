@@ -39,7 +39,7 @@ func TestEndToEndMultiDayFixturePipeline(t *testing.T) {
 	if err != nil {
 		t.Fatalf("RunDiscovery day 1: %v", err)
 	}
-	if ed1.EditionNumber != 1 || len(ed1.Topics) != 20 {
+	if ed1.EditionNumber != 1 || len(ed1.Topics) < 20 || len(ed1.Topics) > 50 {
 		t.Fatalf("unexpected day 1 edition: num=%d topics=%d", ed1.EditionNumber, len(ed1.Topics))
 	}
 	_ = st.Close()
@@ -65,7 +65,7 @@ func TestEndToEndMultiDayFixturePipeline(t *testing.T) {
 	if err != nil {
 		t.Fatalf("RunDiscovery day 2: %v", err)
 	}
-	if ed2.EditionNumber != 2 || len(ed2.Topics) != 20 {
+	if ed2.EditionNumber != 2 || len(ed2.Topics) != len(ed1.Topics) {
 		t.Fatalf("unexpected day 2 edition: num=%d topics=%d", ed2.EditionNumber, len(ed2.Topics))
 	}
 

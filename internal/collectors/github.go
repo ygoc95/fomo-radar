@@ -180,7 +180,7 @@ func extractTrendingArticle(article *html.Node, now time.Time) (model.RawSignal,
 func (c *GitHubCollector) fetchSearchFastRising(ctx context.Context) ([]model.RawSignal, error) {
 	now := time.Now().UTC()
 	createdAfter := now.AddDate(0, 0, -7).Format("2006-01-02")
-	u := fmt.Sprintf("https://api.github.com/search/repositories?q=created:>%s&sort=stars&order=desc&per_page=20", createdAfter)
+	u := fmt.Sprintf("https://api.github.com/search/repositories?q=created:>%s&sort=stars&order=desc&per_page=30", createdAfter)
 
 	headers := map[string]string{
 		"Accept": "application/vnd.github+json",

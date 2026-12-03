@@ -89,7 +89,11 @@ func ScoreClusters(clusters []model.TopicCluster, history map[string]model.Clust
 	}
 
 	if maxCandidates > 0 {
-		return SelectDiverseTop(scored, maxCandidates, 10)
+		maxPerSource := maxCandidates / 4
+		if maxPerSource < 10 {
+			maxPerSource = 10
+		}
+		return SelectDiverseTop(scored, maxCandidates, maxPerSource)
 	}
 	return scored
 }

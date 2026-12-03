@@ -19,7 +19,7 @@
 {{define "content"}}
 <main>
   <div class="edition-meta">
-    <span>Top {{len .Edition.Topics}} in software &amp; tech &middot; Edition #{{.Edition.EditionNumber}}</span>
+    <span>Software &amp; Tech &middot; Edition #{{.Edition.EditionNumber}}</span>
     <span>{{.Edition.SignalsScanned}} signals across {{.Edition.SourcesCount}} sources &middot; Updated {{.Edition.GeneratedAt.UTC.Format "15:04 UTC"}}</span>
   </div>
 
@@ -54,7 +54,7 @@
   </section>
 
   {{if .Feed}}
-  <section aria-label="Ranks 4 to 20">
+  <section aria-label="Ranks 4 to {{len .Edition.Topics}}">
     <div class="radar-list">
       {{range .Feed}}
       <article class="radar-row">

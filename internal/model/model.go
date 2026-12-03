@@ -52,7 +52,7 @@ type TopicCluster struct {
 	NewestAt     time.Time        `json:"newest_at"`
 }
 
-// EditionTopic is a finalized Top 20 topic within a daily edition (no public score, no category).
+// EditionTopic is a finalized Top 50 topic within a daily edition (no public score, no category).
 type EditionTopic struct {
 	Rank         int              `json:"rank"`
 	CanonicalKey string           `json:"canonical_key"`
@@ -73,7 +73,7 @@ type ClusterHistory struct {
 	LastDate string `json:"last_date"`
 }
 
-// DailyEdition is the immutable snapshot for a single day's Top 20 software & tech radar.
+// DailyEdition is the immutable snapshot for a single day's Top 50 software & tech radar.
 type DailyEdition struct {
 	EditionDate    string         `json:"edition_date"`
 	EditionNumber  int            `json:"edition_number"`
