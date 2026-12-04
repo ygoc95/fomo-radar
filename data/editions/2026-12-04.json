@@ -3,7 +3,7 @@
   "edition_number": 3,
   "signals_scanned": 144,
   "sources_count": 5,
-  "generated_at": "2026-12-04T13:01:21.396892372Z",
+  "generated_at": "2026-12-04T13:04:24.066211786Z",
   "topics": [
     {
       "rank": 1,
@@ -21,8 +21,8 @@
           "display_name": "HN",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
           "discussion_url": "https://news.ycombinator.com/item?id=50755448",
-          "metric_label": "788p · 178c",
-          "score": 788,
+          "metric_label": "789p · 178c",
+          "score": 789,
           "daily_delta": 0,
           "comments": 178
         },
@@ -32,8 +32,8 @@
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
           "discussion_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
           "metric_label": "3.1k likes",
-          "score": 3085,
-          "daily_delta": 2855,
+          "score": 3091,
+          "daily_delta": 2860,
           "comments": 0
         }
       ]
@@ -55,7 +55,7 @@
           "url": "https://github.com/mattpocock/skills",
           "discussion_url": "https://github.com/mattpocock/skills",
           "metric_label": "+743 ★",
-          "score": 338988,
+          "score": 338991,
           "daily_delta": 743,
           "comments": 0
         }
@@ -77,7 +77,7 @@
           "url": "https://github.com/MiniMax-AI/MiniMax-M4",
           "discussion_url": "https://github.com/MiniMax-AI/MiniMax-M4",
           "metric_label": "+396 ★",
-          "score": 792,
+          "score": 793,
           "daily_delta": 396,
           "comments": 2
         },
@@ -109,8 +109,8 @@
           "display_name": "HN",
           "url": "https://drawsolve.com/blog/building-with-ai",
           "discussion_url": "https://news.ycombinator.com/item?id=50754860",
-          "metric_label": "668p · 328c",
-          "score": 668,
+          "metric_label": "670p · 328c",
+          "score": 670,
           "daily_delta": 0,
           "comments": 328
         }
@@ -176,7 +176,7 @@
           "url": "https://github.com/andrewyng/openworker",
           "discussion_url": "https://github.com/andrewyng/openworker",
           "metric_label": "+291 ★",
-          "score": 20196,
+          "score": 20197,
           "daily_delta": 291,
           "comments": 0
         }
@@ -207,8 +207,8 @@
           "display_name": "HN",
           "url": "https://github.com/NebuSec/ArtexPot",
           "discussion_url": "https://news.ycombinator.com/item?id=50752625",
-          "metric_label": "115p · 29c",
-          "score": 115,
+          "metric_label": "116p · 29c",
+          "score": 116,
           "daily_delta": 0,
           "comments": 29
         }
@@ -229,10 +229,10 @@
           "display_name": "HN",
           "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
           "discussion_url": "https://news.ycombinator.com/item?id=50756365",
-          "metric_label": "276p · 230c",
-          "score": 276,
+          "metric_label": "278p · 231c",
+          "score": 278,
           "daily_delta": 0,
-          "comments": 230
+          "comments": 231
         }
       ]
     },
@@ -251,38 +251,15 @@
           "display_name": "HN",
           "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
           "discussion_url": "https://news.ycombinator.com/item?id=50752861",
-          "metric_label": "328p · 238c",
+          "metric_label": "328p · 239c",
           "score": 328,
           "daily_delta": 0,
-          "comments": 238
+          "comments": 239
         }
       ]
     },
     {
       "rank": 11,
-      "canonical_key": "repo:cursor/plugins",
-      "slug": "cursor-plugins",
-      "status_badge": "NEW",
-      "title": "cursor/plugins",
-      "primary_url": "https://github.com/cursor/plugins",
-      "domain": "github.com",
-      "summary": "Cursor plugin specification and official plugins",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/cursor/plugins",
-          "discussion_url": "https://github.com/cursor/plugins",
-          "metric_label": "+279 ★",
-          "score": 21526,
-          "daily_delta": 279,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 12,
       "canonical_key": "repo:luka0x12/lyra",
       "slug": "luka0x12-lyra",
       "status_badge": "NEW",
@@ -301,6 +278,29 @@
           "score": 1108,
           "daily_delta": 554,
           "comments": 3
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "canonical_key": "repo:cursor/plugins",
+      "slug": "cursor-plugins",
+      "status_badge": "NEW",
+      "title": "cursor/plugins",
+      "primary_url": "https://github.com/cursor/plugins",
+      "domain": "github.com",
+      "summary": "Cursor plugin specification and official plugins",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/cursor/plugins",
+          "discussion_url": "https://github.com/cursor/plugins",
+          "metric_label": "+279 ★",
+          "score": 21526,
+          "daily_delta": 279,
+          "comments": 0
         }
       ]
     },
@@ -385,10 +385,10 @@
           "display_name": "HN",
           "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
           "discussion_url": "https://news.ycombinator.com/item?id=50748168",
-          "metric_label": "706p · 564c",
-          "score": 706,
+          "metric_label": "707p · 565c",
+          "score": 707,
           "daily_delta": 0,
-          "comments": 564
+          "comments": 565
         }
       ]
     },
@@ -409,7 +409,7 @@
           "url": "https://github.com/thesysdev/openui",
           "discussion_url": "https://github.com/thesysdev/openui",
           "metric_label": "+222 ★",
-          "score": 16758,
+          "score": 16759,
           "daily_delta": 222,
           "comments": 0
         }
@@ -446,7 +446,7 @@
       "title": "unsloth/Qwen4-35B-A3B-GGUF",
       "primary_url": "https://huggingface.co/unsloth/qwen4-35b-a3b-gguf",
       "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (914 likes, 0 downloads).",
+      "summary": "Open-weights image text to text model on HuggingFace (917 likes, 0 downloads).",
       "source_count": 1,
       "evidence": [
         {
@@ -454,9 +454,9 @@
           "display_name": "HF",
           "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
           "discussion_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "metric_label": "914 likes",
-          "score": 914,
-          "daily_delta": 881,
+          "metric_label": "917 likes",
+          "score": 917,
+          "daily_delta": 884,
           "comments": 0
         }
       ]
@@ -478,7 +478,7 @@
           "url": "https://github.com/TauricResearch/TradingAgents",
           "discussion_url": "https://github.com/TauricResearch/TradingAgents",
           "metric_label": "+212 ★",
-          "score": 124762,
+          "score": 124763,
           "daily_delta": 212,
           "comments": 0
         }
@@ -486,28 +486,6 @@
     },
     {
       "rank": 21,
-      "canonical_key": "url:lr0.org/blog/p/winxp",
-      "slug": "an-interactive-reading-of-the-leaked-windows-xp-source",
-      "status_badge": "NEW",
-      "title": "An interactive reading of the leaked Windows XP source code",
-      "primary_url": "https://lr0.org/blog/p/winxp",
-      "domain": "lr0.org",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://lr0.org/blog/p/winxp/",
-          "discussion_url": "https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp",
-          "metric_label": "34p · 8c",
-          "score": 34,
-          "daily_delta": 0,
-          "comments": 8
-        }
-      ]
-    },
-    {
-      "rank": 22,
       "canonical_key": "repo:wrong-nebula/forma",
       "slug": "wrong-nebula-forma",
       "status_badge": "DAY 2",
@@ -523,14 +501,14 @@
           "url": "https://github.com/wrong-nebula/forma",
           "discussion_url": "https://github.com/wrong-nebula/forma",
           "metric_label": "+3.4k ★",
-          "score": 6720,
-          "daily_delta": 3360,
+          "score": 6724,
+          "daily_delta": 3362,
           "comments": 60
         }
       ]
     },
     {
-      "rank": 23,
+      "rank": 22,
       "canonical_key": "url:blog.hboeck.de/archives/910-how-i-almost-found-the-emudhra-d4-private-key.html",
       "slug": "how-i-almost-found-the-emudhra-d-4-private-key",
       "status_badge": "NEW",
@@ -552,7 +530,7 @@
       ]
     },
     {
-      "rank": 24,
+      "rank": 23,
       "canonical_key": "url:eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance",
       "slug": "redmond-wa-police-secretly-implemented-ai-mass-surveil",
       "status_badge": "NEW",
@@ -574,7 +552,7 @@
       ]
     },
     {
-      "rank": 25,
+      "rank": 24,
       "canonical_key": "url:openeurollm.eu/blog/prelude-announcement",
       "slug": "prelude-9b-open-european-model",
       "status_badge": "DAY 2",
@@ -588,15 +566,15 @@
           "display_name": "HN",
           "url": "https://openeurollm.eu/blog/prelude-announcement",
           "discussion_url": "https://news.ycombinator.com/item?id=50749376",
-          "metric_label": "919p · 239c",
-          "score": 919,
+          "metric_label": "921p · 241c",
+          "score": 921,
           "daily_delta": 0,
-          "comments": 239
+          "comments": 241
         }
       ]
     },
     {
-      "rank": 26,
+      "rank": 25,
       "canonical_key": "repo:nwflower/reims-go",
       "slug": "nwflower-reims-go",
       "status_badge": "NEW",
@@ -615,6 +593,28 @@
           "score": 2198,
           "daily_delta": 314,
           "comments": 47
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "canonical_key": "url:lr0.org/blog/p/winxp",
+      "slug": "an-interactive-reading-of-the-leaked-windows-xp-source",
+      "status_badge": "NEW",
+      "title": "An interactive reading of the leaked Windows XP source code",
+      "primary_url": "https://lr0.org/blog/p/winxp",
+      "domain": "lr0.org",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://lr0.org/blog/p/winxp/",
+          "discussion_url": "https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp",
+          "metric_label": "34p · 8c",
+          "score": 34,
+          "daily_delta": 0,
+          "comments": 8
         }
       ]
     },
@@ -655,9 +655,9 @@
           "display_name": "GitHub",
           "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
           "discussion_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-          "metric_label": "+294 ★",
-          "score": 1179,
-          "daily_delta": 294,
+          "metric_label": "+295 ★",
+          "score": 1180,
+          "daily_delta": 295,
           "comments": 0
         }
       ]
@@ -677,10 +677,10 @@
           "display_name": "HN",
           "url": "https://bexx.io/post/future-of-software-is-open-source/",
           "discussion_url": "https://news.ycombinator.com/item?id=50757204",
-          "metric_label": "136p · 93c",
-          "score": 136,
+          "metric_label": "138p · 95c",
+          "score": 138,
           "daily_delta": 0,
-          "comments": 93
+          "comments": 95
         }
       ]
     },
@@ -699,8 +699,8 @@
           "display_name": "HN",
           "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
           "discussion_url": "https://news.ycombinator.com/item?id=50754549",
-          "metric_label": "183p · 178c",
-          "score": 183,
+          "metric_label": "184p · 178c",
+          "score": 184,
           "daily_delta": 0,
           "comments": 178
         }
@@ -722,9 +722,9 @@
           "display_name": "GitHub",
           "url": "https://github.com/mxhm11cr/WSM",
           "discussion_url": "https://github.com/mxhm11cr/WSM",
-          "metric_label": "+935 ★",
-          "score": 2806,
-          "daily_delta": 935,
+          "metric_label": "+937 ★",
+          "score": 2812,
+          "daily_delta": 937,
           "comments": 45
         }
       ]
@@ -823,6 +823,28 @@
     },
     {
       "rank": 36,
+      "canonical_key": "repo:lobomfz/victory-xmem",
+      "slug": "lobomfz-victory-xmem",
+      "status_badge": "NEW",
+      "title": "lobomfz/VIctory-xmem",
+      "primary_url": "https://github.com/lobomfz/victory-xmem",
+      "domain": "github.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/lobomfz/VIctory-xmem",
+          "discussion_url": "https://github.com/lobomfz/VIctory-xmem",
+          "metric_label": "+284 ★",
+          "score": 1989,
+          "daily_delta": 284,
+          "comments": 204
+        }
+      ]
+    },
+    {
+      "rank": 37,
       "canonical_key": "url:kitsonkelly.com/posts/demise-of-deno",
       "slug": "the-demise-of-deno",
       "status_badge": "NEW",
@@ -844,28 +866,6 @@
       ]
     },
     {
-      "rank": 37,
-      "canonical_key": "repo:lobomfz/victory-xmem",
-      "slug": "lobomfz-victory-xmem",
-      "status_badge": "NEW",
-      "title": "lobomfz/VIctory-xmem",
-      "primary_url": "https://github.com/lobomfz/victory-xmem",
-      "domain": "github.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/lobomfz/VIctory-xmem",
-          "discussion_url": "https://github.com/lobomfz/VIctory-xmem",
-          "metric_label": "+283 ★",
-          "score": 1986,
-          "daily_delta": 283,
-          "comments": 204
-        }
-      ]
-    },
-    {
       "rank": 38,
       "canonical_key": "repo:sarvarbekabdupattoyev/dictator-win",
       "slug": "sarvarbekabdupattoyev-dictator-win",
@@ -881,9 +881,9 @@
           "display_name": "GitHub",
           "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
           "discussion_url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-          "metric_label": "+197 ★",
-          "score": 394,
-          "daily_delta": 197,
+          "metric_label": "+203 ★",
+          "score": 407,
+          "daily_delta": 203,
           "comments": 0
         }
       ]
@@ -949,7 +949,7 @@
           "url": "https://github.com/Kenzamn/lily",
           "discussion_url": "https://github.com/Kenzamn/lily",
           "metric_label": "+221 ★",
-          "score": 442,
+          "score": 443,
           "daily_delta": 221,
           "comments": 4
         }
@@ -1030,7 +1030,7 @@
       "title": "openbmb/MiniCPM5-15B-A2.5B",
       "primary_url": "https://huggingface.co/openbmb/minicpm5-15b-a2.5b",
       "domain": "huggingface.co",
-      "summary": "Open-weights text generation model on HuggingFace (554 likes, 15 downloads).",
+      "summary": "Open-weights text generation model on HuggingFace (555 likes, 15 downloads).",
       "source_count": 1,
       "evidence": [
         {
@@ -1038,8 +1038,8 @@
           "display_name": "HF",
           "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
           "discussion_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-          "metric_label": "554 likes",
-          "score": 554,
+          "metric_label": "555 likes",
+          "score": 555,
           "daily_delta": 167,
           "comments": 0
         }
@@ -1060,8 +1060,8 @@
           "display_name": "HN",
           "url": "https://github.com/pihedy/laravel-cobol",
           "discussion_url": "https://news.ycombinator.com/item?id=50748433",
-          "metric_label": "452p · 157c",
-          "score": 452,
+          "metric_label": "453p · 157c",
+          "score": 453,
           "daily_delta": 0,
           "comments": 157
         }
@@ -1082,8 +1082,8 @@
           "display_name": "HN",
           "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
           "discussion_url": "https://news.ycombinator.com/item?id=50758542",
-          "metric_label": "96p · 33c",
-          "score": 96,
+          "metric_label": "99p · 33c",
+          "score": 99,
           "daily_delta": 0,
           "comments": 33
         }
