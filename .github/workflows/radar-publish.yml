@@ -1,8 +1,6 @@
 name: FOMO Radar Publish
 
 on:
-  schedule:
-    - cron: '37 0,4,8,12,16,20 * * *'
   push:
     branches:
       - main
@@ -10,6 +8,8 @@ on:
       - 'data/editions/**'
       - 'README.md'
       - 'LICENSE'
+  # Scheduled runs are triggered externally via workflow_dispatch (cron-job.org)
+  # to avoid GitHub Actions `schedule` drops and multi-hour delays.
   workflow_dispatch:
 
 permissions:
