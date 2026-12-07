@@ -1,0 +1,1145 @@
+{
+  "edition_date": "2026-12-07",
+  "edition_number": 6,
+  "signals_scanned": 149,
+  "sources_count": 5,
+  "generated_at": "2026-12-07T01:01:16.368184381Z",
+  "topics": [
+    {
+      "rank": 1,
+      "canonical_key": "url:newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "slug": "lutnick-meddled-in-nvidia-probes-so-much-that-his-depu",
+      "status_badge": "NEW",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "primary_url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "domain": "newrepublic.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+          "discussion_url": "https://news.ycombinator.com/item?id=50787332",
+          "metric_label": "408p · 245c",
+          "score": 408,
+          "daily_delta": 0,
+          "comments": 245
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "canonical_key": "url:hackernoon.com/the-last-human-release-of-sqlite",
+      "slug": "the-last-human-release-of-sqlite",
+      "status_badge": "NEW",
+      "title": "The Last Human Release of SQLite",
+      "primary_url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "domain": "hackernoon.com",
+      "source_count": 2,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+          "discussion_url": "https://news.ycombinator.com/item?id=50787024",
+          "metric_label": "60p · 6c",
+          "score": 60,
+          "daily_delta": 0,
+          "comments": 6
+        },
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+          "discussion_url": "https://lobste.rs/s/cljmxt/last_human_release_sqlite",
+          "metric_label": "51p · 6c",
+          "score": 51,
+          "daily_delta": 0,
+          "comments": 6
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "canonical_key": "repo:larpcity/larp",
+      "slug": "larpcity-larp",
+      "status_badge": "NEW",
+      "title": "larpcity/larp",
+      "primary_url": "https://github.com/larpcity/larp",
+      "domain": "github.com",
+      "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/larpcity/larp",
+          "discussion_url": "https://github.com/larpcity/larp",
+          "metric_label": "+2.9k ★",
+          "score": 5853,
+          "daily_delta": 2926,
+          "comments": 1278
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "canonical_key": "repo:rindig/icm-architect",
+      "slug": "rindig-icm-architect",
+      "status_badge": "DAY 2",
+      "title": "RinDig/icm-architect",
+      "primary_url": "https://github.com/rindig/icm-architect",
+      "domain": "github.com",
+      "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder...",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/RinDig/icm-architect",
+          "discussion_url": "https://github.com/RinDig/icm-architect",
+          "metric_label": "+2.7k ★",
+          "score": 7316,
+          "daily_delta": 2723,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "canonical_key": "url:hy.tencent.ai/research/hymath",
+      "slug": "making-open-source-models-reliable-research-assistants",
+      "status_badge": "DAY 2",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "primary_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "domain": "hy.tencent.ai",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "discussion_url": "https://news.ycombinator.com/item?id=50784883",
+          "metric_label": "761p · 282c",
+          "score": 761,
+          "daily_delta": 0,
+          "comments": 282
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "canonical_key": "url:gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "slug": "llm-ui-smells-and-how-to-avoid-them",
+      "status_badge": "DAY 2",
+      "title": "LLM UI smells and how to avoid them",
+      "primary_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "domain": "gist.github.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "discussion_url": "https://news.ycombinator.com/item?id=50783703",
+          "metric_label": "696p · 278c",
+          "score": 696,
+          "daily_delta": 0,
+          "comments": 278
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "canonical_key": "url:potluria.com/blog/local-models-are-good-enough-now",
+      "slug": "local-models-are-good-enough-now",
+      "status_badge": "DAY 2",
+      "title": "Local models are good enough now",
+      "primary_url": "https://potluria.com/blog/local-models-are-good-enough-now",
+      "domain": "potluria.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "discussion_url": "https://news.ycombinator.com/item?id=50783316",
+          "metric_label": "505p · 404c",
+          "score": 505,
+          "daily_delta": 0,
+          "comments": 404
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "canonical_key": "url:00f.net/2026/12/04/minisign2",
+      "slug": "minisign-2-is-here",
+      "status_badge": "DAY 2",
+      "title": "Minisign 2 is here",
+      "primary_url": "https://00f.net/2026/12/04/minisign2",
+      "domain": "00f.net",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://00f.net/2026/12/04/minisign2/",
+          "discussion_url": "https://lobste.rs/s/iczq80/minisign_2_is_here",
+          "metric_label": "68p · 9c",
+          "score": 68,
+          "daily_delta": 0,
+          "comments": 9
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "canonical_key": "repo:jesdga95/basalt",
+      "slug": "jesdga95-basalt",
+      "status_badge": "NEW",
+      "title": "jesdga95/basalt",
+      "primary_url": "https://github.com/jesdga95/basalt",
+      "domain": "github.com",
+      "summary": "Local inference engine optimized for NVIDIA Blackwell",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/jesdga95/basalt",
+          "discussion_url": "https://github.com/jesdga95/basalt",
+          "metric_label": "+304 ★",
+          "score": 3411,
+          "daily_delta": 304,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "canonical_key": "url:lesswrong.com/posts/drj97tmuiwf3e9xya/anthropic-is-not-living-up-to-its-ideals",
+      "slug": "anthropic-is-not-living-up-to-its-ideals",
+      "status_badge": "DAY 2",
+      "title": "Anthropic is not living up to its ideals",
+      "primary_url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "domain": "lesswrong.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+          "discussion_url": "https://news.ycombinator.com/item?id=50777628",
+          "metric_label": "399p · 282c",
+          "score": 399,
+          "daily_delta": 0,
+          "comments": 282
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "canonical_key": "url:twitter.com/ns123abc/status/2128911006709457268",
+      "slug": "openai-s-cfo-reveals-3b-ad-run-rate-was-annualized-off",
+      "status_badge": "DAY 2",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "primary_url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "domain": "twitter.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "discussion_url": "https://news.ycombinator.com/item?id=50784182",
+          "metric_label": "336p · 192c",
+          "score": 336,
+          "daily_delta": 0,
+          "comments": 192
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "canonical_key": "repo:hkuds/game-anything",
+      "slug": "hkuds-game-anything",
+      "status_badge": "DAY 2",
+      "title": "HKUDS/Game-Anything",
+      "primary_url": "https://github.com/hkuds/game-anything",
+      "domain": "github.com",
+      "summary": "Game-Anything: Play Games. Learn Anything",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/HKUDS/Game-Anything",
+          "discussion_url": "https://github.com/HKUDS/Game-Anything",
+          "metric_label": "+715 ★",
+          "score": 715,
+          "daily_delta": 715,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "canonical_key": "url:hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "slug": "the-bitter-lesson-for-agent-memory",
+      "status_badge": "DAY 2",
+      "title": "The bitter lesson for agent memory",
+      "primary_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "domain": "hatchery.build",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "discussion_url": "https://news.ycombinator.com/item?id=50779419",
+          "metric_label": "558p · 176c",
+          "score": 558,
+          "daily_delta": 0,
+          "comments": 176
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "canonical_key": "repo:atomsprout/vphone-windows",
+      "slug": "atomsprout-vphone-windows",
+      "status_badge": "↑ +7",
+      "title": "atomsprout/vphone-windows",
+      "primary_url": "https://github.com/atomsprout/vphone-windows",
+      "domain": "github.com",
+      "summary": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/atomsprout/vphone-windows",
+          "discussion_url": "https://github.com/atomsprout/vphone-windows",
+          "metric_label": "+569 ★",
+          "score": 569,
+          "daily_delta": 569,
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "canonical_key": "url:twitter.com/game00dev/status/2129709935953076495",
+      "slug": "claude-now-burns-your-own-tokens-preparing-bug-reports",
+      "status_badge": "NEW",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "primary_url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "domain": "twitter.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://twitter.com/game00dev/status/2129709935953076495",
+          "discussion_url": "https://news.ycombinator.com/item?id=50788769",
+          "metric_label": "92p · 26c",
+          "score": 92,
+          "daily_delta": 0,
+          "comments": 26
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "canonical_key": "repo:niko1221/strata",
+      "slug": "niko1221-strata",
+      "status_badge": "DAY 3",
+      "title": "Niko1221/Strata",
+      "primary_url": "https://github.com/niko1221/strata",
+      "domain": "github.com",
+      "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/Niko1221/Strata",
+          "discussion_url": "https://github.com/Niko1221/Strata",
+          "metric_label": "+1.2k ★",
+          "score": 53869,
+          "daily_delta": 1170,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "canonical_key": "url:blog.everstrike.io/mt-gox-repayment-timeline",
+      "slug": "mt-gox-still-hasn-t-finished-paying-creditors-12-years",
+      "status_badge": "DAY 2",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "primary_url": "https://blog.everstrike.io/mt-gox-repayment-timeline",
+      "domain": "blog.everstrike.io",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50784058",
+          "metric_label": "248p · 169c",
+          "score": 248,
+          "daily_delta": 0,
+          "comments": 169
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "canonical_key": "url:reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "slug": "nsa-weighing-restrictions-on-ai-powered-cryptography-w",
+      "status_badge": "NEW",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "primary_url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "domain": "reuters.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50787397",
+          "metric_label": "71p · 67c",
+          "score": 71,
+          "daily_delta": 0,
+          "comments": 67
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "canonical_key": "url:rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+      "slug": "embedded-rust-from-scratch",
+      "status_badge": "DAY 2",
+      "title": "Embedded Rust from Scratch",
+      "primary_url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+      "domain": "rodrigodd.github.io",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+          "discussion_url": "https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch",
+          "metric_label": "36p · 9c",
+          "score": 36,
+          "daily_delta": 0,
+          "comments": 9
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "canonical_key": "repo:arnasdon/wacrm",
+      "slug": "arnasdon-wacrm",
+      "status_badge": "DAY 2",
+      "title": "ArnasDon/wacrm",
+      "primary_url": "https://github.com/arnasdon/wacrm",
+      "domain": "github.com",
+      "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "discussion_url": "https://github.com/ArnasDon/wacrm",
+          "metric_label": "+357 ★",
+          "score": 3584,
+          "daily_delta": 357,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "canonical_key": "repo:thesysdev/openui",
+      "slug": "thesysdev-openui",
+      "status_badge": "DAY 4",
+      "title": "thesysdev/openui",
+      "primary_url": "https://github.com/thesysdev/openui",
+      "domain": "github.com",
+      "summary": "The Open Standard for Generative UI",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/thesysdev/openui",
+          "discussion_url": "https://github.com/thesysdev/openui",
+          "metric_label": "+1.1k ★",
+          "score": 19313,
+          "daily_delta": 1056,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "canonical_key": "url:ghollbeck.github.io/claude-coke-blog",
+      "slug": "claude-coke-would-al-agents-buy-cocaine-from-the-dark",
+      "status_badge": "NEW",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "primary_url": "https://ghollbeck.github.io/claude-coke-blog",
+      "domain": "ghollbeck.github.io",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://ghollbeck.github.io/claude-coke-blog/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50779417",
+          "metric_label": "127p · 83c",
+          "score": 127,
+          "daily_delta": 0,
+          "comments": 83
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "canonical_key": "url:studybolt.ai",
+      "slug": "studybolt-every-ai-study-tool-combined-into-one-platfo",
+      "status_badge": "NEW",
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "primary_url": "https://studybolt.ai",
+      "domain": "studybolt.ai",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://studybolt.ai/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50787683",
+          "metric_label": "101p · 0c",
+          "score": 101,
+          "daily_delta": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "canonical_key": "url:forester-notes.org/k9ux",
+      "slug": "how-we-sped-up-forester-by-10x",
+      "status_badge": "NEW",
+      "title": "How we sped up Forester by 10x",
+      "primary_url": "https://forester-notes.org/K9UX",
+      "domain": "forester-notes.org",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://www.forester-notes.org/K9UX/",
+          "discussion_url": "https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x",
+          "metric_label": "20p · 5c",
+          "score": 20,
+          "daily_delta": 0,
+          "comments": 5
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "canonical_key": "url:microsoft.ai/news/mai-transcribe-2-5",
+      "slug": "mai-transcribe-2-5-the-new-frontier-of-speech-recognit",
+      "status_badge": "DAY 2",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "primary_url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "domain": "microsoft.ai",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50780836",
+          "metric_label": "407p · 122c",
+          "score": 407,
+          "daily_delta": 0,
+          "comments": 122
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "canonical_key": "hf:ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
+      "slug": "ista-daslab-qwen4-35b-a3b-gsq-rco-gguf",
+      "status_badge": "DAY 2",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "primary_url": "https://huggingface.co/ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
+      "domain": "huggingface.co",
+      "summary": "Open-weights text generation model on HuggingFace (535 likes, 0 downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "discussion_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "metric_label": "535 likes",
+          "score": 535,
+          "daily_delta": 402,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "canonical_key": "repo:jundot/omlx",
+      "slug": "jundot-omlx",
+      "status_badge": "DAY 2",
+      "title": "jundot/omlx",
+      "primary_url": "https://github.com/jundot/omlx",
+      "domain": "github.com",
+      "summary": "LLM inference server with continuous batching \u0026 SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/jundot/omlx",
+          "discussion_url": "https://github.com/jundot/omlx",
+          "metric_label": "+306 ★",
+          "score": 24759,
+          "daily_delta": 306,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "canonical_key": "url:blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "slug": "mid-conversation-system-instructions-in-the-gemini-api",
+      "status_badge": "NEW",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "domain": "blog.google",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50785466",
+          "metric_label": "85p · 27c",
+          "score": 85,
+          "daily_delta": 0,
+          "comments": 27
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "canonical_key": "repo:infisical/infisical",
+      "slug": "infisical-infisical",
+      "status_badge": "DAY 3",
+      "title": "Infisical/infisical",
+      "primary_url": "https://github.com/infisical/infisical",
+      "domain": "github.com",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/Infisical/infisical",
+          "discussion_url": "https://github.com/Infisical/infisical",
+          "metric_label": "+702 ★",
+          "score": 32590,
+          "daily_delta": 702,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "canonical_key": "repo:matu6968/open-mt7601u-fw",
+      "slug": "open-source-firmware-for-mediatek-mt7601u-usb-wifi-car",
+      "status_badge": "NEW",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "primary_url": "https://github.com/matu6968/open-mt7601u-fw",
+      "domain": "github.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://github.com/matu6968/open-mt7601u-fw",
+          "discussion_url": "https://news.ycombinator.com/item?id=50788025",
+          "metric_label": "74p · 14c",
+          "score": 74,
+          "daily_delta": 0,
+          "comments": 14
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "canonical_key": "url:blog.euhe.eu/posts/second-hand-router-backdoor",
+      "slug": "my-second-hand-5g-router-came-with-a-tailscale-backdoo",
+      "status_badge": "DAY 3",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "primary_url": "https://blog.euhe.eu/posts/second-hand-router-backdoor",
+      "domain": "blog.euhe.eu",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+          "discussion_url": "https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with",
+          "metric_label": "112p · 39c",
+          "score": 112,
+          "daily_delta": 0,
+          "comments": 39
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "canonical_key": "hf:google/medgemma-2-e4b-it",
+      "slug": "google-medgemma-2-e4b-it",
+      "status_badge": "NEW",
+      "title": "google/medgemma-2-E4B-it",
+      "primary_url": "https://huggingface.co/google/medgemma-2-e4b-it",
+      "domain": "huggingface.co",
+      "summary": "Open-weights any to any model on HuggingFace (318 likes, 4.6k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+          "discussion_url": "https://huggingface.co/google/medgemma-2-E4B-it",
+          "metric_label": "318 likes",
+          "score": 318,
+          "daily_delta": 196,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "canonical_key": "hf:qwen/qwen3.8-27b",
+      "slug": "qwen-qwen3-8-27b",
+      "status_badge": "DAY 4",
+      "title": "Qwen/Qwen3.8-27B",
+      "primary_url": "https://huggingface.co/qwen/qwen3.8-27b",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (21.1k likes, 4.3M downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "discussion_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "metric_label": "21.1k likes",
+          "score": 21082,
+          "daily_delta": 111,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "canonical_key": "hf:qwen/qwen4-35b-a3b-fp8",
+      "slug": "qwen-qwen4-35b-a3b-fp8",
+      "status_badge": "↑ +5",
+      "title": "Qwen/Qwen4-35B-A3B-FP8",
+      "primary_url": "https://huggingface.co/qwen/qwen4-35b-a3b-fp8",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (549 likes, 63.0k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+          "discussion_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+          "metric_label": "549 likes",
+          "score": 549,
+          "daily_delta": 375,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "canonical_key": "repo:google-deepmind/formal-papers",
+      "slug": "google-deepmind-formal-papers",
+      "status_badge": "NEW",
+      "title": "google-deepmind/formal-papers",
+      "primary_url": "https://github.com/google-deepmind/formal-papers",
+      "domain": "github.com",
+      "summary": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "discussion_url": "https://github.com/google-deepmind/formal-papers",
+          "metric_label": "+294 ★",
+          "score": 884,
+          "daily_delta": 294,
+          "comments": 13
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "canonical_key": "url:carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap",
+      "slug": "intel-xe3-vs-apple-m2-bfloat16-gap",
+      "status_badge": "NEW",
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "primary_url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap",
+      "domain": "carette.xyz",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+          "discussion_url": "https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap",
+          "metric_label": "18p · 4c",
+          "score": 18,
+          "daily_delta": 0,
+          "comments": 4
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "canonical_key": "hf:black-forest-labs/flung-8b",
+      "slug": "black-forest-labs-flung-8b",
+      "status_badge": "NEW",
+      "title": "black-forest-labs/flung-8b",
+      "primary_url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "domain": "huggingface.co",
+      "summary": "Open-weights text generation model on HuggingFace (264 likes, 1.5k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/black-forest-labs/flung-8b",
+          "discussion_url": "https://huggingface.co/black-forest-labs/flung-8b",
+          "metric_label": "264 likes",
+          "score": 264,
+          "daily_delta": 194,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "canonical_key": "hf:ibm-granite/granite-docling-v2-2b",
+      "slug": "ibm-granite-granite-docling-v2-2b",
+      "status_badge": "DAY 2",
+      "title": "ibm-granite/granite-docling-v2-2b",
+      "primary_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (687 likes, 12.9k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+          "discussion_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+          "metric_label": "687 likes",
+          "score": 687,
+          "daily_delta": 223,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "canonical_key": "hf:qwen/qwen4-35b-a3b",
+      "slug": "qwen-qwen4-35b-a3b",
+      "status_badge": "DAY 3",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "primary_url": "https://huggingface.co/qwen/qwen4-35b-a3b",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (5.8k likes, 102.8k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "discussion_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "metric_label": "5.8k likes",
+          "score": 5846,
+          "daily_delta": 5115,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "canonical_key": "repo:unslothai/unsloth",
+      "slug": "unslothai-unsloth",
+      "status_badge": "DAY 3",
+      "title": "unslothai/unsloth",
+      "primary_url": "https://github.com/unslothai/unsloth",
+      "domain": "github.com",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/unslothai/unsloth",
+          "discussion_url": "https://github.com/unslothai/unsloth",
+          "metric_label": "+476 ★",
+          "score": 81669,
+          "daily_delta": 476,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "canonical_key": "url:puszke.itch.io/asepritemodelmaker",
+      "slug": "aseprite-model-maker-3d",
+      "status_badge": "DAY 2",
+      "title": "Aseprite Model Maker 3D",
+      "primary_url": "https://puszke.itch.io/asepritemodelmaker",
+      "domain": "puszke.itch.io",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://puszke.itch.io/asepritemodelmaker",
+          "discussion_url": "https://lobste.rs/s/lzzjns/aseprite_model_maker_3d",
+          "metric_label": "29p · 3c",
+          "score": 29,
+          "daily_delta": 0,
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "canonical_key": "hf:lightricks/ltx-2.5",
+      "slug": "lightricks-ltx-2-5",
+      "status_badge": "DAY 3",
+      "title": "Lightricks/LTX-2.5",
+      "primary_url": "https://huggingface.co/lightricks/ltx-2.5",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image to video model on HuggingFace (14.5k likes, 3.2M downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "discussion_url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "metric_label": "14.5k likes",
+          "score": 14476,
+          "daily_delta": 185,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "canonical_key": "hf:orcarouter/qwen4-35b-a3b-abliterated-gguf",
+      "slug": "orcarouter-qwen4-35b-a3b-abliterated-gguf",
+      "status_badge": "DAY 2",
+      "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "primary_url": "https://huggingface.co/orcarouter/qwen4-35b-a3b-abliterated-gguf",
+      "domain": "huggingface.co",
+      "summary": "Open-weights text generation model on HuggingFace (719 likes, 228.6k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+          "discussion_url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+          "metric_label": "719 likes",
+          "score": 719,
+          "daily_delta": 177,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "canonical_key": "repo:andrewyng/openworker",
+      "slug": "andrewyng-openworker",
+      "status_badge": "DAY 3",
+      "title": "andrewyng/openworker",
+      "primary_url": "https://github.com/andrewyng/openworker",
+      "domain": "github.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/andrewyng/openworker",
+          "discussion_url": "https://github.com/andrewyng/openworker",
+          "metric_label": "+427 ★",
+          "score": 21371,
+          "daily_delta": 427,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "canonical_key": "repo:vercel-labs/tui",
+      "slug": "vercel-labs-tui",
+      "status_badge": "NEW",
+      "title": "vercel-labs/tui",
+      "primary_url": "https://github.com/vercel-labs/tui",
+      "domain": "github.com",
+      "summary": "Fast terminal apps in TypeScript, compiled to native",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/vercel-labs/tui",
+          "discussion_url": "https://github.com/vercel-labs/tui",
+          "metric_label": "+255 ★",
+          "score": 511,
+          "daily_delta": 255,
+          "comments": 6
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "canonical_key": "repo:wrong-nebula/forma",
+      "slug": "wrong-nebula-forma",
+      "status_badge": "DAY 3",
+      "title": "wrong-nebula/forma",
+      "primary_url": "https://github.com/wrong-nebula/forma",
+      "domain": "github.com",
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/wrong-nebula/forma",
+          "discussion_url": "https://github.com/wrong-nebula/forma",
+          "metric_label": "+2.2k ★",
+          "score": 11251,
+          "daily_delta": 2250,
+          "comments": 135
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "canonical_key": "url:modulovalue.com/blog/vectorizing-ascii-decoding",
+      "slug": "ascii-validation-from-2-5-to-114-gb-s-with-simd",
+      "status_badge": "DAY 2",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "primary_url": "https://modulovalue.com/blog/vectorizing-ascii-decoding",
+      "domain": "modulovalue.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+          "discussion_url": "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd",
+          "metric_label": "29p · 12c",
+          "score": 29,
+          "daily_delta": 0,
+          "comments": 12
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "canonical_key": "hf:amazon-fmr/ergo",
+      "slug": "amazon-fmr-ergo",
+      "status_badge": "DAY 3",
+      "title": "Amazon-FMR/Ergo",
+      "primary_url": "https://huggingface.co/amazon-fmr/ergo",
+      "domain": "huggingface.co",
+      "summary": "Open-weights text generation model on HuggingFace (2.5k likes, 22.5k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "discussion_url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "metric_label": "2.5k likes",
+          "score": 2490,
+          "daily_delta": 2005,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "canonical_key": "hf:mistralai/mistral-multimodal-embed-1b",
+      "slug": "mistralai-mistral-multimodal-embed-1b",
+      "status_badge": "DAY 2",
+      "title": "mistralai/Mistral-Multimodal-Embed-1B",
+      "primary_url": "https://huggingface.co/mistralai/mistral-multimodal-embed-1b",
+      "domain": "huggingface.co",
+      "summary": "Open-weights feature extraction model on HuggingFace (715 likes, 7.5k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+          "discussion_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+          "metric_label": "715 likes",
+          "score": 715,
+          "daily_delta": 157,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "canonical_key": "hf:obliteratus/qwen4-35b-a3b-obliterated",
+      "slug": "obliteratus-qwen4-35b-a3b-obliterated",
+      "status_badge": "NEW",
+      "title": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "primary_url": "https://huggingface.co/obliteratus/qwen4-35b-a3b-obliterated",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (345 likes, 88.5k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+          "discussion_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+          "metric_label": "345 likes",
+          "score": 345,
+          "daily_delta": 140,
+          "comments": 0
+        }
+      ]
+    }
+  ]
+}
