@@ -1,9 +1,9 @@
 {
   "edition_date": "2026-12-15",
   "edition_number": 14,
-  "signals_scanned": 149,
+  "signals_scanned": 154,
   "sources_count": 5,
-  "generated_at": "2026-12-15T17:01:12.76439759Z",
+  "generated_at": "2026-12-15T21:01:04.88878548Z",
   "topics": [
     {
       "rank": 1,
@@ -20,9 +20,9 @@
           "display_name": "GitHub",
           "url": "https://github.com/lostfnm/hotd0g",
           "discussion_url": "https://github.com/lostfnm/hotd0g",
-          "metric_label": "+204 ★",
-          "score": 816,
-          "daily_delta": 204,
+          "metric_label": "+207 ★",
+          "score": 1039,
+          "daily_delta": 207,
           "comments": 1
         },
         {
@@ -30,15 +30,47 @@
           "display_name": "HN",
           "url": "https://github.com/lostfnm/hotd0g",
           "discussion_url": "https://news.ycombinator.com/item?id=50906571",
-          "metric_label": "332p · 101c",
-          "score": 332,
+          "metric_label": "1229p · 572c",
+          "score": 1229,
           "daily_delta": 0,
-          "comments": 101
+          "comments": 572
         }
       ]
     },
     {
       "rank": 2,
+      "canonical_key": "url:go.dev/blog/llm-era",
+      "slug": "go-contributions-in-the-llm-era",
+      "status_badge": "NEW",
+      "title": "Go Contributions in the LLM Era",
+      "primary_url": "https://go.dev/blog/llm-era",
+      "domain": "go.dev",
+      "source_count": 2,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://go.dev/blog/llm-era",
+          "discussion_url": "https://news.ycombinator.com/item?id=50905666",
+          "metric_label": "205p · 43c",
+          "score": 205,
+          "daily_delta": 0,
+          "comments": 43
+        },
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://go.dev/blog/llm-era",
+          "discussion_url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
+          "metric_label": "105p · 30c",
+          "score": 105,
+          "daily_delta": 0,
+          "comments": 30
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "canonical_key": "repo:walidboulanouar/freefall",
       "slug": "walidboulanouar-freefall",
       "status_badge": "NEW",
@@ -53,15 +85,15 @@
           "display_name": "GitHub",
           "url": "https://github.com/walidboulanouar/freefall",
           "discussion_url": "https://github.com/walidboulanouar/freefall",
-          "metric_label": "+4.1k ★",
-          "score": 4071,
-          "daily_delta": 4071,
-          "comments": 246
+          "metric_label": "+5.6k ★",
+          "score": 5570,
+          "daily_delta": 5570,
+          "comments": 425
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "canonical_key": "repo:horizon-rust/horizon",
       "slug": "horizon-rust-horizon",
       "status_badge": "NEW",
@@ -77,31 +109,9 @@
           "url": "https://github.com/horizon-rust/horizon",
           "discussion_url": "https://github.com/horizon-rust/horizon",
           "metric_label": "+1.2k ★",
-          "score": 13705,
+          "score": 13861,
           "daily_delta": 1215,
           "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "canonical_key": "url:go.dev/blog/llm-era",
-      "slug": "go-contributions-in-the-llm-era",
-      "status_badge": "NEW",
-      "title": "Go Contributions in the LLM Era",
-      "primary_url": "https://go.dev/blog/llm-era",
-      "domain": "go.dev",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://go.dev/blog/llm-era",
-          "discussion_url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
-          "metric_label": "79p · 22c",
-          "score": 79,
-          "daily_delta": 0,
-          "comments": 22
         }
       ]
     },
@@ -120,15 +130,81 @@
           "display_name": "HN",
           "url": "https://twitter.com/paulg/status/2132515722815316160",
           "discussion_url": "https://news.ycombinator.com/item?id=50894420",
-          "metric_label": "299p · 473c",
-          "score": 299,
+          "metric_label": "319p · 529c",
+          "score": 319,
           "daily_delta": 0,
-          "comments": 473
+          "comments": 529
         }
       ]
     },
     {
       "rank": 6,
+      "canonical_key": "url:blog.comma.ai/openpilot1.0",
+      "slug": "openpilot-1-0",
+      "status_badge": "NEW",
+      "title": "OpenPilot 1.0",
+      "primary_url": "https://blog.comma.ai/openpilot1.0",
+      "domain": "blog.comma.ai",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://blog.comma.ai/openpilot1.0/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50909348",
+          "metric_label": "208p · 56c",
+          "score": 208,
+          "daily_delta": 0,
+          "comments": 56
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "canonical_key": "url:mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "slug": "mnt-research-ai-policy",
+      "status_badge": "NEW",
+      "title": "MNT Research: AI Policy",
+      "primary_url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "domain": "mntre.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+          "discussion_url": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
+          "metric_label": "67p · 26c",
+          "score": 67,
+          "daily_delta": 0,
+          "comments": 26
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "canonical_key": "url:phoronix.com/news/oracle-virtualbox-apparent-end",
+      "slug": "the-apparent-end-of-the-road-for-oracle-virtualbox",
+      "status_badge": "NEW",
+      "title": "The Apparent End Of The Road For Oracle VirtualBox",
+      "primary_url": "https://phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+      "domain": "phoronix.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+          "discussion_url": "https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox",
+          "metric_label": "82p · 27c",
+          "score": 82,
+          "daily_delta": 0,
+          "comments": 27
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "canonical_key": "repo:mattpocock/skills",
       "slug": "mattpocock-skills",
       "status_badge": "NEW",
@@ -144,36 +220,36 @@
           "url": "https://github.com/mattpocock/skills",
           "discussion_url": "https://github.com/mattpocock/skills",
           "metric_label": "+904 ★",
-          "score": 347986,
+          "score": 348137,
           "daily_delta": 904,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 7,
-      "canonical_key": "url:phoronix.com/news/oracle-virtualbox-apparent-end",
-      "slug": "the-apparent-end-of-the-road-for-oracle-virtualbox",
+      "rank": 10,
+      "canonical_key": "url:mrlokans.work/posts/towards-a-more-secure-local-environment",
+      "slug": "i-got-hacked-and-now-treat-local-security-with-more-ca",
       "status_badge": "NEW",
-      "title": "The Apparent End Of The Road For Oracle VirtualBox",
-      "primary_url": "https://phoronix.com/news/Oracle-VirtualBox-Apparent-End",
-      "domain": "phoronix.com",
+      "title": "I got hacked and now treat local security with more care",
+      "primary_url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment",
+      "domain": "mrlokans.work",
       "source_count": 1,
       "evidence": [
         {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
-          "discussion_url": "https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox",
-          "metric_label": "65p · 23c",
-          "score": 65,
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50895210",
+          "metric_label": "414p · 196c",
+          "score": 414,
           "daily_delta": 0,
-          "comments": 23
+          "comments": 196
         }
       ]
     },
     {
-      "rank": 8,
+      "rank": 11,
       "canonical_key": "repo:heygen-com/hyperframes",
       "slug": "heygen-com-hyperframes",
       "status_badge": "DAY 2",
@@ -189,46 +265,80 @@
           "url": "https://github.com/heygen-com/hyperframes",
           "discussion_url": "https://github.com/heygen-com/hyperframes",
           "metric_label": "+3.2k ★",
-          "score": 106238,
+          "score": 106484,
           "daily_delta": 3188,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 9,
-      "canonical_key": "url:taggart-tech.com/edge",
-      "slug": "kill-your-darlings-your-network-edge-needs-to-go",
+      "rank": 12,
+      "canonical_key": "url:ericdidierbolton.com/amazon-is-stealing-your-voice",
+      "slug": "amazon-s-email-campaign-against-nyc-s-intro-518-the-de",
       "status_badge": "NEW",
-      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-      "primary_url": "https://taggart-tech.com/edge",
-      "domain": "taggart-tech.com",
-      "source_count": 2,
+      "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+      "primary_url": "https://ericdidierbolton.com/amazon-is-stealing-your-voice",
+      "domain": "ericdidierbolton.com",
+      "source_count": 1,
       "evidence": [
         {
           "source": "hackernews",
           "display_name": "HN",
-          "url": "https://taggart-tech.com/edge/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50899866",
-          "metric_label": "190p · 95c",
-          "score": 190,
+          "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50906896",
+          "metric_label": "151p · 79c",
+          "score": 151,
           "daily_delta": 0,
-          "comments": 95
-        },
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://taggart-tech.com/edge/",
-          "discussion_url": "https://lobste.rs/s/6rpqex/kill_your_darlings_your_network_edge",
-          "metric_label": "12p · 2c",
-          "score": 12,
-          "daily_delta": 0,
-          "comments": 2
+          "comments": 79
         }
       ]
     },
     {
-      "rank": 10,
+      "rank": 13,
+      "canonical_key": "repo:ds-kimi/keytremor",
+      "slug": "macbooks-can-feel-what-you-type-read-keystrokes-from-t",
+      "status_badge": "NEW",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "primary_url": "https://github.com/ds-kimi/keytremor",
+      "domain": "github.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://github.com/ds-kimi/keytremor",
+          "discussion_url": "https://news.ycombinator.com/item?id=50896804",
+          "metric_label": "449p · 150c",
+          "score": 449,
+          "daily_delta": 0,
+          "comments": 150
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "canonical_key": "url:openai.com/index/meet-skydive",
+      "slug": "skydive",
+      "status_badge": "DAY 2",
+      "title": "Skydive",
+      "primary_url": "https://openai.com/index/meet-skydive",
+      "domain": "openai.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://openai.com/index/meet-skydive/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50895017",
+          "metric_label": "1651p · 1427c",
+          "score": 1651,
+          "daily_delta": 0,
+          "comments": 1427
+        }
+      ]
+    },
+    {
+      "rank": 15,
       "canonical_key": "repo:danieldaeschle/rusty-teams",
       "slug": "danieldaeschle-rusty-teams",
       "status_badge": "NEW",
@@ -244,102 +354,14 @@
           "url": "https://github.com/danieldaeschle/rusty-teams",
           "discussion_url": "https://github.com/danieldaeschle/rusty-teams",
           "metric_label": "+616 ★",
-          "score": 1638,
+          "score": 1751,
           "daily_delta": 616,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 11,
-      "canonical_key": "url:ethanmarcotte.com/wrote/no-home",
-      "slug": "no-home",
-      "status_badge": "DAY 2",
-      "title": "No home",
-      "primary_url": "https://ethanmarcotte.com/wrote/no-home",
-      "domain": "ethanmarcotte.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://ethanmarcotte.com/wrote/no-home/",
-          "discussion_url": "https://lobste.rs/s/ov9kqg/no_home",
-          "metric_label": "124p · 31c",
-          "score": 124,
-          "daily_delta": 0,
-          "comments": 31
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "canonical_key": "url:mrlokans.work/posts/towards-a-more-secure-local-environment",
-      "slug": "i-got-hacked-and-now-treat-local-security-with-more-ca",
-      "status_badge": "NEW",
-      "title": "I got hacked and now treat local security with more care",
-      "primary_url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment",
-      "domain": "mrlokans.work",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50895210",
-          "metric_label": "397p · 184c",
-          "score": 397,
-          "daily_delta": 0,
-          "comments": 184
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "canonical_key": "url:openai.com/index/meet-skydive",
-      "slug": "skydive",
-      "status_badge": "DAY 2",
-      "title": "Skydive",
-      "primary_url": "https://openai.com/index/meet-skydive",
-      "domain": "openai.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://openai.com/index/meet-skydive/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50895017",
-          "metric_label": "1608p · 1375c",
-          "score": 1608,
-          "daily_delta": 0,
-          "comments": 1375
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "canonical_key": "repo:ds-kimi/keytremor",
-      "slug": "macbooks-can-feel-what-you-type-read-keystrokes-from-t",
-      "status_badge": "NEW",
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "primary_url": "https://github.com/ds-kimi/keytremor",
-      "domain": "github.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://github.com/ds-kimi/keytremor",
-          "discussion_url": "https://news.ycombinator.com/item?id=50896804",
-          "metric_label": "436p · 140c",
-          "score": 436,
-          "daily_delta": 0,
-          "comments": 140
-        }
-      ]
-    },
-    {
-      "rank": 15,
+      "rank": 16,
       "canonical_key": "repo:obra/superpowers",
       "slug": "obra-superpowers",
       "status_badge": "NEW",
@@ -355,125 +377,59 @@
           "url": "https://github.com/obra/superpowers",
           "discussion_url": "https://github.com/obra/superpowers",
           "metric_label": "+589 ★",
-          "score": 338320,
+          "score": 338431,
           "daily_delta": 589,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 16,
-      "canonical_key": "hn:50890747",
-      "slug": "ask-hn-how-do-you-deal-with-ai-anxiety",
-      "status_badge": "DAY 2",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "primary_url": "https://news.ycombinator.com/item?id=50890747",
-      "domain": "news.ycombinator.com",
-      "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly...",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://news.ycombinator.com/item?id=50890747",
-          "discussion_url": "https://news.ycombinator.com/item?id=50890747",
-          "metric_label": "657p · 733c",
-          "score": 657,
-          "daily_delta": 0,
-          "comments": 733
-        }
-      ]
-    },
-    {
       "rank": 17,
-      "canonical_key": "url:htmhell.dev/adventcalendar/2026/11",
-      "slug": "let-s-code-like-it-s-1995",
-      "status_badge": "DAY 2",
-      "title": "Let's Code Like It's 1995",
-      "primary_url": "https://htmhell.dev/adventcalendar/2026/11",
-      "domain": "htmhell.dev",
+      "canonical_key": "repo:saadkamal/opensky",
+      "slug": "saadkamal-opensky",
+      "status_badge": "NEW",
+      "title": "saadkamal/opensky",
+      "primary_url": "https://github.com/saadkamal/opensky",
+      "domain": "github.com",
+      "summary": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text.",
       "source_count": 1,
       "evidence": [
         {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
-          "discussion_url": "https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995",
-          "metric_label": "82p · 28c",
-          "score": 82,
-          "daily_delta": 0,
-          "comments": 28
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/saadkamal/opensky",
+          "discussion_url": "https://github.com/saadkamal/opensky",
+          "metric_label": "+760 ★",
+          "score": 760,
+          "daily_delta": 760,
+          "comments": 19
         }
       ]
     },
     {
       "rank": 18,
-      "canonical_key": "url:math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "slug": "verification-of-the-alp-ge-anonymous-claude-lean-proof",
-      "status_badge": "NEW",
-      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-      "primary_url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "domain": "math.mit.edu",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-          "discussion_url": "https://news.ycombinator.com/item?id=50899093",
-          "metric_label": "141p · 129c",
-          "score": 141,
-          "daily_delta": 0,
-          "comments": 129
-        }
-      ]
-    },
-    {
-      "rank": 19,
-      "canonical_key": "url:status.hashicorp.com",
-      "slug": "hashicorp-hcp-terraform-is-still-down-after-the-weeken",
+      "canonical_key": "url:ethanmarcotte.com/wrote/no-home",
+      "slug": "no-home",
       "status_badge": "DAY 2",
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "primary_url": "https://status.hashicorp.com",
-      "domain": "status.hashicorp.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://status.hashicorp.com",
-          "discussion_url": "https://news.ycombinator.com/item?id=50889233",
-          "metric_label": "701p · 430c",
-          "score": 701,
-          "daily_delta": 0,
-          "comments": 430
-        }
-      ]
-    },
-    {
-      "rank": 20,
-      "canonical_key": "url:haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-      "slug": "haiku-activity-contract-report-november-2026",
-      "status_badge": "NEW",
-      "title": "Haiku Activity \u0026 Contract Report, November 2026",
-      "primary_url": "https://haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-      "domain": "haiku-os.org",
+      "title": "No home",
+      "primary_url": "https://ethanmarcotte.com/wrote/no-home",
+      "domain": "ethanmarcotte.com",
       "source_count": 1,
       "evidence": [
         {
           "source": "lobsters",
           "display_name": "Lobste.rs",
-          "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
-          "discussion_url": "https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november",
-          "metric_label": "41p · 2c",
-          "score": 41,
+          "url": "https://ethanmarcotte.com/wrote/no-home/",
+          "discussion_url": "https://lobste.rs/s/ov9kqg/no_home",
+          "metric_label": "130p · 32c",
+          "score": 130,
           "daily_delta": 0,
-          "comments": 2
+          "comments": 32
         }
       ]
     },
     {
-      "rank": 21,
+      "rank": 19,
       "canonical_key": "url:rfd.shared.oxide.computer/rfd/0801",
       "slug": "rfd-801-technical-review-at-oxide",
       "status_badge": "NEW",
@@ -487,15 +443,15 @@
           "display_name": "Lobste.rs",
           "url": "https://rfd.shared.oxide.computer/rfd/0801",
           "discussion_url": "https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide",
-          "metric_label": "45p · 2c",
-          "score": 45,
+          "metric_label": "52p · 3c",
+          "score": 52,
           "daily_delta": 0,
-          "comments": 2
+          "comments": 3
         }
       ]
     },
     {
-      "rank": 22,
+      "rank": 20,
       "canonical_key": "url:gemini.google/overview/agent",
       "slug": "gemini-agent",
       "status_badge": "DAY 2",
@@ -509,22 +465,132 @@
           "display_name": "HN",
           "url": "https://gemini.google/overview/agent/",
           "discussion_url": "https://news.ycombinator.com/item?id=50893169",
-          "metric_label": "604p · 300c",
-          "score": 604,
+          "metric_label": "615p · 304c",
+          "score": 615,
           "daily_delta": 0,
-          "comments": 300
+          "comments": 304
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "canonical_key": "url:taggart-tech.com/edge",
+      "slug": "kill-your-darlings-your-network-edge-needs-to-go",
+      "status_badge": "NEW",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "primary_url": "https://taggart-tech.com/edge",
+      "domain": "taggart-tech.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://taggart-tech.com/edge/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50899866",
+          "metric_label": "201p · 103c",
+          "score": 201,
+          "daily_delta": 0,
+          "comments": 103
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "canonical_key": "url:haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "slug": "haiku-activity-contract-report-november-2026",
+      "status_badge": "NEW",
+      "title": "Haiku Activity \u0026 Contract Report, November 2026",
+      "primary_url": "https://haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "domain": "haiku-os.org",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
+          "discussion_url": "https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november",
+          "metric_label": "45p · 2c",
+          "score": 45,
+          "daily_delta": 0,
+          "comments": 2
         }
       ]
     },
     {
       "rank": 23,
+      "canonical_key": "url:math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "slug": "verification-of-the-alp-ge-anonymous-claude-lean-proof",
+      "status_badge": "NEW",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "primary_url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "domain": "math.mit.edu",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+          "discussion_url": "https://news.ycombinator.com/item?id=50899093",
+          "metric_label": "144p · 134c",
+          "score": 144,
+          "daily_delta": 0,
+          "comments": 134
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "canonical_key": "url:jo3-l.dev/posts/chonky-sdk",
+      "slug": "the-anthropic-and-openai-sdks-blew-up-my-go-binary-siz",
+      "status_badge": "NEW",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "primary_url": "https://jo3-l.dev/posts/chonky-sdk",
+      "domain": "jo3-l.dev",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://jo3-l.dev/posts/chonky-sdk/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50906767",
+          "metric_label": "113p · 48c",
+          "score": 113,
+          "daily_delta": 0,
+          "comments": 48
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "canonical_key": "url:htmhell.dev/adventcalendar/2026/11",
+      "slug": "let-s-code-like-it-s-1995",
+      "status_badge": "DAY 2",
+      "title": "Let's Code Like It's 1995",
+      "primary_url": "https://htmhell.dev/adventcalendar/2026/11",
+      "domain": "htmhell.dev",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
+          "discussion_url": "https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995",
+          "metric_label": "86p · 29c",
+          "score": 86,
+          "daily_delta": 0,
+          "comments": 29
+        }
+      ]
+    },
+    {
+      "rank": 26,
       "canonical_key": "hf:deepseek-ai/deepseek-v4.1-flash-1214",
       "slug": "deepseek-ai-deepseek-v4-1-flash-1214",
       "status_badge": "DAY 2",
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "primary_url": "https://huggingface.co/deepseek-ai/deepseek-v4.1-flash-1214",
       "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (2.7k likes, 22.0k downloads).",
+      "summary": "Open-weights image text to text model on HuggingFace (2.8k likes, 22.0k downloads).",
       "source_count": 1,
       "evidence": [
         {
@@ -532,15 +598,59 @@
           "display_name": "HF",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
           "discussion_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "metric_label": "2.7k likes",
-          "score": 2683,
-          "daily_delta": 2371,
+          "metric_label": "2.8k likes",
+          "score": 2780,
+          "daily_delta": 2440,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 24,
+      "rank": 27,
+      "canonical_key": "repo:tenderlove/zruby",
+      "slug": "zruby-a-ruby-implementation-in-zig",
+      "status_badge": "NEW",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "primary_url": "https://github.com/tenderlove/zruby",
+      "domain": "github.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://github.com/tenderlove/zruby",
+          "discussion_url": "https://news.ycombinator.com/item?id=50906148",
+          "metric_label": "136p · 28c",
+          "score": 136,
+          "daily_delta": 0,
+          "comments": 28
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "canonical_key": "url:peachsim.com/why",
+      "slug": "simulating-ios-and-android",
+      "status_badge": "NEW",
+      "title": "Simulating iOS and Android",
+      "primary_url": "https://peachsim.com/why",
+      "domain": "peachsim.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://peachsim.com/why",
+          "discussion_url": "https://news.ycombinator.com/item?id=50894740",
+          "metric_label": "251p · 34c",
+          "score": 251,
+          "daily_delta": 0,
+          "comments": 34
+        }
+      ]
+    },
+    {
+      "rank": 29,
       "canonical_key": "repo:twobirdsfly/hentai-park",
       "slug": "twobirdsfly-hentai-park",
       "status_badge": "DAY 4",
@@ -556,17 +666,127 @@
           "url": "https://github.com/twobirdsfly/Hentai-Park",
           "discussion_url": "https://github.com/twobirdsfly/Hentai-Park",
           "metric_label": "+2.7k ★",
-          "score": 17134,
+          "score": 17230,
           "daily_delta": 2655,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 25,
+      "rank": 30,
+      "canonical_key": "url:spirali.github.io/blog/apfmt",
+      "slug": "apfmt-a-pretty-expressive-rust-formatter",
+      "status_badge": "NEW",
+      "title": "apfmt: A Pretty Expressive Rust formatter",
+      "primary_url": "https://spirali.github.io/blog/apfmt",
+      "domain": "spirali.github.io",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://spirali.github.io/blog/apfmt/",
+          "discussion_url": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter",
+          "metric_label": "30p · 5c",
+          "score": 30,
+          "daily_delta": 0,
+          "comments": 5
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "canonical_key": "url:news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans",
+      "slug": "agent-orange-associated-with-higher-myelodysplastic-sy",
+      "status_badge": "NEW",
+      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "primary_url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans",
+      "domain": "news.med.miami.edu",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50892628",
+          "metric_label": "123p · 103c",
+          "score": 123,
+          "daily_delta": 0,
+          "comments": 103
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "canonical_key": "repo:rfgplk/fibmalloc",
+      "slug": "fibmalloc-the-new-fastest-general-purpose-memory-alloc",
+      "status_badge": "NEW",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "primary_url": "https://github.com/rfgplk/fibmalloc",
+      "domain": "github.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://github.com/rfgplk/fibmalloc",
+          "discussion_url": "https://news.ycombinator.com/item?id=50907779",
+          "metric_label": "97p · 25c",
+          "score": 97,
+          "daily_delta": 0,
+          "comments": 25
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "canonical_key": "url:emacsconf.org/2026/talks/canvas",
+      "slug": "canvas-a-new-foundation-for-graphics-in-emacs-emacscon",
+      "status_badge": "NEW",
+      "title": "Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)",
+      "primary_url": "https://emacsconf.org/2026/talks/canvas",
+      "domain": "emacsconf.org",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://emacsconf.org/2026/talks/canvas/",
+          "discussion_url": "https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs",
+          "metric_label": "27p · 5c",
+          "score": 27,
+          "daily_delta": 0,
+          "comments": 5
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "canonical_key": "url:it-notes.dragas.net/2026/12/14/i-already-had-openssh",
+      "slug": "i-already-had-openssh",
+      "status_badge": "NEW",
+      "title": "I Already Had OpenSSH",
+      "primary_url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh",
+      "domain": "it-notes.dragas.net",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+          "discussion_url": "https://lobste.rs/s/ag8brs/i_already_had_openssh",
+          "metric_label": "26p · 2c",
+          "score": 26,
+          "daily_delta": 0,
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "rank": 35,
       "canonical_key": "hf:ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
       "slug": "ista-daslab-qwen4-35b-a3b-gsq-rco-gguf",
-      "status_badge": "↑ +7",
+      "status_badge": "DAY 2",
       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "primary_url": "https://huggingface.co/ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
       "domain": "huggingface.co",
@@ -579,58 +799,14 @@
           "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
           "discussion_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
           "metric_label": "2.2k likes",
-          "score": 2233,
-          "daily_delta": 827,
+          "score": 2249,
+          "daily_delta": 806,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 26,
-      "canonical_key": "url:mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-      "slug": "mnt-research-ai-policy",
-      "status_badge": "NEW",
-      "title": "MNT Research: AI Policy",
-      "primary_url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-      "domain": "mntre.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-          "discussion_url": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
-          "metric_label": "27p · 2c",
-          "score": 27,
-          "daily_delta": 0,
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "rank": 27,
-      "canonical_key": "url:peachsim.com/why",
-      "slug": "simulating-ios-and-android",
-      "status_badge": "NEW",
-      "title": "Simulating iOS and Android",
-      "primary_url": "https://peachsim.com/why",
-      "domain": "peachsim.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://peachsim.com/why",
-          "discussion_url": "https://news.ycombinator.com/item?id=50894740",
-          "metric_label": "244p · 32c",
-          "score": 244,
-          "daily_delta": 0,
-          "comments": 32
-        }
-      ]
-    },
-    {
-      "rank": 28,
+      "rank": 36,
       "canonical_key": "repo:bittersecurity/decepticon",
       "slug": "bittersecurity-decepticon",
       "status_badge": "DAY 3",
@@ -646,81 +822,36 @@
           "url": "https://github.com/BitterSecurity/Decepticon",
           "discussion_url": "https://github.com/BitterSecurity/Decepticon",
           "metric_label": "+1.7k ★",
-          "score": 15326,
+          "score": 15711,
           "daily_delta": 1689,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 29,
-      "canonical_key": "url:news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans",
-      "slug": "agent-orange-associated-with-higher-myelodysplastic-sy",
+      "rank": 37,
+      "canonical_key": "url:perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "slug": "perplexity-the-browser-in-the-agent-api",
       "status_badge": "NEW",
-      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-      "primary_url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans",
-      "domain": "news.med.miami.edu",
+      "title": "Perplexity: The Browser in the Agent API",
+      "primary_url": "https://perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "domain": "perplexity.ai",
       "source_count": 1,
       "evidence": [
         {
           "source": "hackernews",
           "display_name": "HN",
-          "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50892628",
-          "metric_label": "121p · 102c",
-          "score": 121,
+          "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+          "discussion_url": "https://news.ycombinator.com/item?id=50905922",
+          "metric_label": "76p · 46c",
+          "score": 76,
           "daily_delta": 0,
-          "comments": 102
+          "comments": 46
         }
       ]
     },
     {
-      "rank": 30,
-      "canonical_key": "url:status.cloud.microsoft",
-      "slug": "service-degradation-on-microsoft-365",
-      "status_badge": "DAY 2",
-      "title": "Service Degradation on Microsoft 365",
-      "primary_url": "https://status.cloud.microsoft",
-      "domain": "status.cloud.microsoft",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://status.cloud.microsoft/#2026-12-14",
-          "discussion_url": "https://news.ycombinator.com/item?id=50891222",
-          "metric_label": "319p · 129c",
-          "score": 319,
-          "daily_delta": 0,
-          "comments": 129
-        }
-      ]
-    },
-    {
-      "rank": 31,
-      "canonical_key": "repo:gradiated/grad",
-      "slug": "show-hn-grad-open-source-post-training-stack-for-devel",
-      "status_badge": "NEW",
-      "title": "Show HN: Grad – open-source post-training stack for developers",
-      "primary_url": "https://github.com/gradiated/grad",
-      "domain": "github.com",
-      "summary": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating...",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://github.com/gradiated/grad",
-          "discussion_url": "https://news.ycombinator.com/item?id=50893397",
-          "metric_label": "214p · 26c",
-          "score": 214,
-          "daily_delta": 0,
-          "comments": 26
-        }
-      ]
-    },
-    {
-      "rank": 32,
+      "rank": 38,
       "canonical_key": "url:lucumr.pocoo.org/2026/12/13/a-language-for-nobody",
       "slug": "a-language-for-nobody",
       "status_badge": "DAY 2",
@@ -734,37 +865,59 @@
           "display_name": "Lobste.rs",
           "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
           "discussion_url": "https://lobste.rs/s/byrvks/language_for_nobody",
-          "metric_label": "63p · 19c",
-          "score": 63,
+          "metric_label": "69p · 19c",
+          "score": 69,
           "daily_delta": 0,
           "comments": 19
         }
       ]
     },
     {
-      "rank": 33,
-      "canonical_key": "url:windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based",
-      "slug": "microsoft-says-windows-runs-on-winui-and-shows-off-app",
+      "rank": 39,
+      "canonical_key": "url:freebsd.org/releases/15.2r/relnotes",
+      "slug": "freebsd-15-2",
       "status_badge": "NEW",
-      "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
-      "primary_url": "https://windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based",
-      "domain": "windowslatest.com",
+      "title": "FreeBSD 15.2",
+      "primary_url": "https://freebsd.org/releases/15.2R/relnotes",
+      "domain": "freebsd.org",
       "source_count": 1,
       "evidence": [
         {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50891433",
-          "metric_label": "130p · 77c",
-          "score": 130,
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+          "discussion_url": "https://lobste.rs/s/1djqez/freebsd_15_2",
+          "metric_label": "18p · 0c",
+          "score": 18,
           "daily_delta": 0,
-          "comments": 77
+          "comments": 0
         }
       ]
     },
     {
-      "rank": 34,
+      "rank": 40,
+      "canonical_key": "yt:1Lka-hNXP74",
+      "slug": "has-tv-firmware-been-optimised-to-illegitimately-pass",
+      "status_badge": "NEW",
+      "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
+      "primary_url": "https://youtube.com/watch?v=1Lka-hNXP74",
+      "domain": "youtube.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+          "discussion_url": "https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised",
+          "metric_label": "18p · 3c",
+          "score": 18,
+          "daily_delta": 0,
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "rank": 41,
       "canonical_key": "repo:mksglu/context-mode",
       "slug": "mksglu-context-mode",
       "status_badge": "DAY 5",
@@ -780,81 +933,36 @@
           "url": "https://github.com/mksglu/context-mode",
           "discussion_url": "https://github.com/mksglu/context-mode",
           "metric_label": "+970 ★",
-          "score": 40977,
+          "score": 41082,
           "daily_delta": 970,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 35,
-      "canonical_key": "url:dn42.burble.com/additional/horb",
-      "slug": "horb-of-the-mivvel",
-      "status_badge": "DAY 2",
-      "title": "horb of the mivvel",
-      "primary_url": "https://dn42.burble.com/additional/horb",
-      "domain": "dn42.burble.com",
+      "rank": 42,
+      "canonical_key": "url:wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
+      "slug": "i-spent-the-weekend-cloning-irc-to-the-gemini-protocol",
+      "status_badge": "NEW",
+      "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
+      "primary_url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
+      "domain": "wgx.gemlogger.com",
       "source_count": 1,
       "evidence": [
         {
           "source": "lobsters",
           "display_name": "Lobste.rs",
-          "url": "https://dn42.burble.com/additional/horb/",
-          "discussion_url": "https://lobste.rs/s/bbxemn/horb_mivvel",
-          "metric_label": "49p · 7c",
-          "score": 49,
+          "url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
+          "discussion_url": "https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini",
+          "metric_label": "20p · 0c",
+          "score": 20,
           "daily_delta": 0,
-          "comments": 7
-        }
-      ]
-    },
-    {
-      "rank": 36,
-      "canonical_key": "url:nu-mcp.nubank.com.br",
-      "slug": "brazil-s-nubank-will-provide-an-mcp-server-for-ai-agen",
-      "status_badge": "NEW",
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "primary_url": "https://nu-mcp.nubank.com.br?lang=en",
-      "domain": "nu-mcp.nubank.com.br",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://nu-mcp.nubank.com.br/?lang=en",
-          "discussion_url": "https://news.ycombinator.com/item?id=50899739",
-          "metric_label": "108p · 54c",
-          "score": 108,
-          "daily_delta": 0,
-          "comments": 54
-        }
-      ]
-    },
-    {
-      "rank": 37,
-      "canonical_key": "hf:openuncensored/deepseek-v4.1-flash-1214-uncensored",
-      "slug": "openuncensored-deepseek-v4-1-flash-1214-uncensored",
-      "status_badge": "NEW",
-      "title": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-      "primary_url": "https://huggingface.co/openuncensored/deepseek-v4.1-flash-1214-uncensored",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (343 likes, 2.0k downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-          "discussion_url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-          "metric_label": "343 likes",
-          "score": 343,
-          "daily_delta": 184,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 38,
+      "rank": 43,
       "canonical_key": "repo:openai/plugins",
       "slug": "openai-plugins",
       "status_badge": "NEW",
@@ -869,43 +977,43 @@
           "url": "https://github.com/openai/plugins",
           "discussion_url": "https://github.com/openai/plugins",
           "metric_label": "+232 ★",
-          "score": 9015,
+          "score": 9106,
           "daily_delta": 232,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 39,
-      "canonical_key": "url:sarah.dev/blog/recalculating-how-we-use-webassembly",
-      "slug": "recalculating-how-we-use-webassembly",
-      "status_badge": "NEW",
-      "title": "Recalculating How We Use WebAssembly",
-      "primary_url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly",
-      "domain": "sarah.dev",
+      "rank": 44,
+      "canonical_key": "url:projectbullrun.org/statements/20261214-cuberoot.html",
+      "slug": "cube-root-attacks",
+      "status_badge": "DAY 2",
+      "title": "Cube-root attacks",
+      "primary_url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+      "domain": "projectbullrun.org",
       "source_count": 1,
       "evidence": [
         {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50891531",
-          "metric_label": "121p · 61c",
-          "score": 121,
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+          "discussion_url": "https://lobste.rs/s/ur8sep/cube_root_attacks",
+          "metric_label": "38p · 11c",
+          "score": 38,
           "daily_delta": 0,
-          "comments": 61
+          "comments": 11
         }
       ]
     },
     {
-      "rank": 40,
+      "rank": 45,
       "canonical_key": "hf:lightricks/ltx-2.5",
       "slug": "lightricks-ltx-2-5",
       "status_badge": "DAY 8",
       "title": "Lightricks/LTX-2.5",
       "primary_url": "https://huggingface.co/lightricks/ltx-2.5",
       "domain": "huggingface.co",
-      "summary": "Open-weights image to video model on HuggingFace (15.7k likes, 3.3M downloads).",
+      "summary": "Open-weights image to video model on HuggingFace (15.8k likes, 3.3M downloads).",
       "source_count": 1,
       "evidence": [
         {
@@ -913,15 +1021,61 @@
           "display_name": "HF",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
           "discussion_url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "metric_label": "15.7k likes",
-          "score": 15725,
-          "daily_delta": 288,
+          "metric_label": "15.8k likes",
+          "score": 15764,
+          "daily_delta": 293,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 41,
+      "rank": 46,
+      "canonical_key": "hf:qwen/qwen4-35b-a3b",
+      "slug": "qwen-qwen4-35b-a3b",
+      "status_badge": "DAY 8",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "primary_url": "https://huggingface.co/qwen/qwen4-35b-a3b",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (9.9k likes, 331.9k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "discussion_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "metric_label": "9.9k likes",
+          "score": 9886,
+          "daily_delta": 1786,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "canonical_key": "hf:openuncensored/deepseek-v4.1-flash-1214-uncensored",
+      "slug": "openuncensored-deepseek-v4-1-flash-1214-uncensored",
+      "status_badge": "NEW",
+      "title": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "primary_url": "https://huggingface.co/openuncensored/deepseek-v4.1-flash-1214-uncensored",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (359 likes, 2.0k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+          "discussion_url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+          "metric_label": "359 likes",
+          "score": 359,
+          "daily_delta": 191,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 48,
       "canonical_key": "repo:nousresearch/hermes-agent",
       "slug": "nousresearch-hermes-agent",
       "status_badge": "DAY 4",
@@ -937,189 +1091,31 @@
           "url": "https://github.com/NousResearch/hermes-agent",
           "discussion_url": "https://github.com/NousResearch/hermes-agent",
           "metric_label": "+671 ★",
-          "score": 272800,
+          "score": 272930,
           "daily_delta": 671,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 42,
-      "canonical_key": "hf:qwen/qwen4-35b-a3b",
-      "slug": "qwen-qwen4-35b-a3b",
-      "status_badge": "DAY 8",
-      "title": "Qwen/Qwen4-35B-A3B",
-      "primary_url": "https://huggingface.co/qwen/qwen4-35b-a3b",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (9.8k likes, 331.9k downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "discussion_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "metric_label": "9.8k likes",
-          "score": 9838,
-          "daily_delta": 1814,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 43,
-      "canonical_key": "url:emacsconf.org/2026/talks/canvas",
-      "slug": "canvas-a-new-foundation-for-graphics-in-emacs-emacscon",
-      "status_badge": "NEW",
-      "title": "Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)",
-      "primary_url": "https://emacsconf.org/2026/talks/canvas",
-      "domain": "emacsconf.org",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://emacsconf.org/2026/talks/canvas/",
-          "discussion_url": "https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs",
-          "metric_label": "25p · 5c",
-          "score": 25,
-          "daily_delta": 0,
-          "comments": 5
-        }
-      ]
-    },
-    {
-      "rank": 44,
-      "canonical_key": "url:it-notes.dragas.net/2026/12/14/i-already-had-openssh",
-      "slug": "i-already-had-openssh",
-      "status_badge": "NEW",
-      "title": "I Already Had OpenSSH",
-      "primary_url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh",
-      "domain": "it-notes.dragas.net",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
-          "discussion_url": "https://lobste.rs/s/ag8brs/i_already_had_openssh",
-          "metric_label": "18p · 1c",
-          "score": 18,
-          "daily_delta": 0,
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "rank": 45,
-      "canonical_key": "url:spirali.github.io/blog/apfmt",
-      "slug": "apfmt-a-pretty-expressive-rust-formatter",
-      "status_badge": "NEW",
-      "title": "apfmt: A Pretty Expressive Rust formatter",
-      "primary_url": "https://spirali.github.io/blog/apfmt",
-      "domain": "spirali.github.io",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://spirali.github.io/blog/apfmt/",
-          "discussion_url": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter",
-          "metric_label": "23p · 2c",
-          "score": 23,
-          "daily_delta": 0,
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "rank": 46,
-      "canonical_key": "arxiv:2612.21728",
-      "slug": "auxgeowam-auxiliary-geometry-denoising-for-world-actio",
-      "status_badge": "NEW",
-      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-      "primary_url": "https://arxiv.org/abs/2612.21728",
-      "domain": "arxiv.org",
-      "summary": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation.",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://arxiv.org/abs/2612.21728",
-          "discussion_url": "https://huggingface.co/papers/2612.21728",
-          "metric_label": "42 likes",
-          "score": 42,
-          "daily_delta": 42,
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "rank": 47,
-      "canonical_key": "hf:facebook/grog3d",
-      "slug": "facebook-grog3d",
-      "status_badge": "NEW",
-      "title": "facebook/grog3d",
-      "primary_url": "https://huggingface.co/facebook/grog3d",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image to 3d model on HuggingFace (357 likes, 746 downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/facebook/grog3d",
-          "discussion_url": "https://huggingface.co/facebook/grog3d",
-          "metric_label": "357 likes",
-          "score": 357,
-          "daily_delta": 219,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 48,
-      "canonical_key": "hf:unsloth/qwen4-35b-a3b-gguf",
-      "slug": "unsloth-qwen4-35b-a3b-gguf",
-      "status_badge": "DAY 5",
-      "title": "unsloth/Qwen4-35B-A3B-GGUF",
-      "primary_url": "https://huggingface.co/unsloth/qwen4-35b-a3b-gguf",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (4.0k likes, 31.9M downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "discussion_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "metric_label": "4.0k likes",
-          "score": 3967,
-          "daily_delta": 819,
-          "comments": 0
-        }
-      ]
-    },
-    {
       "rank": 49,
-      "canonical_key": "url:projectbullrun.org/statements/20261214-cuberoot.html",
-      "slug": "cube-root-attacks",
-      "status_badge": "DAY 2",
-      "title": "Cube-root attacks",
-      "primary_url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
-      "domain": "projectbullrun.org",
+      "canonical_key": "url:bal-e.org/speed/krabby/2026/building-a-query-system",
+      "slug": "building-a-query-system",
+      "status_badge": "NEW",
+      "title": "building a query system",
+      "primary_url": "https://bal-e.org/speed/krabby/2026/building-a-query-system",
+      "domain": "bal-e.org",
       "source_count": 1,
       "evidence": [
         {
           "source": "lobsters",
           "display_name": "Lobste.rs",
-          "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
-          "discussion_url": "https://lobste.rs/s/ur8sep/cube_root_attacks",
-          "metric_label": "36p · 10c",
-          "score": 36,
+          "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
+          "discussion_url": "https://lobste.rs/s/yoxodf/building_query_system",
+          "metric_label": "17p · 0c",
+          "score": 17,
           "daily_delta": 0,
-          "comments": 10
+          "comments": 0
         }
       ]
     },
@@ -1140,8 +1136,8 @@
           "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
           "discussion_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
           "metric_label": "3.8k likes",
-          "score": 3768,
-          "daily_delta": 905,
+          "score": 3803,
+          "daily_delta": 891,
           "comments": 0
         }
       ]
