@@ -1,12 +1,67 @@
 {
   "edition_date": "2026-12-17",
   "edition_number": 16,
-  "signals_scanned": 153,
+  "signals_scanned": 150,
   "sources_count": 5,
-  "generated_at": "2026-12-17T13:01:07.326002905Z",
+  "generated_at": "2026-12-17T17:01:02.952134821Z",
   "topics": [
     {
       "rank": 1,
+      "canonical_key": "url:seclists.org/oss-sec/2026/q4/1214",
+      "slug": "linux-privilege-escalation-on-every-kernel-from-v4-20",
+      "status_badge": "NEW",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "primary_url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "domain": "seclists.org",
+      "source_count": 2,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://seclists.org/oss-sec/2026/q4/1214",
+          "discussion_url": "https://news.ycombinator.com/item?id=50928210",
+          "metric_label": "576p · 243c",
+          "score": 576,
+          "daily_delta": 0,
+          "comments": 243
+        },
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://seclists.org/oss-sec/2026/q4/1214",
+          "discussion_url": "https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux",
+          "metric_label": "42p · 12c",
+          "score": 42,
+          "daily_delta": 0,
+          "comments": 12
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "canonical_key": "hn:50933107",
+      "slug": "opus5-5-safeguards-trigger-when-asking-about-huawei-gp",
+      "status_badge": "NEW",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "primary_url": "https://news.ycombinator.com/item?id=50933107",
+      "domain": "news.ycombinator.com",
+      "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://news.ycombinator.com/item?id=50933107",
+          "discussion_url": "https://news.ycombinator.com/item?id=50933107",
+          "metric_label": "534p · 258c",
+          "score": 534,
+          "daily_delta": 0,
+          "comments": 258
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "canonical_key": "hn:50927814",
       "slug": "i-don-t-want-your-goddamn-claude-output",
       "status_badge": "NEW",
@@ -21,47 +76,15 @@
           "display_name": "HN",
           "url": "https://news.ycombinator.com/item?id=50927814",
           "discussion_url": "https://news.ycombinator.com/item?id=50927814",
-          "metric_label": "1627p · 734c",
-          "score": 1627,
+          "metric_label": "1722p · 772c",
+          "score": 1722,
           "daily_delta": 0,
-          "comments": 734
+          "comments": 772
         }
       ]
     },
     {
-      "rank": 2,
-      "canonical_key": "url:seclists.org/oss-sec/2026/q4/1214",
-      "slug": "linux-privilege-escalation-on-every-kernel-from-v4-20",
-      "status_badge": "NEW",
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "primary_url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "domain": "seclists.org",
-      "source_count": 2,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://seclists.org/oss-sec/2026/q4/1214",
-          "discussion_url": "https://news.ycombinator.com/item?id=50928210",
-          "metric_label": "493p · 193c",
-          "score": 493,
-          "daily_delta": 0,
-          "comments": 193
-        },
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://seclists.org/oss-sec/2026/q4/1214",
-          "discussion_url": "https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux",
-          "metric_label": "33p · 9c",
-          "score": 33,
-          "daily_delta": 0,
-          "comments": 9
-        }
-      ]
-    },
-    {
-      "rank": 3,
+      "rank": 4,
       "canonical_key": "url:annas-archive.gl",
       "slug": "the-end-of-anna-s-archive",
       "status_badge": "NEW",
@@ -75,15 +98,83 @@
           "display_name": "Lobste.rs",
           "url": "https://annas-archive.gl/",
           "discussion_url": "https://lobste.rs/s/mpr6jg/end_anna_s_archive",
-          "metric_label": "103p · 13c",
-          "score": 103,
+          "metric_label": "145p · 20c",
+          "score": 145,
           "daily_delta": 0,
-          "comments": 13
+          "comments": 20
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "canonical_key": "url:opencode.ai/changelog/v2.6.0",
+      "slug": "opencode-ditches-electron-for-native-rust-up-to-100x-f",
+      "status_badge": "NEW",
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "primary_url": "https://opencode.ai/changelog/v2.6.0",
+      "domain": "opencode.ai",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "discussion_url": "https://news.ycombinator.com/item?id=50936753",
+          "metric_label": "302p · 156c",
+          "score": 302,
+          "daily_delta": 0,
+          "comments": 156
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "canonical_key": "hn:50936177",
+      "slug": "ask-hn-google-disabled-my-company-s-billing-mail-out-o",
+      "status_badge": "NEW",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "primary_url": "https://news.ycombinator.com/item?id=50936177",
+      "domain": "news.ycombinator.com",
+      "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got...",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://news.ycombinator.com/item?id=50936177",
+          "discussion_url": "https://news.ycombinator.com/item?id=50936177",
+          "metric_label": "304p · 123c",
+          "score": 304,
+          "daily_delta": 0,
+          "comments": 123
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "canonical_key": "url:go.dev/issue/new",
+      "slug": "go-1-28-release-candidate-1-is-released-run-it-in-dev",
+      "status_badge": "NEW",
+      "title": "🎉 Go 1.28 Release Candidate 1 is released! 🏃‍♂️ Run it in dev! Run it in prod! File bugs! https://...",
+      "primary_url": "https://go.dev/issue/new",
+      "domain": "go.dev",
+      "summary": "🎉 Go 1.28 Release Candidate 1 is released! 🏃‍♂️ Run it in dev! Run it in prod! File bugs! 📡 Announcement:",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "bluesky",
+          "display_name": "Bluesky",
+          "url": "https://go.dev/issue/new",
+          "discussion_url": "https://bsky.app/profile/golang.org/post/3n4uu4h6kbu2x",
+          "metric_label": "20 eng",
+          "score": 20,
+          "daily_delta": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "canonical_key": "url:ownyourphone.org",
       "slug": "own-your-phone-initiative",
       "status_badge": "NEW",
@@ -97,137 +188,15 @@
           "display_name": "Lobste.rs",
           "url": "https://www.ownyourphone.org/",
           "discussion_url": "https://lobste.rs/s/m1joiz/own_your_phone_initiative",
-          "metric_label": "83p · 9c",
-          "score": 83,
+          "metric_label": "96p · 9c",
+          "score": 96,
           "daily_delta": 0,
           "comments": 9
         }
       ]
     },
     {
-      "rank": 5,
-      "canonical_key": "repo:sirillm/siri-llm",
-      "slug": "sirillm-siri-llm",
-      "status_badge": "NEW",
-      "title": "SirilLM/siri-llm",
-      "primary_url": "https://github.com/sirillm/siri-llm",
-      "domain": "github.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/SirilLM/siri-llm",
-          "discussion_url": "https://github.com/SirilLM/siri-llm",
-          "metric_label": "+1.1k ★",
-          "score": 1145,
-          "daily_delta": 1145,
-          "comments": 14
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "canonical_key": "url:xkcd.com/3338",
-      "slug": "internet-friends",
-      "status_badge": "↑ +30",
-      "title": "Internet Friends",
-      "primary_url": "https://xkcd.com/3338",
-      "domain": "xkcd.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://xkcd.com/3338/",
-          "discussion_url": "https://lobste.rs/s/zxir67/internet_friends",
-          "metric_label": "421p · 66c",
-          "score": 421,
-          "daily_delta": 0,
-          "comments": 66
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "canonical_key": "repo:saadkamal/opensky",
-      "slug": "opensky-open-source-alternative-to-openai-skydive",
-      "status_badge": "DAY 3",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "primary_url": "https://github.com/saadkamal/opensky",
-      "domain": "github.com",
-      "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux.",
-      "source_count": 2,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/saadkamal/opensky",
-          "discussion_url": "https://github.com/saadkamal/opensky",
-          "metric_label": "+1.4k ★",
-          "score": 4169,
-          "daily_delta": 1389,
-          "comments": 126
-        },
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://github.com/saadkamal/opensky",
-          "discussion_url": "https://news.ycombinator.com/item?id=50920909",
-          "metric_label": "541p · 142c",
-          "score": 541,
-          "daily_delta": 0,
-          "comments": 142
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "canonical_key": "hf:facebook/sam3",
-      "slug": "facebook-sam3",
-      "status_badge": "NEW",
-      "title": "facebook/sam3",
-      "primary_url": "https://huggingface.co/facebook/sam3",
-      "domain": "huggingface.co",
-      "summary": "Open-weights mask generation model on HuggingFace (8.9k likes, 1.1M downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/facebook/sam3",
-          "discussion_url": "https://huggingface.co/facebook/sam3",
-          "metric_label": "8.9k likes",
-          "score": 8912,
-          "daily_delta": 168,
-          "comments": 0
-        }
-      ]
-    },
-    {
       "rank": 9,
-      "canonical_key": "url:proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
-      "slug": "condemn-alp-ge-and-anthropic-s-anti-scientific-behavio",
-      "status_badge": "NEW",
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "primary_url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
-      "domain": "proofsandprompts.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50930674",
-          "metric_label": "277p · 269c",
-          "score": 277,
-          "daily_delta": 0,
-          "comments": 269
-        }
-      ]
-    },
-    {
-      "rank": 10,
       "canonical_key": "url:php.net/archive/2026.php",
       "slug": "upcoming-critical-php-security-release",
       "status_badge": "NEW",
@@ -241,25 +210,114 @@
           "display_name": "HN",
           "url": "https://www.php.net/archive/2026.php",
           "discussion_url": "https://news.ycombinator.com/item?id=50925121",
-          "metric_label": "318p · 193c",
-          "score": 318,
+          "metric_label": "363p · 223c",
+          "score": 363,
           "daily_delta": 0,
-          "comments": 193
+          "comments": 223
         },
         {
           "source": "lobsters",
           "display_name": "Lobste.rs",
           "url": "https://www.php.net/archive/2026.php#2026-12-16-1",
           "discussion_url": "https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release",
-          "metric_label": "10p · 1c",
-          "score": 10,
+          "metric_label": "16p · 2c",
+          "score": 16,
           "daily_delta": 0,
-          "comments": 1
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "canonical_key": "url:proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+      "slug": "condemn-alp-ge-and-anthropic-s-anti-scientific-behavio",
+      "status_badge": "NEW",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "primary_url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+      "domain": "proofsandprompts.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50930674",
+          "metric_label": "286p · 288c",
+          "score": 286,
+          "daily_delta": 0,
+          "comments": 288
         }
       ]
     },
     {
       "rank": 11,
+      "canonical_key": "repo:sirillm/siri-llm",
+      "slug": "sirillm-siri-llm",
+      "status_badge": "NEW",
+      "title": "SirilLM/siri-llm",
+      "primary_url": "https://github.com/sirillm/siri-llm",
+      "domain": "github.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/SirilLM/siri-llm",
+          "discussion_url": "https://github.com/SirilLM/siri-llm",
+          "metric_label": "+690 ★",
+          "score": 1381,
+          "daily_delta": 690,
+          "comments": 14
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "canonical_key": "url:xkcd.com/3338",
+      "slug": "internet-friends",
+      "status_badge": "↑ +24",
+      "title": "Internet Friends",
+      "primary_url": "https://xkcd.com/3338",
+      "domain": "xkcd.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://xkcd.com/3338/",
+          "discussion_url": "https://lobste.rs/s/zxir67/internet_friends",
+          "metric_label": "513p · 85c",
+          "score": 513,
+          "daily_delta": 0,
+          "comments": 85
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "canonical_key": "hn:50933620",
+      "slug": "ask-hn-anyone-nervous-we-ll-see-an-explosion-in-cyber",
+      "status_badge": "NEW",
+      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "primary_url": "https://news.ycombinator.com/item?id=50933620",
+      "domain": "news.ycombinator.com",
+      "summary": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm...",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://news.ycombinator.com/item?id=50933620",
+          "discussion_url": "https://news.ycombinator.com/item?id=50933620",
+          "metric_label": "172p · 222c",
+          "score": 172,
+          "daily_delta": 0,
+          "comments": 222
+        }
+      ]
+    },
+    {
+      "rank": 14,
       "canonical_key": "repo:gofiber/fiber",
       "slug": "gofiber-fiber",
       "status_badge": "NEW",
@@ -275,14 +333,14 @@
           "url": "https://github.com/gofiber/fiber",
           "discussion_url": "https://github.com/gofiber/fiber",
           "metric_label": "+388 ★",
-          "score": 40854,
+          "score": 40894,
           "daily_delta": 388,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 12,
+      "rank": 15,
       "canonical_key": "repo:shanraisshan/claude-code-best-practice",
       "slug": "shanraisshan-claude-code-best-practice",
       "status_badge": "DAY 2",
@@ -298,59 +356,14 @@
           "url": "https://github.com/shanraisshan/claude-code-best-practice",
           "discussion_url": "https://github.com/shanraisshan/claude-code-best-practice",
           "metric_label": "+1.3k ★",
-          "score": 71980,
+          "score": 72198,
           "daily_delta": 1270,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 13,
-      "canonical_key": "hn:50933107",
-      "slug": "opus5-5-safeguards-trigger-when-asking-about-huawei-gp",
-      "status_badge": "NEW",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "primary_url": "https://news.ycombinator.com/item?id=50933107",
-      "domain": "news.ycombinator.com",
-      "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models.",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://news.ycombinator.com/item?id=50933107",
-          "discussion_url": "https://news.ycombinator.com/item?id=50933107",
-          "metric_label": "255p · 105c",
-          "score": 255,
-          "daily_delta": 0,
-          "comments": 105
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "canonical_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "slug": "gemini-titanium",
-      "status_badge": "DAY 2",
-      "title": "Gemini Titanium",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "domain": "blog.google",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50921547",
-          "metric_label": "718p · 328c",
-          "score": 718,
-          "daily_delta": 0,
-          "comments": 328
-        }
-      ]
-    },
-    {
-      "rank": 15,
+      "rank": 16,
       "canonical_key": "url:dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass",
       "slug": "tapping-don-t-allow-did-not-stop-an-app-from-accessing",
       "status_badge": "NEW",
@@ -364,55 +377,33 @@
           "display_name": "HN",
           "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
           "discussion_url": "https://news.ycombinator.com/item?id=50924548",
-          "metric_label": "503p · 136c",
-          "score": 503,
+          "metric_label": "552p · 158c",
+          "score": 552,
           "daily_delta": 0,
-          "comments": 136
-        }
-      ]
-    },
-    {
-      "rank": 16,
-      "canonical_key": "url:allstate.com/serviceupdate",
-      "slug": "allstate-has-been-attacked-almost-continuously-by-ai-t",
-      "status_badge": "DAY 2",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "primary_url": "https://allstate.com/serviceupdate",
-      "domain": "allstate.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://www.allstate.com/serviceupdate",
-          "discussion_url": "https://news.ycombinator.com/item?id=50921788",
-          "metric_label": "515p · 385c",
-          "score": 515,
-          "daily_delta": 0,
-          "comments": 385
+          "comments": 158
         }
       ]
     },
     {
       "rank": 17,
-      "canonical_key": "repo:azakhary/humanoit",
-      "slug": "azakhary-humanoit",
+      "canonical_key": "url:wisdomtable.ai",
+      "slug": "show-hn-i-m-80-and-built-a-wisdom-playground-with-ai",
       "status_badge": "NEW",
-      "title": "azakhary/humanoit",
-      "primary_url": "https://github.com/azakhary/humanoit",
-      "domain": "github.com",
-      "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "primary_url": "https://wisdomtable.ai",
+      "domain": "wisdomtable.ai",
+      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades...",
       "source_count": 1,
       "evidence": [
         {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/azakhary/humanoit",
-          "discussion_url": "https://github.com/azakhary/humanoit",
-          "metric_label": "+634 ★",
-          "score": 1268,
-          "daily_delta": 634,
-          "comments": 9
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://wisdomtable.ai/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50927560",
+          "metric_label": "436p · 123c",
+          "score": 436,
+          "daily_delta": 0,
+          "comments": 123
         }
       ]
     },
@@ -431,32 +422,32 @@
           "display_name": "Lobste.rs",
           "url": "https://dynomight.net/feed-readers/",
           "discussion_url": "https://lobste.rs/s/0tev1o/feed_readers_have_design_issues",
-          "metric_label": "43p · 20c",
-          "score": 43,
+          "metric_label": "50p · 27c",
+          "score": 50,
           "daily_delta": 0,
-          "comments": 20
+          "comments": 27
         }
       ]
     },
     {
       "rank": 19,
-      "canonical_key": "url:radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
-      "slug": "10-years-after-stop-training-radiologists-ai-fails-81",
-      "status_badge": "DAY 2",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "primary_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
-      "domain": "radaibench.org",
+      "canonical_key": "url:fast.ai/posts/2026-12-09-problem-finding",
+      "slug": "ai-undermines-decades-of-research-on-effective-problem",
+      "status_badge": "↑ +2",
+      "title": "AI undermines decades of research on effective problem solving",
+      "primary_url": "https://fast.ai/posts/2026-12-09-problem-finding",
+      "domain": "fast.ai",
       "source_count": 1,
       "evidence": [
         {
           "source": "hackernews",
           "display_name": "HN",
-          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50917761",
-          "metric_label": "571p · 346c",
-          "score": 571,
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50921804",
+          "metric_label": "590p · 249c",
+          "score": 590,
           "daily_delta": 0,
-          "comments": 346
+          "comments": 249
         }
       ]
     },
@@ -477,7 +468,7 @@
           "url": "https://github.com/aquasecurity/trivy",
           "discussion_url": "https://github.com/aquasecurity/trivy",
           "metric_label": "+366 ★",
-          "score": 40680,
+          "score": 40731,
           "daily_delta": 366,
           "comments": 0
         }
@@ -485,106 +476,28 @@
     },
     {
       "rank": 21,
-      "canonical_key": "url:reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
-      "slug": "google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc",
-      "status_badge": "DAY 2",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "primary_url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
-      "domain": "reuters.com",
+      "canonical_key": "url:aphyr.com/posts/432-rip-kovacs",
+      "slug": "rip-kovacs",
+      "status_badge": "NEW",
+      "title": "RIP, Kovacs",
+      "primary_url": "https://aphyr.com/posts/432-rip-kovacs",
+      "domain": "aphyr.com",
       "source_count": 1,
       "evidence": [
         {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50921426",
-          "metric_label": "601p · 235c",
-          "score": 601,
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://aphyr.com/posts/432-rip-kovacs",
+          "discussion_url": "https://lobste.rs/s/ofn27w/rip_kovacs",
+          "metric_label": "38p · 2c",
+          "score": 38,
           "daily_delta": 0,
-          "comments": 235
+          "comments": 2
         }
       ]
     },
     {
       "rank": 22,
-      "canonical_key": "url:decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
-      "slug": "some-final-thoughts-for-the-students-in-my-grad-progra",
-      "status_badge": "DAY 2",
-      "title": "Some final thoughts for the students in my grad programming languages class",
-      "primary_url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
-      "domain": "decomposition.al",
-      "source_count": 2,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50921576",
-          "metric_label": "104p · 57c",
-          "score": 104,
-          "daily_delta": 0,
-          "comments": 57
-        },
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-          "discussion_url": "https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad",
-          "metric_label": "83p · 6c",
-          "score": 83,
-          "daily_delta": 0,
-          "comments": 6
-        }
-      ]
-    },
-    {
-      "rank": 23,
-      "canonical_key": "repo:commaai/openpilot",
-      "slug": "commaai-openpilot",
-      "status_badge": "NEW",
-      "title": "commaai/openpilot",
-      "primary_url": "https://github.com/commaai/openpilot",
-      "domain": "github.com",
-      "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/commaai/openpilot",
-          "discussion_url": "https://github.com/commaai/openpilot",
-          "metric_label": "+359 ★",
-          "score": 64961,
-          "daily_delta": 359,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 24,
-      "canonical_key": "repo:bittersecurity/decepticon",
-      "slug": "bittersecurity-decepticon",
-      "status_badge": "DAY 3",
-      "title": "BitterSecurity/Decepticon",
-      "primary_url": "https://github.com/bittersecurity/decepticon",
-      "domain": "github.com",
-      "summary": "Autonomous Hacking Agent for Red Team",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/BitterSecurity/Decepticon",
-          "discussion_url": "https://github.com/BitterSecurity/Decepticon",
-          "metric_label": "+1.4k ★",
-          "score": 18626,
-          "daily_delta": 1432,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 25,
       "canonical_key": "repo:obra/superpowers",
       "slug": "obra-superpowers",
       "status_badge": "DAY 2",
@@ -600,194 +513,36 @@
           "url": "https://github.com/obra/superpowers",
           "discussion_url": "https://github.com/obra/superpowers",
           "metric_label": "+576 ★",
-          "score": 339490,
+          "score": 339606,
           "daily_delta": 576,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 26,
-      "canonical_key": "url:fast.ai/posts/2026-12-09-problem-finding",
-      "slug": "ai-undermines-decades-of-research-on-effective-problem",
+      "rank": 23,
+      "canonical_key": "url:decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
+      "slug": "some-final-thoughts-for-the-students-in-my-grad-pl-cla",
       "status_badge": "DAY 2",
-      "title": "AI undermines decades of research on effective problem solving",
-      "primary_url": "https://fast.ai/posts/2026-12-09-problem-finding",
-      "domain": "fast.ai",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50921804",
-          "metric_label": "537p · 224c",
-          "score": 537,
-          "daily_delta": 0,
-          "comments": 224
-        }
-      ]
-    },
-    {
-      "rank": 27,
-      "canonical_key": "url:apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
-      "slug": "micron-and-apple-expand-partnership-with-american-made",
-      "status_badge": "DAY 2",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "primary_url": "https://apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
-      "domain": "apple.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50920167",
-          "metric_label": "491p · 239c",
-          "score": 491,
-          "daily_delta": 0,
-          "comments": 239
-        }
-      ]
-    },
-    {
-      "rank": 28,
-      "canonical_key": "url:phoronix.com/news/x.org-server-26.1",
-      "slug": "x-org-server-26-1-released-first-major-in-five-years",
-      "status_badge": "NEW",
-      "title": "X.Org Server 26.1 Released (First Major In Five Years)",
-      "primary_url": "https://phoronix.com/news/X.Org-Server-26.1",
-      "domain": "phoronix.com",
+      "title": "Some final thoughts for the students in my grad PL class",
+      "primary_url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
+      "domain": "decomposition.al",
       "source_count": 1,
       "evidence": [
         {
           "source": "lobsters",
           "display_name": "Lobste.rs",
-          "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
-          "discussion_url": "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five",
-          "metric_label": "28p · 0c",
-          "score": 28,
+          "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+          "discussion_url": "https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad",
+          "metric_label": "86p · 7c",
+          "score": 86,
           "daily_delta": 0,
-          "comments": 0
+          "comments": 7
         }
       ]
     },
     {
-      "rank": 29,
-      "canonical_key": "url:redis.io/blog/security-incident-redis-development-systems-122026",
-      "slug": "redis-confirms-breach-8-4-mb-of-backups-from-26-custom",
-      "status_badge": "NEW",
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "primary_url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
-      "domain": "redis.io",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50923985",
-          "metric_label": "386p · 96c",
-          "score": 386,
-          "daily_delta": 0,
-          "comments": 96
-        }
-      ]
-    },
-    {
-      "rank": 30,
-      "canonical_key": "url:wisdomtable.ai",
-      "slug": "show-hn-i-m-80-and-built-a-wisdom-playground-with-ai",
-      "status_badge": "NEW",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "primary_url": "https://wisdomtable.ai",
-      "domain": "wisdomtable.ai",
-      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades...",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://wisdomtable.ai/",
-          "discussion_url": "https://news.ycombinator.com/item?id=50927560",
-          "metric_label": "348p · 92c",
-          "score": 348,
-          "daily_delta": 0,
-          "comments": 92
-        }
-      ]
-    },
-    {
-      "rank": 31,
-      "canonical_key": "repo:mattpocock/skills",
-      "slug": "mattpocock-skills",
-      "status_badge": "DAY 3",
-      "title": "mattpocock/skills",
-      "primary_url": "https://github.com/mattpocock/skills",
-      "domain": "github.com",
-      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/mattpocock/skills",
-          "discussion_url": "https://github.com/mattpocock/skills",
-          "metric_label": "+1.3k ★",
-          "score": 350323,
-          "daily_delta": 1341,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 32,
-      "canonical_key": "hn:50933620",
-      "slug": "ask-hn-anyone-nervous-we-ll-see-an-explosion-in-cyber",
-      "status_badge": "NEW",
-      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-      "primary_url": "https://news.ycombinator.com/item?id=50933620",
-      "domain": "news.ycombinator.com",
-      "summary": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm...",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://news.ycombinator.com/item?id=50933620",
-          "discussion_url": "https://news.ycombinator.com/item?id=50933620",
-          "metric_label": "98p · 117c",
-          "score": 98,
-          "daily_delta": 0,
-          "comments": 117
-        }
-      ]
-    },
-    {
-      "rank": 33,
-      "canonical_key": "repo:zaneris/passenger",
-      "slug": "zaneris-passenger",
-      "status_badge": "DAY 2",
-      "title": "Zaneris/passenger",
-      "primary_url": "https://github.com/zaneris/passenger",
-      "domain": "github.com",
-      "summary": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a...",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/Zaneris/passenger",
-          "discussion_url": "https://github.com/Zaneris/passenger",
-          "metric_label": "+388 ★",
-          "score": 2054,
-          "daily_delta": 388,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 34,
+      "rank": 24,
       "canonical_key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
       "slug": "gemini-live-1-and-gemini-live-duplex-1",
       "status_badge": "NEW",
@@ -801,15 +556,106 @@
           "display_name": "HN",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
           "discussion_url": "https://news.ycombinator.com/item?id=50925298",
-          "metric_label": "331p · 121c",
-          "score": 331,
+          "metric_label": "352p · 137c",
+          "score": 352,
           "daily_delta": 0,
-          "comments": 121
+          "comments": 137
         }
       ]
     },
     {
-      "rank": 35,
+      "rank": 25,
+      "canonical_key": "repo:bittersecurity/decepticon",
+      "slug": "bittersecurity-decepticon",
+      "status_badge": "DAY 3",
+      "title": "BitterSecurity/Decepticon",
+      "primary_url": "https://github.com/bittersecurity/decepticon",
+      "domain": "github.com",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "discussion_url": "https://github.com/BitterSecurity/Decepticon",
+          "metric_label": "+1.4k ★",
+          "score": 18843,
+          "daily_delta": 1432,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "canonical_key": "repo:commaai/openpilot",
+      "slug": "commaai-openpilot",
+      "status_badge": "NEW",
+      "title": "commaai/openpilot",
+      "primary_url": "https://github.com/commaai/openpilot",
+      "domain": "github.com",
+      "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/commaai/openpilot",
+          "discussion_url": "https://github.com/commaai/openpilot",
+          "metric_label": "+264 ★",
+          "score": 65125,
+          "daily_delta": 264,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "canonical_key": "url:redis.io/blog/security-incident-redis-development-systems-122026",
+      "slug": "redis-confirms-breach-8-4-mb-of-backups-from-26-custom",
+      "status_badge": "NEW",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "primary_url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
+      "domain": "redis.io",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50923985",
+          "metric_label": "413p · 103c",
+          "score": 413,
+          "daily_delta": 0,
+          "comments": 103
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "canonical_key": "repo:azakhary/humanoit",
+      "slug": "azakhary-humanoit",
+      "status_badge": "NEW",
+      "title": "azakhary/humanoit",
+      "primary_url": "https://github.com/azakhary/humanoit",
+      "domain": "github.com",
+      "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/azakhary/humanoit",
+          "discussion_url": "https://github.com/azakhary/humanoit",
+          "metric_label": "+479 ★",
+          "score": 1438,
+          "daily_delta": 479,
+          "comments": 9
+        }
+      ]
+    },
+    {
+      "rank": 29,
       "canonical_key": "repo:google-gemini/gemini-skills",
       "slug": "google-gemini-gemini-skills",
       "status_badge": "NEW",
@@ -825,9 +671,144 @@
           "url": "https://github.com/google-gemini/gemini-skills",
           "discussion_url": "https://github.com/google-gemini/gemini-skills",
           "metric_label": "+242 ★",
-          "score": 5674,
+          "score": 5806,
           "daily_delta": 242,
           "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "canonical_key": "repo:mattpocock/skills",
+      "slug": "mattpocock-skills",
+      "status_badge": "DAY 3",
+      "title": "mattpocock/skills",
+      "primary_url": "https://github.com/mattpocock/skills",
+      "domain": "github.com",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/mattpocock/skills",
+          "discussion_url": "https://github.com/mattpocock/skills",
+          "metric_label": "+1.3k ★",
+          "score": 350556,
+          "daily_delta": 1341,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "canonical_key": "url:phoronix.com/news/x.org-server-26.1",
+      "slug": "x-org-server-26-1-released-first-major-in-five-years",
+      "status_badge": "NEW",
+      "title": "X.Org Server 26.1 Released (First Major In Five Years)",
+      "primary_url": "https://phoronix.com/news/X.Org-Server-26.1",
+      "domain": "phoronix.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
+          "discussion_url": "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five",
+          "metric_label": "36p · 1c",
+          "score": 36,
+          "daily_delta": 0,
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "canonical_key": "repo:openai/plugins",
+      "slug": "openai-plugins",
+      "status_badge": "DAY 3",
+      "title": "openai/plugins",
+      "primary_url": "https://github.com/openai/plugins",
+      "domain": "github.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/openai/plugins",
+          "discussion_url": "https://github.com/openai/plugins",
+          "metric_label": "+1.2k ★",
+          "score": 10974,
+          "daily_delta": 1238,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "canonical_key": "repo:php/php-src",
+      "slug": "cve-2026-128988-php-shell-escaping-bypass-legacy-chars",
+      "status_badge": "NEW",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "primary_url": "https://github.com/php/php-src",
+      "domain": "github.com",
+      "summary": "== Critical CVEs == \u003eCVE-2026-151113: PHP Apache module use-after-free during internal redirects \u003eCVE-2026-128988: Shell escaping bypass with legacy...",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+          "discussion_url": "https://news.ycombinator.com/item?id=50936130",
+          "metric_label": "132p · 45c",
+          "score": 132,
+          "daily_delta": 0,
+          "comments": 45
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "canonical_key": "repo:zaneris/passenger",
+      "slug": "zaneris-passenger",
+      "status_badge": "DAY 2",
+      "title": "Zaneris/passenger",
+      "primary_url": "https://github.com/zaneris/passenger",
+      "domain": "github.com",
+      "summary": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live...",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/Zaneris/passenger",
+          "discussion_url": "https://github.com/Zaneris/passenger",
+          "metric_label": "+388 ★",
+          "score": 2092,
+          "daily_delta": 388,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "canonical_key": "url:math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "slug": "further-theorems-beyond-the-41-dropped-by-alp-ge-anon",
+      "status_badge": "NEW",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "primary_url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "domain": "math.mit.edu",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+          "discussion_url": "https://news.ycombinator.com/item?id=50924467",
+          "metric_label": "173p · 125c",
+          "score": 173,
+          "daily_delta": 0,
+          "comments": 125
         }
       ]
     },
@@ -846,8 +827,8 @@
           "display_name": "Lobste.rs",
           "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
           "discussion_url": "https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming",
-          "metric_label": "56p · 30c",
-          "score": 56,
+          "metric_label": "57p · 30c",
+          "score": 57,
           "daily_delta": 0,
           "comments": 30
         }
@@ -855,58 +836,13 @@
     },
     {
       "rank": 37,
-      "canonical_key": "repo:openai/plugins",
-      "slug": "openai-plugins",
-      "status_badge": "DAY 3",
-      "title": "openai/plugins",
-      "primary_url": "https://github.com/openai/plugins",
-      "domain": "github.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/openai/plugins",
-          "discussion_url": "https://github.com/openai/plugins",
-          "metric_label": "+1.2k ★",
-          "score": 10749,
-          "daily_delta": 1238,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 38,
-      "canonical_key": "hf:atomicchat/deepseek-v4.1-flash-1214-uncensored-gsq-rco-gguf",
-      "slug": "atomicchat-deepseek-v4-1-flash-1214-uncensored-gsq-rco",
-      "status_badge": "NEW",
-      "title": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "primary_url": "https://huggingface.co/atomicchat/deepseek-v4.1-flash-1214-uncensored-gsq-rco-gguf",
-      "domain": "huggingface.co",
-      "summary": "Open-weights text generation model on HuggingFace (451 likes, 160.9k downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-          "discussion_url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-          "metric_label": "451 likes",
-          "score": 451,
-          "daily_delta": 223,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 39,
       "canonical_key": "hf:nanbeige/nanbeige4.3-3b",
       "slug": "nanbeige-nanbeige4-3-3b",
       "status_badge": "DAY 2",
       "title": "Nanbeige/Nanbeige4.3-3B",
       "primary_url": "https://huggingface.co/nanbeige/nanbeige4.3-3b",
       "domain": "huggingface.co",
-      "summary": "Open-weights text generation model on HuggingFace (1.7k likes, 16.8k downloads).",
+      "summary": "Open-weights text generation model on HuggingFace (1.7k likes, 18.5k downloads).",
       "source_count": 1,
       "evidence": [
         {
@@ -915,14 +851,173 @@
           "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
           "discussion_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
           "metric_label": "1.7k likes",
-          "score": 1667,
-          "daily_delta": 297,
+          "score": 1672,
+          "daily_delta": 285,
           "comments": 0
         }
       ]
     },
     {
+      "rank": 38,
+      "canonical_key": "repo:lymvista/deskdive",
+      "slug": "lymvista-deskdive",
+      "status_badge": "DAY 2",
+      "title": "lymvista/DeskDive",
+      "primary_url": "https://github.com/lymvista/deskdive",
+      "domain": "github.com",
+      "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows \u0026 macOS.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/lymvista/DeskDive",
+          "discussion_url": "https://github.com/lymvista/DeskDive",
+          "metric_label": "+676 ★",
+          "score": 2029,
+          "daily_delta": 676,
+          "comments": 44
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "canonical_key": "url:dev.meta.ai/models/muse-ember",
+      "slug": "muse-ember-1-1",
+      "status_badge": "NEW",
+      "title": "Muse Ember 1.1",
+      "primary_url": "https://dev.meta.ai/models/muse-ember",
+      "domain": "dev.meta.ai",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://dev.meta.ai/models/muse-ember",
+          "discussion_url": "https://news.ycombinator.com/item?id=50925648",
+          "metric_label": "220p · 87c",
+          "score": 220,
+          "daily_delta": 0,
+          "comments": 87
+        }
+      ]
+    },
+    {
       "rank": 40,
+      "canonical_key": "hf:unsloth/deepseek-v4.1-flash-1214-gguf",
+      "slug": "unsloth-deepseek-v4-1-flash-1214-gguf",
+      "status_badge": "NEW",
+      "title": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "primary_url": "https://huggingface.co/unsloth/deepseek-v4.1-flash-1214-gguf",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (358 likes, 1.0M downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "discussion_url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "metric_label": "358 likes",
+          "score": 358,
+          "daily_delta": 275,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "canonical_key": "hn:50922488",
+      "slug": "ask-hn-why-is-there-such-glee-for-ai-subsuming-humanit",
+      "status_badge": "DAY 2",
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "primary_url": "https://news.ycombinator.com/item?id=50922488",
+      "domain": "news.ycombinator.com",
+      "summary": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically.",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "hackernews",
+          "display_name": "HN",
+          "url": "https://news.ycombinator.com/item?id=50922488",
+          "discussion_url": "https://news.ycombinator.com/item?id=50922488",
+          "metric_label": "160p · 260c",
+          "score": 160,
+          "daily_delta": 0,
+          "comments": 260
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "canonical_key": "repo:naklecha/caramel-2",
+      "slug": "naklecha-caramel-2",
+      "status_badge": "NEW",
+      "title": "naklecha/caramel-2",
+      "primary_url": "https://github.com/naklecha/caramel-2",
+      "domain": "github.com",
+      "summary": "Caramel-2, a voice model that runs on your MacBook",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "github",
+          "display_name": "GitHub",
+          "url": "https://github.com/naklecha/caramel-2",
+          "discussion_url": "https://github.com/naklecha/caramel-2",
+          "metric_label": "+309 ★",
+          "score": 619,
+          "daily_delta": 309,
+          "comments": 7
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "canonical_key": "url:artingh.com/posts/introducing-htc/index.html",
+      "slug": "introducing-htc-the-haskell-typechecker",
+      "status_badge": "NEW",
+      "title": "Introducing HTC, The Haskell Typechecker",
+      "primary_url": "https://artingh.com/posts/introducing-htc/index.html",
+      "domain": "artingh.com",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://artingh.com/posts/introducing-htc/index.html",
+          "discussion_url": "https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker",
+          "metric_label": "25p · 0c",
+          "score": 25,
+          "daily_delta": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "canonical_key": "hf:atomicchat/deepseek-v4.1-flash-1214-uncensored-gsq-rco-gguf",
+      "slug": "atomicchat-deepseek-v4-1-flash-1214-uncensored-gsq-rco",
+      "status_badge": "NEW",
+      "title": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "primary_url": "https://huggingface.co/atomicchat/deepseek-v4.1-flash-1214-uncensored-gsq-rco-gguf",
+      "domain": "huggingface.co",
+      "summary": "Open-weights text generation model on HuggingFace (454 likes, 269.4k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+          "discussion_url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+          "metric_label": "454 likes",
+          "score": 454,
+          "daily_delta": 225,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 45,
       "canonical_key": "repo:danieldaeschle/rusty-teams",
       "slug": "danieldaeschle-rusty-teams",
       "status_badge": "DAY 3",
@@ -938,233 +1033,21 @@
           "url": "https://github.com/danieldaeschle/rusty-teams",
           "discussion_url": "https://github.com/danieldaeschle/rusty-teams",
           "metric_label": "+669 ★",
-          "score": 2904,
+          "score": 2964,
           "daily_delta": 669,
           "comments": 0
         }
       ]
     },
     {
-      "rank": 41,
-      "canonical_key": "url:math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "slug": "further-theorems-beyond-the-41-dropped-by-alp-ge-anon",
-      "status_badge": "NEW",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "primary_url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "domain": "math.mit.edu",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-          "discussion_url": "https://news.ycombinator.com/item?id=50924467",
-          "metric_label": "170p · 121c",
-          "score": 170,
-          "daily_delta": 0,
-          "comments": 121
-        }
-      ]
-    },
-    {
-      "rank": 42,
-      "canonical_key": "hf:unsloth/deepseek-v4.1-flash-1214-gguf",
-      "slug": "unsloth-deepseek-v4-1-flash-1214-gguf",
-      "status_badge": "NEW",
-      "title": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-      "primary_url": "https://huggingface.co/unsloth/deepseek-v4.1-flash-1214-gguf",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image text to text model on HuggingFace (350 likes, 550.6k downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-          "discussion_url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-          "metric_label": "350 likes",
-          "score": 350,
-          "daily_delta": 267,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 43,
-      "canonical_key": "repo:lymvista/deskdive",
-      "slug": "lymvista-deskdive",
-      "status_badge": "DAY 2",
-      "title": "lymvista/DeskDive",
-      "primary_url": "https://github.com/lymvista/deskdive",
-      "domain": "github.com",
-      "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows \u0026 macOS.",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/lymvista/DeskDive",
-          "discussion_url": "https://github.com/lymvista/DeskDive",
-          "metric_label": "+612 ★",
-          "score": 1836,
-          "daily_delta": 612,
-          "comments": 34
-        }
-      ]
-    },
-    {
-      "rank": 44,
-      "canonical_key": "url:aphyr.com/posts/432-rip-kovacs",
-      "slug": "rip-kovacs",
-      "status_badge": "NEW",
-      "title": "RIP, Kovacs",
-      "primary_url": "https://aphyr.com/posts/432-rip-kovacs",
-      "domain": "aphyr.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://aphyr.com/posts/432-rip-kovacs",
-          "discussion_url": "https://lobste.rs/s/ofn27w/rip_kovacs",
-          "metric_label": "20p · 0c",
-          "score": 20,
-          "daily_delta": 0,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 45,
-      "canonical_key": "arxiv:2612.23815",
-      "slug": "decoupling-the-unix-dynamic-linker-from-the-c-library",
-      "status_badge": "DAY 2",
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "primary_url": "https://arxiv.org/abs/2612.23815",
-      "domain": "arxiv.org",
-      "source_count": 2,
-      "evidence": [
-        {
-          "source": "hackernews",
-          "display_name": "HN",
-          "url": "https://arxiv.org/abs/2612.23815",
-          "discussion_url": "https://news.ycombinator.com/item?id=50919789",
-          "metric_label": "237p · 89c",
-          "score": 237,
-          "daily_delta": 0,
-          "comments": 89
-        },
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://arxiv.org/abs/2612.23815",
-          "discussion_url": "https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c",
-          "metric_label": "20p · 13c",
-          "score": 20,
-          "daily_delta": 0,
-          "comments": 13
-        }
-      ]
-    },
-    {
       "rank": 46,
-      "canonical_key": "hf:lightricks/ltx-2.5",
-      "slug": "lightricks-ltx-2-5",
-      "status_badge": "DAY 8",
-      "title": "Lightricks/LTX-2.5",
-      "primary_url": "https://huggingface.co/lightricks/ltx-2.5",
-      "domain": "huggingface.co",
-      "summary": "Open-weights image to video model on HuggingFace (16.0k likes, 3.4M downloads).",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "huggingface",
-          "display_name": "HF",
-          "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "discussion_url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "metric_label": "16.0k likes",
-          "score": 16034,
-          "daily_delta": 327,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "rank": 47,
-      "canonical_key": "repo:naklecha/caramel-2",
-      "slug": "naklecha-caramel-2",
-      "status_badge": "NEW",
-      "title": "naklecha/caramel-2",
-      "primary_url": "https://github.com/naklecha/caramel-2",
-      "domain": "github.com",
-      "summary": "Caramel-2, a voice model that runs on your MacBook",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "github",
-          "display_name": "GitHub",
-          "url": "https://github.com/naklecha/caramel-2",
-          "discussion_url": "https://github.com/naklecha/caramel-2",
-          "metric_label": "+286 ★",
-          "score": 572,
-          "daily_delta": 286,
-          "comments": 7
-        }
-      ]
-    },
-    {
-      "rank": 48,
-      "canonical_key": "url:joeyh.name/blog/entry/the_one_ring",
-      "slug": "the-one-ring",
-      "status_badge": "DAY 2",
-      "title": "The one ring",
-      "primary_url": "https://joeyh.name/blog/entry/the_one_ring",
-      "domain": "joeyh.name",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://joeyh.name/blog/entry/the_one_ring/",
-          "discussion_url": "https://lobste.rs/s/yqtvak/one_ring",
-          "metric_label": "43p · 30c",
-          "score": 43,
-          "daily_delta": 0,
-          "comments": 30
-        }
-      ]
-    },
-    {
-      "rank": 49,
-      "canonical_key": "url:mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-      "slug": "mnt-research-ai-policy",
-      "status_badge": "DAY 3",
-      "title": "MNT Research: AI Policy",
-      "primary_url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-      "domain": "mntre.com",
-      "source_count": 1,
-      "evidence": [
-        {
-          "source": "lobsters",
-          "display_name": "Lobste.rs",
-          "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-          "discussion_url": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
-          "metric_label": "167p · 72c",
-          "score": 167,
-          "daily_delta": 0,
-          "comments": 72
-        }
-      ]
-    },
-    {
-      "rank": 50,
       "canonical_key": "hf:banyohavlusu23/qwen4-35b-a3b-fable-5-coding-distilled-gguf",
       "slug": "banyohavlusu23-qwen4-35b-a3b-fable-5-coding-distilled",
       "status_badge": "NEW",
       "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "primary_url": "https://huggingface.co/banyohavlusu23/qwen4-35b-a3b-fable-5-coding-distilled-gguf",
       "domain": "huggingface.co",
-      "summary": "Open-weights text generation model on HuggingFace (393 likes, 211.8k downloads).",
+      "summary": "Open-weights text generation model on HuggingFace (400 likes, 285.7k downloads).",
       "source_count": 1,
       "evidence": [
         {
@@ -1172,9 +1055,100 @@
           "display_name": "HF",
           "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
           "discussion_url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-          "metric_label": "393 likes",
-          "score": 393,
-          "daily_delta": 236,
+          "metric_label": "400 likes",
+          "score": 400,
+          "daily_delta": 240,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "canonical_key": "hf:lightricks/ltx-2.5",
+      "slug": "lightricks-ltx-2-5",
+      "status_badge": "DAY 8",
+      "title": "Lightricks/LTX-2.5",
+      "primary_url": "https://huggingface.co/lightricks/ltx-2.5",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image to video model on HuggingFace (16.1k likes, 3.4M downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "discussion_url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "metric_label": "16.1k likes",
+          "score": 16063,
+          "daily_delta": 331,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "canonical_key": "arxiv:2612.23814",
+      "slug": "faster-program-loading-on-linux",
+      "status_badge": "NEW",
+      "title": "Faster Program Loading on Linux",
+      "primary_url": "https://arxiv.org/abs/2612.23814",
+      "domain": "arxiv.org",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "lobsters",
+          "display_name": "Lobste.rs",
+          "url": "https://arxiv.org/abs/2612.23814",
+          "discussion_url": "https://lobste.rs/s/csoobw/faster_program_loading_on_linux",
+          "metric_label": "22p · 6c",
+          "score": 22,
+          "daily_delta": 0,
+          "comments": 6
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "canonical_key": "hf:qwen/qwen4-35b-a3b",
+      "slug": "qwen-qwen4-35b-a3b",
+      "status_badge": "DAY 8",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "primary_url": "https://huggingface.co/qwen/qwen4-35b-a3b",
+      "domain": "huggingface.co",
+      "summary": "Open-weights image text to text model on HuggingFace (10.3k likes, 378.6k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "discussion_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "metric_label": "10.3k likes",
+          "score": 10322,
+          "daily_delta": 1508,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "canonical_key": "hf:coherelabs/cohere-transcribe-2.0",
+      "slug": "coherelabs-cohere-transcribe-2-0",
+      "status_badge": "DAY 2",
+      "title": "CohereLabs/cohere-transcribe-2.0",
+      "primary_url": "https://huggingface.co/coherelabs/cohere-transcribe-2.0",
+      "domain": "huggingface.co",
+      "summary": "Open-weights automatic speech recognition model on HuggingFace (1.2k likes, 40.3k downloads).",
+      "source_count": 1,
+      "evidence": [
+        {
+          "source": "huggingface",
+          "display_name": "HF",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "discussion_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "metric_label": "1.2k likes",
+          "score": 1166,
+          "daily_delta": 202,
           "comments": 0
         }
       ]
